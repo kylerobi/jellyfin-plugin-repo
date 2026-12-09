@@ -6,7 +6,7 @@ One Jellyfin plugin repository for all of kylerobi's plugins. Add this URL once 
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest.json
 ```
 
-In Jellyfin: **Dashboard → Plugins → Repositories → +**, give it a name, paste the URL, save. The plugins then appear under **Catalog**.
+In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi`, paste the URL, save. The plugins then appear under **Catalog**.
 
 | Plugin | Jellyfin |
 | --- | --- |

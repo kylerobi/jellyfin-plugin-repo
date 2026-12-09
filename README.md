@@ -13,7 +13,8 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, give it a name, p
 | Enhanced Session Cleaner | 12 |
 | Missing Primary Images | 10.11, 12 |
 | Wizarr Invites | 12 |
-| KefinTweaks Local | 12 (after its first release) |
+| KefinTweaks Local | coming soon |
+| Custom Tabs | coming soon |
 
 Each plugin's own repository URL still works, so existing installs don't need to change anything. Don't add both this catalog and a plugin's own URL, or Jellyfin lists that plugin twice.
 

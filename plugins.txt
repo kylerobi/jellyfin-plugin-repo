@@ -3,6 +3,8 @@
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-wizarr/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-missing-primary-images/main/manifest.json
-https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-kefintweaks-local/main/manifest.json
-# Custom Tabs: no manifest.json found at main/manifest.json yet. Put its URL here.
+# Not listed yet. Uncomment each line when the plugin is ready:
+# KefinTweaks Local: once the repo is public and v1.0.0 is released.
+# https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-kefintweaks-local/main/manifest.json
+# Custom Tabs: once the original fork approves it (check the manifest URL then).
 # https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-custom-tabs/main/manifest.json

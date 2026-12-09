@@ -14,7 +14,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | Missing Primary Images | 10.11, 12 |
 | Wizarr Invites | 12 |
 | KefinTweaks Local | 12 |
-| Custom Tabs | coming soon |
+| Custom Tabs | 12 (10.x: use the original author's repository) |
 
 Each plugin's own repository URL still works, so existing installs don't need to change anything. Don't add both this catalog and a plugin's own URL, or Jellyfin lists that plugin twice.
 

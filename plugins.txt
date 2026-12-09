@@ -4,6 +4,4 @@ https://raw.githubusercontent.com/kylerobi/Jellyfin-EnhancedSessionCleaner/main/
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-wizarr/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/Jellyfin-MissingImageFetcher/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-kefintweaks-local/main/manifest.json
-# Not listed yet. Uncomment each line when the plugin is ready:
-# Custom Tabs: once the original fork approves it (check the manifest URL then).
-# https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-custom-tabs/main/manifest.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-custom-tabs/main/manifest.json

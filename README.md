@@ -1,6 +1,6 @@
-# Kyle's Jellyfin plugins
+# kylerobi's Jellyfin plugins
 
-One Jellyfin plugin repository for all of my plugins. Add this URL once and every plugin shows up in the catalog:
+One Jellyfin plugin repository for all of kylerobi's plugins. Add this URL once and every plugin shows up in the catalog:
 
 ```
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest.json

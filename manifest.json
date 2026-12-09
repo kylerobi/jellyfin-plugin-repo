@@ -1,0 +1,96 @@
+[
+  {
+    "guid": "51525091-B789-4243-9A9A-123456789ABC",
+    "name": "Enhanced Session Cleaner",
+    "description": "Automatically removes sessions older than a configured limit. New features: View active sessions in the dashboard. Manually disconnect/kill specific sessions. Separate cleanup rules for web, TV and other clients. Optionally stop videos that stay paused too long without signing the client out.",
+    "overview": "Removes old sessions and allows manual session management.",
+    "owner": "Trewqa",
+    "category": "Administration",
+    "versions": [
+      {
+        "version": "2.1.2.0",
+        "changelog": "Fix Stop Paused Playback skipping browsers (Jellyfin Web) that report no media control: any client with a live connection is now stopped, like Jellyfin's own check does. If a client ignores the stop, it is sent again after 2 minutes.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.1.2/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.2.zip",
+        "checksum": "EAAFD6D5FED0FCAC887FDB538A34AFB3",
+        "timestamp": "2026-11-17T00:00:00Z"
+      },
+      {
+        "version": "2.1.1.0",
+        "changelog": "Fix Stop Paused Playback: now checks automatically every 30 seconds, uses Jellyfin's own pause time (one check is enough to stop a video already past its limit), and sends the stop the same way Jellyfin does so clients act on it.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.1.1/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.1.zip",
+        "checksum": "4847E2546BFA25577289591F78E996D0",
+        "timestamp": "2026-11-17T00:00:00Z"
+      },
+      {
+        "version": "2.1.0.0",
+        "changelog": "Stop paused playback: optionally stop videos paused longer than a set time (separate web / TV / other limits) without signing the client out. Off by default.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.1.0/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.0.0.zip",
+        "checksum": "AA8A3873EA55718708239027A6EEBED5",
+        "timestamp": "2026-11-17T00:00:00Z"
+      },
+      {
+        "version": "2.0.0.0",
+        "changelog": "Jellyfin 12.0 - 12.4 support (requires Jellyfin 12; use 1.x for Jellyfin 10.11). Separate cleanup rules for web, TV and other clients.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.0.0/Jellyfin.Plugin.EnhancedSessionCleaner_2.0.0.0.zip",
+        "checksum": "E193D22CF03A14043947228FF24E8E94",
+        "timestamp": "2026-11-17T00:00:00Z"
+      },
+      {
+        "version": "1.0.0.0",
+        "changelog": "Initial Release of Enhanced Session Cleaner.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Trewqa/jellyfin-plugin-enhancedsessioncleaner/releases/download/v1.0.0/Jellyfin.Plugin.EnhancedSessionCleaner.zip",
+        "checksum": "BBC2782F7C98ADB63F0CB28D2691FADA",
+        "timestamp": "2026-01-26T00:00:00Z"
+      }
+    ]
+  },
+  {
+    "guid": "8f3c2a71-5d4e-4b9a-9c61-2e7f0a4d6b15",
+    "name": "Missing Primary Images",
+    "description": "Scans your libraries for items that have no Primary image (poster, cover, thumbnail) and asks your enabled image providers to fetch one. Never replaces existing images or metadata.",
+    "overview": "Automatically fetch missing Primary images",
+    "owner": "jellyfin-plugin-missing-primary-images",
+    "category": "Metadata",
+    "versions": [
+      {
+        "version": "12.0.0.0",
+        "changelog": "Initial release",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-missing-primary-images/main/dist/MissingPrimaryImages_12.0.0.0_jellyfin-12.zip",
+        "checksum": "15756310eec40729d537fa17bf825933",
+        "timestamp": "2026-11-17T23:45:12Z"
+      },
+      {
+        "version": "10.11.0.0",
+        "changelog": "Initial release",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-missing-primary-images/main/dist/MissingPrimaryImages_10.11.0.0_jellyfin-10.11.zip",
+        "checksum": "dc880a15551447f3702a176abc482887",
+        "timestamp": "2026-11-17T23:45:12Z"
+      }
+    ]
+  },
+  {
+    "guid": "0cd6f4b8-dc11-478f-b7e9-0d10cd1aeee9",
+    "name": "Wizarr Invites",
+    "description": "Serves Wizarr's invite sign-up at /invite on your Jellyfin address and manages invites from the dashboard.",
+    "overview": "Invite people to Jellyfin through Wizarr without exposing Wizarr to the internet.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "2.0.0.0",
+        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-wizarr/releases/tag/v2.0.0",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-wizarr/releases/download/v2.0.0/wizarr-invites_2.0.0.0.zip",
+        "checksum": "2e2b2bb892ebe1e05f04280721791840",
+        "timestamp": "2026-12-01T19:20:24Z"
+      }
+    ]
+  }
+]

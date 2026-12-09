@@ -1,0 +1,8 @@
+# One plugin manifest URL per line. Add a line here when you publish a new plugin.
+# Lines starting with # are ignored.
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/main/manifest.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-wizarr/main/manifest.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-missing-primary-images/main/manifest.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-kefintweaks-local/main/manifest.json
+# Custom Tabs: no manifest.json found at main/manifest.json yet. Put its URL here.
+# https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-custom-tabs/main/manifest.json

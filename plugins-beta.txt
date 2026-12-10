@@ -2,3 +2,4 @@
 # When a plugin is good, move its line from here to plugins.txt.
 # A plugin should be in only one of the two lists.
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-account-requests/main/manifest.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-password-reset/main/manifest.json

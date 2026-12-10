@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Merge the plugin manifests listed in plugins.txt into one manifest.json.
+"""Merge the plugin manifests listed in a list file into one catalog manifest.
+
+Usage: build_catalog.py [LIST OUTPUT]   (default: plugins.txt manifest.json)
 
 - A source that can't be fetched or parsed falls back to its last good copy in
   cache/, so a GitHub hiccup never removes a plugin from the catalog.
@@ -13,7 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "cache"
-OUT = ROOT / "manifest.json"
+LIST = ROOT / (sys.argv[1] if len(sys.argv) > 2 else "plugins.txt")
+OUT = ROOT / (sys.argv[2] if len(sys.argv) > 2 else "manifest.json")
 UA = {"User-Agent": "jellyfin-plugin-catalog"}
 problems = []
 
@@ -53,7 +56,7 @@ def vkey(v):
 
 
 def main():
-    urls = [l.strip() for l in (ROOT / "plugins.txt").read_text().splitlines()
+    urls = [l.strip() for l in LIST.read_text().splitlines()
             if l.strip() and not l.strip().startswith("#")]
 
     previous = {}
@@ -99,7 +102,7 @@ def main():
     catalog.sort(key=lambda p: p["name"].lower())
 
     OUT.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n")
-    print(f"{len(catalog)} plugins, {sum(len(p['versions']) for p in catalog)} versions")
+    print(f"{OUT.name}: {len(catalog)} plugins, {sum(len(p['versions']) for p in catalog)} versions")
     for msg in problems:
         print(f"::warning::{msg}")
     return 1 if problems else 0

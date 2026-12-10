@@ -8,7 +8,7 @@ on:
     types: [plugin-released]   # optional: a plugin's release job can trigger this
   push:
     branches: [main]
-    paths: [plugins.txt, scripts/**, .github/workflows/update-catalog.yml]
+    paths: [plugins.txt, plugins-beta.txt, scripts/**, .github/workflows/update-catalog.yml]
 
 permissions:
   contents: write
@@ -27,12 +27,21 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build manifest.json
+      - name: Build manifest.json and manifest-beta.json
         id: build
         run: |
           set +e
-          python3 scripts/build_catalog.py
-          echo "code=$?" >> "$GITHUB_OUTPUT"
+          python3 scripts/build_catalog.py plugins.txt manifest.json; a=$?
+          python3 scripts/build_catalog.py plugins-beta.txt manifest-beta.json; b=$?
+          echo "code=$((a | b))" >> "$GITHUB_OUTPUT"
+          # A plugin in both lists would show up twice in Jellyfin.
+          python3 - <<'PY'
+          import json, sys
+          prod = {p["guid"].lower(): p["name"] for p in json.load(open("manifest.json"))}
+          both = [p["name"] for p in json.load(open("manifest-beta.json")) if p["guid"].lower() in prod]
+          if both:
+              print("::warning::In both plugins.txt and plugins-beta.txt: " + ", ".join(both))
+          PY
 
       # GitHub turns off scheduled workflows after 60 days without a commit.
       - name: Keep the schedule alive
@@ -44,7 +53,7 @@ jobs:
 
       - name: Commit changes
         run: |
-          git add manifest.json cache .keepalive 2>/dev/null || git add manifest.json cache
+          git add manifest.json manifest-beta.json cache .keepalive 2>/dev/null || git add manifest.json manifest-beta.json cache
           if git diff --cached --quiet; then
             echo "No changes"
             exit 0

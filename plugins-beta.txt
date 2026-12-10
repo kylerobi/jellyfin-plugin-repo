@@ -1,0 +1,5 @@
+# Beta plugins: new or untested. Same format as plugins.txt.
+# When a plugin is good, move its line from here to plugins.txt.
+# A plugin should be in only one of the two lists.
+# Account Requests: no manifest.json on main yet. Uncomment once its first release is out.
+# https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-account-requests/main/manifest.json

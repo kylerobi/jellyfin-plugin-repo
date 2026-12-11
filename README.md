@@ -26,7 +26,7 @@ New and untested plugins go in a separate beta repository first. To try them, ad
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest-beta.json
 ```
 
-Name it `KyleRobi Beta`. A beta plugin can change or break between versions. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
+Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
 
 ## How it stays up to date
 

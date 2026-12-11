@@ -34,13 +34,15 @@ jobs:
           python3 scripts/build_catalog.py plugins.txt manifest.json; a=$?
           python3 scripts/build_catalog.py plugins-beta.txt manifest-beta.json; b=$?
           echo "code=$((a | b))" >> "$GITHUB_OUTPUT"
-          # A plugin in both lists would show up twice in Jellyfin.
+          # A plugin may be in both lists only to offer betas of a production plugin
+          # (its manifest-beta.json). Warn if the same version is offered by both.
           python3 - <<'PY'
           import json, sys
-          prod = {p["guid"].lower(): p["name"] for p in json.load(open("manifest.json"))}
-          both = [p["name"] for p in json.load(open("manifest-beta.json")) if p["guid"].lower() in prod]
+          prod = {p["guid"].lower(): {v["version"] for v in p["versions"]} for p in json.load(open("manifest.json"))}
+          both = [p["name"] for p in json.load(open("manifest-beta.json"))
+                  if prod.get(p["guid"].lower(), set()) & {v["version"] for v in p["versions"]}]
           if both:
-              print("::warning::In both plugins.txt and plugins-beta.txt: " + ", ".join(both))
+              print("::warning::Same version in both plugins.txt and plugins-beta.txt: " + ", ".join(both))
           PY
 
       # GitHub turns off scheduled workflows after 60 days without a commit.

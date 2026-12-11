@@ -1,0 +1,10 @@
+{
+  "_comment": "Catalog image for each plugin, by GUID. Files are in images/. The catalog sets each plugin's imageUrl from this list, replacing any imageUrl in the plugin's own manifest.",
+  "fbacd0b6-fd46-4a05-b0a4-2045d6a135b0": "custom-tabs.png",
+  "51525091-b789-4243-9a9a-123456789abc": "enhanced-session-cleaner.png",
+  "28e941fd-d39c-4120-9611-0236a240e950": "kefintweaks-local.png",
+  "8f3c2a71-5d4e-4b9a-9c61-2e7f0a4d6b15": "missing-primary-images.png",
+  "0cd6f4b8-dc11-478f-b7e9-0d10cd1aeee9": "wizarr-invites.png",
+  "e7320961-a331-4df7-83c5-419a2475020b": "account-requests.png",
+  "74fd02ad-e01a-4833-b88b-d85d8cf59157": "password-reset.png"
+}

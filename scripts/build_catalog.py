@@ -8,6 +8,7 @@ Usage: build_catalog.py [LIST OUTPUT]   (default: plugins.txt manifest.json)
 - Versions that are new to the catalog have their zip downloaded and its MD5
   checked against the manifest. A mismatch drops that version and fails the run.
 - Plugins with no versions are left out.
+- Plugins listed in images.json get their imageUrl set to that file in images/.
 Exit code 1 means something needs attention; manifest.json is still written.
 """
 import hashlib, json, re, sys, urllib.request
@@ -18,6 +19,8 @@ CACHE = ROOT / "cache"
 LIST = ROOT / (sys.argv[1] if len(sys.argv) > 2 else "plugins.txt")
 OUT = ROOT / (sys.argv[2] if len(sys.argv) > 2 else "manifest.json")
 UA = {"User-Agent": "jellyfin-plugin-catalog"}
+IMAGES = ROOT / "images.json"
+IMAGE_BASE = "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/"
 problems = []
 
 
@@ -77,8 +80,17 @@ def main():
             else:
                 plugins[guid] = dict(p, versions=list(p["versions"]))
 
+    images = {}
+    if IMAGES.exists():
+        images = {k.lower(): v for k, v in json.loads(IMAGES.read_text()).items() if not k.startswith("_")}
+        for name in images.values():
+            if not (ROOT / "images" / name).is_file():
+                problems.append(f"images.json: images/{name} doesn't exist")
+
     catalog = []
     for guid, p in plugins.items():
+        if guid in images and (ROOT / "images" / images[guid]).is_file():
+            p["imageUrl"] = IMAGE_BASE + images[guid]
         good = []
         for v in p["versions"]:
             src, sum_ = v.get("sourceUrl"), (v.get("checksum") or "").lower()

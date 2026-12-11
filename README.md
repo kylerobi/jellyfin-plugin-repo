@@ -35,6 +35,7 @@ Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It 
 - **New plugin:** add its `manifest.json` raw URL to `plugins-beta.txt`.
 - **Plugin is ready:** move its line from `plugins-beta.txt` to `plugins.txt`. A plugin should be in only one list; the workflow warns if it's in both.
 - **New release of a plugin:** nothing to do. The plugin's own release job updates its manifest and this catalog picks it up within the hour. To pick it up straight away, run the workflow from the Actions tab.
+- **Catalog images:** each plugin's picture is in `images/` (1280×720 PNG), listed by GUID in `images.json`. The catalog sets the plugin's `imageUrl` to it, so plugin repos don't need their own. For a new plugin, add its PNG and a line in `images.json`.
 - **Checksums:** each new version's zip is downloaded and its MD5 checked against the manifest. A version that doesn't match is left out and the run fails, so GitHub emails you.
 - **Outages:** if a plugin's manifest can't be fetched, its last good copy in `cache/` is used, so plugins never disappear from the catalog by accident.
 

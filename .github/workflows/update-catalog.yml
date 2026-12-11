@@ -8,7 +8,7 @@ on:
     types: [plugin-released]   # optional: a plugin's release job can trigger this
   push:
     branches: [main]
-    paths: [plugins.txt, plugins-beta.txt, scripts/**, .github/workflows/update-catalog.yml]
+    paths: [plugins.txt, plugins-beta.txt, images.json, images/**, scripts/**, .github/workflows/update-catalog.yml]
 
 permissions:
   contents: write

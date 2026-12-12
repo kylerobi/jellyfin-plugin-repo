@@ -1,5 +1,32 @@
 [
   {
+    "guid": "e7320961-a331-4df7-83c5-419a2475020b",
+    "name": "Account Requests",
+    "description": "Adds a \"Request an account\" link to the sign-in page. People fill in their name, email, username and password; you approve or deny each request in the Dashboard. Approved accounts get your default library access and permissions, an optional Seerr account, an optional email, and a welcome guide (with Wizarr import).",
+    "overview": "Let people request an account, and approve them in the Dashboard.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-account-requests/releases/tag/v1.0.0",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-account-requests/releases/download/v1.0.0/account-requests_1.0.0.0.zip",
+        "checksum": "26ae23d94e965a936c1842cc2c02e2ad",
+        "timestamp": "2026-12-12T02:39:01Z"
+      },
+      {
+        "version": "0.1.0.0",
+        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-account-requests/releases/tag/v0.1.0",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-account-requests/releases/download/v0.1.0/account-requests_0.1.0.0.zip",
+        "checksum": "af0cdff9dcb58fc686a548ca3d30c5cf",
+        "timestamp": "2026-12-10T08:21:45Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/account-requests.png"
+  },
+  {
     "guid": "fbacd0b6-fd46-4a05-b0a4-2045d6a135b0",
     "name": "Custom Tabs",
     "description": "Add custom tabs, reorder all tabs, and change tab icons in the top bar of the Jellyfin web client. Requires the File Transformation plugin.",
@@ -8,6 +35,14 @@
     "category": "General",
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/custom-tabs.png",
     "versions": [
+      {
+        "version": "1.0.2.0",
+        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/tag/v1.0.2",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.0.2/custom-tabs_1.0.2.0.zip",
+        "checksum": "a829ad6a7bb04be50e2583ba266e6436",
+        "timestamp": "2026-12-12T02:44:38Z"
+      },
       {
         "version": "1.0.1.0",
         "changelog": "See https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/tag/v1.0.1",
@@ -34,6 +69,14 @@
     "owner": "Trewqa",
     "category": "Administration",
     "versions": [
+      {
+        "version": "2.1.3.0",
+        "changelog": "Stops paused playback in browsers that report no media control",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner/releases/download/v2.1.3/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.3.zip",
+        "checksum": "65C91A672BE55D577B15EE37B57BBF9F",
+        "timestamp": "2026-12-12T02:44:26Z"
+      },
       {
         "version": "2.1.2.0",
         "changelog": "Fix Stop Paused Playback skipping browsers (Jellyfin Web) that report no media control: any client with a live connection is now stopped, like Jellyfin's own check does. If a client ignores the stop, it is sent again after 2 minutes.",
@@ -132,6 +175,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/missing-primary-images.png"
   },
   {
+    "guid": "74fd02ad-e01a-4833-b88b-d85d8cf59157",
+    "name": "Password Reset",
+    "description": "Replaces Jellyfin's \"Forgot password\" with email reset. People get a single-use reset link by email (address saved in the plugin, from Account Requests, or from Seerr) that opens a page where they choose a new password that meets your rules. People with no email address are asked for one after they sign in.",
+    "overview": "Email password reset links, with your password rules.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-password-reset/releases/tag/v1.0.0",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-password-reset/releases/download/v1.0.0/password-reset_1.0.0.0.zip",
+        "checksum": "e6319bcc0cb12110c4bd66b1ec6c23cc",
+        "timestamp": "2026-12-12T02:44:37Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/password-reset.png"
+  },
+  {
     "guid": "0cd6f4b8-dc11-478f-b7e9-0d10cd1aeee9",
     "name": "Wizarr Invites",
     "description": "Serves Wizarr's invite sign-up at /invite on your Jellyfin address and manages invites from the dashboard.",
@@ -139,6 +201,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "2.0.1.0",
+        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-wizarr/releases/tag/v2.0.1",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-wizarr/releases/download/v2.0.1/wizarr-invites_2.0.1.0.zip",
+        "checksum": "0f7df227903487ff5864104780c8b0f9",
+        "timestamp": "2026-12-12T02:44:22Z"
+      },
       {
         "version": "2.0.0.0",
         "changelog": "See https://github.com/kylerobi/jellyfin-plugin-wizarr/releases/tag/v2.0.0",

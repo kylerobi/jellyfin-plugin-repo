@@ -1,6 +1,6 @@
-# kylerobi's Jellyfin plugins
+# KyleRobi Jellyfin plugins
 
-One Jellyfin plugin repository for all of kylerobi's plugins. Add this URL once and every plugin shows up in the catalog:
+One Jellyfin plugin repository for all of these plugins. Add this URL once and every plugin shows up in the catalog:
 
 ```
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest.json
@@ -8,13 +8,21 @@ https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest.js
 
 In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi`, paste the URL, save. The plugins then appear under **Catalog**.
 
-| Plugin | Jellyfin |
-| --- | --- |
-| Enhanced Session Cleaner | 12 |
-| Missing Primary Images | 10.11, 12 |
-| Wizarr Invites | 12 |
-| KefinTweaks Local | 12 |
-| Custom Tabs | 12 (10.x: use the original author's repository) |
+## Plugins
+
+| Plugin | What it does | Jellyfin | Catalog |
+| --- | --- | --- | --- |
+| [Account Requests](https://github.com/kylerobi/jellyfin-plugin-account-requests) | Adds a "Request an account" link to the sign-in page; an administrator approves or denies each request in the Dashboard. | 12 | Main |
+| [Custom Tabs](https://github.com/kylerobi/jellyfin-plugin-custom-tabs) | Adds custom tabs to the top bar of the web client, and lets you reorder tabs and change their icons. | 12 (10.x: use the original author's repository) | Main |
+| [Enhanced Session Cleaner](https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner) | Removes old sessions automatically, shows active sessions in the Dashboard and can stop playback that stays paused too long. | 12 | Main |
+| [KefinTweaks Local](https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local) | Downloads KefinTweaks releases and serves them from your own server, updating them from a scheduled task. | 12 | Main |
+| [Missing Primary Images](https://github.com/kylerobi/Jellyfin-MissingImageFetcher) | Finds items with no Primary image and asks your image providers to fetch one. | 10.11, 12 | Main |
+| [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with an emailed single-use reset link that follows the administrator's password rules. | 12 | Main |
+| [Wizarr Invites](https://github.com/kylerobi/jellyfin-plugin-wizarr) | Serves Wizarr's invite sign-up at `/invite` on your Jellyfin address and manages invites from the Dashboard. | 12 | Main |
+| [Custom Menu Links](https://github.com/kylerobi/jellyfin-plugin-custom-menu-links) | Adds your own links, with icons, to the sidebar menu of the web client. | 12 | Beta only |
+| [Agent Access](https://github.com/kylerobi/jellyfin-plugin-agent-access) | Gives AI assistants and scripts their own revocable, limited API token that an administrator approves in the Dashboard. | 12 | Beta only |
+
+Plugins marked **Beta only** are only in the beta repository (see below) for now.
 
 Each plugin's own repository URL still works, so existing installs don't need to change anything. Don't add both this catalog and a plugin's own URL, or Jellyfin lists that plugin twice.
 
@@ -26,7 +34,7 @@ New and untested plugins go in a separate beta repository first. To try them, ad
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest-beta.json
 ```
 
-Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
+Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Custom Tabs, Password Reset and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
 
 ## How it stays up to date
 

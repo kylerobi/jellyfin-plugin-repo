@@ -9,7 +9,7 @@
     "versions": [
       {
         "version": "1.0.0.0",
-        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-account-requests/releases/tag/v1.0.0",
+        "changelog": "First production release, with the same features as 0.1.0.",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-account-requests/releases/download/v1.0.0/account-requests_1.0.0.0.zip",
         "checksum": "26ae23d94e965a936c1842cc2c02e2ad",
@@ -17,7 +17,7 @@
       },
       {
         "version": "0.1.0.0",
-        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-account-requests/releases/tag/v0.1.0",
+        "changelog": "First release:\n- A \"Request an account\" link on the sign-in page opens a two-step sign-up form\n- Administrators approve or deny each request in the Dashboard; approved users get default permissions or a template user's\n- Checks against fake names and throwaway emails, plus optional Cloudflare Turnstile and rate limits\n- Optional Seerr/Jellyseerr account and emails when a request is approved or denied\n- A Markdown welcome guide for new users",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-account-requests/releases/download/v0.1.0/account-requests_0.1.0.0.zip",
         "checksum": "af0cdff9dcb58fc686a548ca3d30c5cf",
@@ -37,7 +37,7 @@
     "versions": [
       {
         "version": "1.0.2.0",
-        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/tag/v1.0.2",
+        "changelog": "- Fixes tabs being saved twice (and shown twice in the header) after the settings page was opened again. Existing duplicates are removed automatically.",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.0.2/custom-tabs_1.0.2.0.zip",
         "checksum": "a829ad6a7bb04be50e2583ba266e6436",
@@ -45,7 +45,7 @@
       },
       {
         "version": "1.0.1.0",
-        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/tag/v1.0.1",
+        "changelog": "- Fixes the startup task failing with \"JObject cannot be converted to JObject\", which stopped custom tabs from appearing",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.0.1/custom-tabs_1.0.1.0.zip",
         "checksum": "deaa20ab80b843e4b54c58ff68830340",
@@ -53,7 +53,7 @@
       },
       {
         "version": "1.0.0.0",
-        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/tag/v1.0.0",
+        "changelog": "First Jellyfin 12 release:\n- Tab icons or images (Material icon, image URL or upload), optionally drawn in the theme colour\n- Show a tab in the tab bar, as a header button, or only in the side menu\n- Set the order of tabs and header icons, and rename or change the icon of Jellyfin's own tabs\n- An Enabled switch turns a tab off without losing its settings",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.0.0/custom-tabs_1.0.0.0.zip",
         "checksum": "f7cee7a654c04b2d2292b769a5a2c813",
@@ -130,7 +130,7 @@
     "versions": [
       {
         "version": "1.0.1.0",
-        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local/releases/tag/v1.0.1",
+        "changelog": "- The Update button on KefinTweaks' \"new version available\" message now installs the update on the server instead of opening GitHub\n- The message is hidden when the server already has that version",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local/releases/download/v1.0.1/kefintweaks-local_1.0.1.0.zip",
         "checksum": "cddb54a7bed190b7f67c91b1ab8faccc",
@@ -138,7 +138,7 @@
       },
       {
         "version": "1.0.0.0",
-        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local/releases/tag/v1.0.0",
+        "changelog": "First release: serves KefinTweaks from your Jellyfin server and keeps it up to date on a schedule, with rollback and version pinning.",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local/releases/download/v1.0.0/kefintweaks-local_1.0.0.0.zip",
         "checksum": "c9951ae41f5fc11564692beeacdeacfc",
@@ -157,7 +157,7 @@
     "versions": [
       {
         "version": "12.0.0.0",
-        "changelog": "Initial release",
+        "changelog": "First release for Jellyfin 12: finds items with no Primary image and asks Jellyfin's image providers to fetch one. Existing images are never replaced.",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-missing-primary-images/main/dist/MissingPrimaryImages_12.0.0.0_jellyfin-12.zip",
         "checksum": "15756310eec40729d537fa17bf825933",
@@ -165,7 +165,7 @@
       },
       {
         "version": "10.11.0.0",
-        "changelog": "Initial release",
+        "changelog": "First release for Jellyfin 10.11: finds items with no Primary image and asks Jellyfin's image providers to fetch one. Existing images are never replaced.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-missing-primary-images/main/dist/MissingPrimaryImages_10.11.0.0_jellyfin-10.11.zip",
         "checksum": "dc880a15551447f3702a176abc482887",
@@ -184,7 +184,7 @@
     "versions": [
       {
         "version": "1.0.0.0",
-        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-password-reset/releases/tag/v1.0.0",
+        "changelog": "First production release:\n- Forgot password emails a single-use link to a page where people choose a new password that meets your rules\n- Administrator accounts get their reset link in the server log (can be turned off)\n- Send a sample reset email from the Email tab\n- Restyled reset pages, with an Appearance tab for custom CSS",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-password-reset/releases/download/v1.0.0/password-reset_1.0.0.0.zip",
         "checksum": "e6319bcc0cb12110c4bd66b1ec6c23cc",
@@ -203,7 +203,7 @@
     "versions": [
       {
         "version": "2.0.1.0",
-        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-wizarr/releases/tag/v2.0.1",
+        "changelog": "- Dashboard page: libraries are chosen with Jellyfin-style tick boxes\n- The invite list scrolls instead of stretching the page",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-wizarr/releases/download/v2.0.1/wizarr-invites_2.0.1.0.zip",
         "checksum": "0f7df227903487ff5864104780c8b0f9",
@@ -211,7 +211,7 @@
       },
       {
         "version": "2.0.0.0",
-        "changelog": "See https://github.com/kylerobi/jellyfin-plugin-wizarr/releases/tag/v2.0.0",
+        "changelog": "- Requires Jellyfin 12 (stay on 1.x for Jellyfin 10.11)\n- Fixes invite sign-up failing with \"The invite service is unavailable right now\"\n- Wizarr Invites now appears in the Dashboard's left-hand menu",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-wizarr/releases/download/v2.0.0/wizarr-invites_2.0.0.0.zip",
         "checksum": "2e2b2bb892ebe1e05f04280721791840",

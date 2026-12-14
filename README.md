@@ -26,6 +26,24 @@ Plugins marked **Beta only** are only in the beta repository (see below) for now
 
 Each plugin's own repository URL still works, so existing installs don't need to change anything. Don't add both this catalog and a plugin's own URL, or Jellyfin lists that plugin twice.
 
+## What each plugin needs
+
+Every plugin needs the Jellyfin version shown in the table above. Beyond that:
+
+| Plugin | Also needed | Optional |
+| --- | --- | --- |
+| Account Requests | Nothing else to install. | An SMTP mail server for approval and denial emails, a [Seerr](https://github.com/seerr-team/seerr) server to create accounts there, and a Cloudflare Turnstile key for spam protection. |
+| Custom Menu Links | Nothing else. | |
+| Custom Tabs | [File Transformation](#recommended-plugins) (v2.2.1.0 or newer), installed first. | |
+| Enhanced Session Cleaner | Nothing else. | |
+| KefinTweaks Local | [JavaScript Injector](#recommended-plugins), which loads KefinTweaks into the web client. | |
+| Missing Primary Images | Nothing else. It uses the image providers already enabled in your libraries. | |
+| Password Reset | An SMTP mail server (port 587 with STARTTLS) to send reset links, and an email address for each user. | A Seerr server, to find users' email addresses. |
+| Wizarr Invites | A running [Wizarr](https://github.com/wizarrrr/wizarr) server that Jellyfin can reach, for example on the same Docker network. | A separate public address for invites. If you use a reverse proxy, it must pass the original `Host` header to Jellyfin. |
+| Agent Access | Nothing else. | |
+
+The recommended plugins have their own requirements: Media Bar needs File Transformation, and Home Screen Sections needs File Transformation and Plugin Pages. Collection Sections is an extension for Home Screen Sections. See each plugin's page for details.
+
 ## Recommended plugins
 
 Other people's plugins that work well alongside these. They are published in their own repositories, so add each repository URL in **Dashboard → Plugins → Repositories → +** (a single URL can list several plugins).

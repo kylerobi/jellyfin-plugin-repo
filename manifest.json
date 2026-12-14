@@ -35,6 +35,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/account-requests.png"
   },
   {
+    "guid": "7b04564c-354b-4c2b-b0f6-e496908cb81a",
+    "name": "Agent Access",
+    "description": "Gives AI assistants and scripts their own revocable, low-power API token. Each token reads only what you allow (basic server, plugin, task and library info by default; logs, activity, sessions, users, settings and paths only when you allow them, optionally for a limited time), with passwords, keys, emails and IP addresses always blanked out. A token can only propose changes: each one waits in the Dashboard with a before/after view and runs with your own sign-in when you approve it. Tokens expire, can be limited to IP addresses, are rate limited, and every request is in an audit log. One click pauses all access.",
+    "overview": "Safe, approval-based API access for AI assistants and scripts.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First production release. Gives AI assistants and scripts a limited, revocable token: reads are limited to the scopes you allow, passwords, keys, emails and private addresses are always hidden, and every change is a proposal that waits for your approval in the Dashboard. Includes threads, per-token pause, plugin-settings access controls, code-running and destructive changes off by default, an audit log, an avatar badge for waiting proposals, and a locked client install so an assistant can use a token without reading it.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-agent-access/releases/download/v1.0.0/agent-access_1.0.0.0.zip",
+        "checksum": "91f5734a9566223e60c5a6c1ad6b69a6",
+        "timestamp": "2026-12-14T16:52:30Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/agent-access.png"
+  },
+  {
     "guid": "fbacd0b6-fd46-4a05-b0a4-2045d6a135b0",
     "name": "Custom Tabs",
     "description": "Add custom tabs, reorder all tabs, and change tab icons in the top bar of the Jellyfin web client. Requires the File Transformation plugin.",

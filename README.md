@@ -12,6 +12,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 
 | Plugin | What it does | Jellyfin | Catalog |
 | --- | --- | --- | --- |
+| [Agent Access](https://github.com/kylerobi/jellyfin-plugin-agent-access) | Gives AI assistants and scripts a limited, revocable token: reads are scoped and secrets hidden, and every change waits for an administrator to approve it in the Dashboard. | 12 | Main |
 | [Account Requests](https://github.com/kylerobi/jellyfin-plugin-account-requests) | Adds a "Request an account" link to the sign-in page; an administrator approves or denies each request in the Dashboard. | 12 | Main |
 | [Custom Tabs](https://github.com/kylerobi/jellyfin-plugin-custom-tabs) | Adds custom tabs to the top bar of the web client, and lets you reorder tabs and change their icons. | 12 (10.x: use the original author's repository) | Main |
 | [Enhanced Session Cleaner](https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner) | Removes old sessions automatically, shows active sessions in the Dashboard and can stop playback that stays paused too long. | 12 | Main |
@@ -20,7 +21,6 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with an emailed single-use reset link that follows the administrator's password rules. | 12 | Main |
 | [Wizarr Invites](https://github.com/kylerobi/jellyfin-plugin-wizarr) | Serves Wizarr's invite sign-up at `/invite` on your Jellyfin address and manages invites from the Dashboard. | 12 | Main |
 | [Custom Menu Links](https://github.com/kylerobi/jellyfin-plugin-custom-menu-links) | Adds your own links, with icons, to the sidebar menu of the web client. | 12 | Beta only |
-| [Agent Access](https://github.com/kylerobi/jellyfin-plugin-agent-access) | Gives AI assistants and scripts their own revocable, limited API token that an administrator approves in the Dashboard. | 12 | Beta only |
 
 Plugins marked **Beta only** are only in the beta repository (see below) for now.
 
@@ -34,7 +34,7 @@ New and untested plugins go in a separate beta repository first. To try them, ad
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest-beta.json
 ```
 
-Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Custom Tabs, Password Reset and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
+Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Tabs, Password Reset and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
 
 ## How it stays up to date
 

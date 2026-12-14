@@ -26,6 +26,20 @@ Plugins marked **Beta only** are only in the beta repository (see below) for now
 
 Each plugin's own repository URL still works, so existing installs don't need to change anything. Don't add both this catalog and a plugin's own URL, or Jellyfin lists that plugin twice.
 
+## Recommended plugins
+
+Other people's plugins that work well alongside these. They are published in their own repositories, so add each repository URL in **Dashboard → Plugins → Repositories → +** (a single URL can list several plugins).
+
+| Plugin | What it does | Jellyfin | Repository to add |
+| --- | --- | --- | --- |
+| [JavaScript Injector](https://github.com/n00bcodr/Jellyfin-JavaScript-Injector) | Injects custom JavaScript into the web client. [KefinTweaks](https://github.com/ranaldsgift/KefinTweaks) needs it. | 12 | `https://raw.githubusercontent.com/n00bcodr/Jellyfin-JavaScript-Injector/main/manifest.json` |
+| [Jellyfin Enhanced](https://github.com/n00bcodr/Jellyfin-Enhanced) | Adds keyboard shortcuts, subtitle styling, Seerr integration and other web client improvements. | 12 | `https://raw.githubusercontent.com/n00bcodr/Jellyfin-Enhanced/main/manifest.json` (same list as JavaScript Injector) |
+| [Plugin Update Notifier](https://github.com/mihaif7/jellyfin-plugin-update-notifier) | Tells administrators when plugins have been updated and the server needs a restart. | 12 | `https://raw.githubusercontent.com/mihaif7/jellyfin-plugin-update-notifier/main/manifest.json` |
+| [File Transformation](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) | Lets plugins change what the web client serves without editing its files. [Custom Tabs](https://github.com/kylerobi/jellyfin-plugin-custom-tabs) needs it. | 12 | `https://www.iamparadox.dev/jellyfin/plugins/manifest.json` |
+| [Media Bar](https://github.com/IAmParadox27/jellyfin-plugin-media-bar) | Adds a featured-content bar to the top of the home page. Needs File Transformation. | 12 | `https://www.iamparadox.dev/jellyfin/plugins/manifest.json` (same list as File Transformation) |
+
+[KefinTweaks](https://github.com/ranaldsgift/KefinTweaks) itself is a script rather than a plugin; [KefinTweaks Local](https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local) above hosts and updates it from your own server.
+
 ## Beta plugins
 
 New and untested plugins go in a separate beta repository first. To try them, add a second repository:

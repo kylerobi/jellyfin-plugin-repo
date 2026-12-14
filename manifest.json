@@ -70,6 +70,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/agent-access.png"
   },
   {
+    "guid": "54c0f82b-0b23-424e-9a7f-c8430682c172",
+    "name": "Custom Menu Links",
+    "description": "Adds your own links to the sidebar menu of the Jellyfin web client, each with a name, a Material icon and an address. Manage them from the dashboard: add, reorder, hide or delete links without editing config.json, and they survive container and web client updates.",
+    "overview": "Add your own links to the Jellyfin sidebar menu.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First production release: add your own links to the Jellyfin menu with a Material icon or an uploaded image, optionally tinted to match the theme. Links can join Home and Favorites, and each link can also show in the top bar. Works with the KefinTweaks desktop menu.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-menu-links/releases/download/v1.0.0/custom-menu-links_1.0.0.0.zip",
+        "checksum": "f9eb52a9b0409084221ba98ae3f7f47a",
+        "timestamp": "2026-12-14T19:32:12Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/custom-menu-links.png"
+  },
+  {
     "guid": "fbacd0b6-fd46-4a05-b0a4-2045d6a135b0",
     "name": "Custom Tabs",
     "description": "Add custom tabs, reorder all tabs, and change tab icons in the top bar of the Jellyfin web client. Requires the File Transformation plugin.",

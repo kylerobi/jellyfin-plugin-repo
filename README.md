@@ -17,6 +17,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Custom Menu Links](https://github.com/kylerobi/jellyfin-plugin-custom-menu-links) | Adds your own links, with icons, to the sidebar menu of the web client. | 12 | Main |
 | [Custom Tabs](https://github.com/kylerobi/jellyfin-plugin-custom-tabs) | Adds custom tabs to the top bar of the web client, and lets you reorder tabs and change their icons. | 12 (10.x: use the original author's repository) | Main |
 | [Enhanced Session Cleaner](https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner) | Removes old sessions automatically, shows active sessions in the Dashboard and can stop playback that stays paused too long. | 12 | Main |
+| [Keep Watch History](https://github.com/kylerobi/jellyfin-plugin-keep-watch-history) | Keeps every user's watch history and the original date added when a movie or episode file is replaced. | 12 | **Beta only** |
 | [KefinTweaks Local](https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local) | Downloads KefinTweaks releases and serves them from your own server, updating them from a scheduled task. | 12 | Main |
 | [Missing Primary Images](https://github.com/kylerobi/Jellyfin-MissingImageFetcher) | Finds items with no Primary image and asks your image providers to fetch one. | 10.11, 12 | Main |
 | [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with an emailed single-use reset link that follows the administrator's password rules. | 12 | Main |
@@ -36,6 +37,7 @@ Every plugin needs the Jellyfin version shown in the table above. Beyond that:
 | Custom Menu Links | Nothing else. | |
 | Custom Tabs | [File Transformation](#recommended-plugins) (v2.2.1.0 or newer), installed first. | |
 | Enhanced Session Cleaner | Nothing else. | |
+| Keep Watch History | Nothing else. | |
 | KefinTweaks Local | [JavaScript Injector](#recommended-plugins), which loads KefinTweaks into the web client. | |
 | Missing Primary Images | Nothing else. It uses the image providers already enabled in your libraries. | |
 | Password Reset | An SMTP mail server (port 587 with STARTTLS) to send reset links, and an email address for each user. | A Seerr server, to find users' email addresses. |

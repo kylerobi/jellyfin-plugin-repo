@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.2.0.0",
+        "changelog": "- New option to send emails through the Email Hub plugin (in beta), so its mail server, logo, colours and banner are used. Off by default.\n- Security: the Seerr key is no longer sent on if Seerr's address redirects to another server.\n- Fixed: a problem saving the plugin's files can no longer keep Jellyfin from starting.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-account-requests/releases/download/v1.2.0/account-requests_1.2.0.0.zip",
+        "checksum": "6e47e76bf52f3f0a247894de6552a001",
+        "timestamp": "2026-12-25T09:33:17Z"
+      },
+      {
         "version": "1.1.0.0",
         "changelog": "- The settings are easier to follow, with a Save button that stays in view and a list of anything still to set up.\n- Live preview of the approval and denial emails as you edit them.\n- Info popups are no longer covered by the setting below them.\n- Files with requests, and the settings with your mail password and Seerr key, can only be opened by Jellyfin (Linux and macOS).\n- A request is removed when its Jellyfin account is deleted. Denied requests stay until you remove them.",
         "targetAbi": "12.0.0.0",
@@ -50,6 +58,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.0.6.0",
+        "changelog": "- Changes to Email Hub's mail server, or to whether Password Reset uses it, now show the red password reset warning.\n- Email Hub's settings get the same extra hiding of addresses as Account Requests and Password Reset.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-agent-access/releases/download/v1.0.6/agent-access_1.0.6.0.zip",
+        "checksum": "1bcc1e8ce8783584dca22f00005337cf",
+        "timestamp": "2026-12-25T09:33:09Z"
+      },
       {
         "version": "1.0.5.0",
         "changelog": "Proposals that change where password reset links go (Password Reset addresses or mail server) now show a clear warning, and changing reset addresses through Seerr can no longer be proposed.",
@@ -284,6 +300,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.3.0.0",
+        "changelog": "- New option to send emails through the Email Hub plugin (in beta), so its mail server, logo, colours and banner are used. Off by default.\n- Security: the Seerr key is no longer sent on if Seerr's address redirects to another server.\n- Fixed: a problem saving the plugin's files can no longer stop Jellyfin or keep it from starting.\n- The record of the last working mail test is now readable only by Jellyfin.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-password-reset/releases/download/v1.3.0/password-reset_1.3.0.0.zip",
+        "checksum": "e16e9eae14c6f941e1e8dc96649488ab",
+        "timestamp": "2026-12-25T09:33:23Z"
+      },
       {
         "version": "1.2.0.0",
         "changelog": "- Each user's page in the Dashboard (Users, then Profile) now has an Email box, so you can see or change their address there. You can turn it off on the Addresses tab.",

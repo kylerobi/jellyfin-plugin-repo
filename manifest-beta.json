@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.1.0.129",
+        "changelog": "- New option to send emails through the Email Hub plugin, so its mail server, logo, colours and banner are used. Off by default.\n- Security: the Seerr key is no longer sent on if Seerr's address redirects to another server.\n- Fixed: a problem saving the plugin's files can no longer keep Jellyfin from starting.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-account-requests/releases/download/beta-1.1.0.129/account-requests_1.1.0.129.zip",
+        "checksum": "80b734baf5fe939960fcc14fac77e7f6",
+        "timestamp": "2026-12-25T09:01:57Z"
+      },
+      {
         "version": "1.1.0.128",
         "changelog": "- New option to send emails through the Email Hub plugin, so its mail server, logo, colours and banner are used. Off by default.",
         "targetAbi": "12.0.0.0",
@@ -90,6 +98,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.0.5.152",
+        "changelog": "- Changes to Email Hub's mail server, or to whether Password Reset uses it, now show the red password reset warning.\n- Email Hub's settings get the same extra hiding of addresses as Account Requests and Password Reset.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-agent-access/releases/download/beta-1.0.5.152/agent-access_1.0.5.152.zip",
+        "checksum": "f3628f641eda889fd01b6796be729261",
+        "timestamp": "2026-12-25T09:02:16Z"
+      },
       {
         "version": "1.0.3.151",
         "changelog": "- Giving an expired token a new secret now makes it active again, with a fresh default lifetime.",
@@ -524,6 +540,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "0.1.0.108",
+        "changelog": "- The settings page now has the same layout as Password Reset and Account Requests, with a live email preview and buttons to copy your mail server and Seerr settings from either plugin.\n- Requests that become ready close together now share one email per person. You choose how long to wait.\n- The email's button can open a new \"Recently added\" page with the newest movies and shows.\n- New option to email new episodes of shows that are still airing.\n- Set your own logo, banner and colours, or copy them from Account Requests or Password Reset.\n- Emails now match the look of the other plugins' emails.\n- The season and episode options are now grouped under \"For shows\".\n- Security: the Seerr key is no longer sent on if Seerr's address redirects to another server.\n- Fixed: a problem saving the plugin's files can no longer stop Jellyfin.\n- The send address checks its key before reading the message, and limits messages to 2 MB.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-email-hub/releases/download/beta-0.1.0.108/email-hub_0.1.0.108.zip",
+        "checksum": "adf93b0b44cd563e7f5d4743a365fc2c",
+        "timestamp": "2026-12-25T09:02:00Z"
+      },
+      {
         "version": "0.1.0.107",
         "changelog": "- The settings page now has the same layout as Password Reset and Account Requests, with a live email preview and buttons to copy your mail server and Seerr settings from either plugin.\n- Requests that become ready close together now share one email per person. You choose how long to wait.\n- The email's button can open a new \"Recently added\" page with the newest movies and shows.\n- New option to email new episodes of shows that are still airing.\n- Set your own logo, banner and colours, or copy them from Account Requests or Password Reset.\n- Emails now match the look of the other plugins' emails.\n- The season and episode options are now grouped under \"For shows\".",
         "targetAbi": "12.0.0.0",
@@ -585,6 +609,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.2.0.163",
+        "changelog": "- New option to send emails through the Email Hub plugin, so its mail server, logo, colours and banner are used. Off by default.\n- Security: the Seerr key is no longer sent on if Seerr's address redirects to another server.\n- Fixed: a problem saving the plugin's files can no longer stop Jellyfin or keep it from starting.\n- The record of the last working mail test is now readable only by Jellyfin.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-password-reset/releases/download/beta-1.2.0.163/password-reset_1.2.0.163.zip",
+        "checksum": "825edae4f4360701f0e7182a6606803d",
+        "timestamp": "2026-12-25T09:02:08Z"
+      },
       {
         "version": "1.2.0.162",
         "changelog": "- New option to send emails through the Email Hub plugin, so its mail server, logo, colours and banner are used. Off by default.",

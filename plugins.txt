@@ -9,3 +9,4 @@ https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-account-requests/main
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-password-reset/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-agent-access/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-custom-menu-links/main/manifest.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-email-hub/main/manifest.json

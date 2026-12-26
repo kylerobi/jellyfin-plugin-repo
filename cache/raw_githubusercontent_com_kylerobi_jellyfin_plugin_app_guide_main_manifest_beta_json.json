@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "4436b420-d0ed-41e4-8c63-80342fafaeaa",
+    "name": "Jellyfin App Guide",
+    "description": "A public page for your users with the Jellyfin apps you recommend and step-by-step instructions for adding your Jellyfin website to a phone or tablet's home screen. Edit the app list from the dashboard; an optional link can be added to the sign-in page.",
+    "overview": "A page recommending Jellyfin apps, with add-to-home-screen steps.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "0.1.0.101",
+        "changelog": "- Add Jellyfin App Guide plugin",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-app-guide/releases/download/beta-0.1.0.101/app-guide_0.1.0.101.zip",
+        "checksum": "c80367ecacf2c4943c4fe4673656b11e",
+        "timestamp": "2026-12-26T02:46:21Z"
+      }
+    ]
+  }
+]

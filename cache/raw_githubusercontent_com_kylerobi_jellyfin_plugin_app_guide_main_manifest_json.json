@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "4436b420-d0ed-41e4-8c63-80342fafaeaa",
+    "name": "Jellyfin App Guide",
+    "description": "Adds a public page at /guide where people pick their device and follow short steps to start watching. Covers iPhone, Android, Apple TV, Android TV, Fire TV, Roku, Samsung, LG, Xbox and computers, each with recommended apps you can change. Includes adding your server to a phone's home screen like an app, and signing in with Quick Connect when it's turned on. You can link to the guide from the sign-in page, the sidebar menu (Custom Menu Links), and account emails and the welcome guide (Account Requests).",
+    "overview": "Shows your users how to watch on their phone, TV or computer.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "- First full release: a public page at /guide that shows people how to watch on their phone, TV or computer.\n- Steps for iPhone, Android, Apple TV, Android TV, Fire TV, Roku, Samsung, LG, Xbox and computers, with recommended apps you can change.\n- Help with adding your server to a phone's home screen, with pictures of where to tap.\n- Sign in with a Quick Connect code when it's turned on in Jellyfin.\n- Link to the guide from the sign-in page, the sidebar menu (Custom Menu Links), and approval emails and the welcome guide (Account Requests).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-app-guide/releases/download/v1.0.0/app-guide_1.0.0.0.zip",
+        "checksum": "1f1f1dc9957e5435f838158943743241",
+        "timestamp": "2026-12-26T22:45:29Z"
+      }
+    ]
+  }
+]

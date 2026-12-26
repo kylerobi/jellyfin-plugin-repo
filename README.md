@@ -16,7 +16,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Account Requests](https://github.com/kylerobi/jellyfin-plugin-account-requests) | Adds a "Request an account" link to the sign-in page. You approve or deny each request in the Dashboard, and new accounts get your chosen libraries and permissions, with optional emails, a Seerr account and a welcome guide. | 12 | Main |
 | [Custom Menu Links](https://github.com/kylerobi/jellyfin-plugin-custom-menu-links) | Adds your own links, such as a request site or a status page, to the web client's sidebar menu and optionally its top bar, with Material icons or your own images. | 12 | Main |
 | [Custom Tabs](https://github.com/kylerobi/jellyfin-plugin-custom-tabs) | Adds custom tabs to the top bar of the web client, and lets you reorder tabs and change their icons. | 12 (10.x: use the original author's repository) | Main |
-| [Jellyfin App Guide](https://github.com/kylerobi/jellyfin-plugin-app-guide) | Gives your users a public `/guide` page: they pick their phone, TV or computer and follow short steps to install a recommended app, sign in, or add your server to their home screen. | 12 | **Beta only** |
+| [Jellyfin App Guide](https://github.com/kylerobi/jellyfin-plugin-app-guide) | Gives your users a public `/guide` page: they pick their phone, TV or computer and follow short steps to install a recommended app, sign in, or add your server to their home screen. | 12 | Main |
 | [Email Hub](https://github.com/kylerobi/jellyfin-plugin-email-hub) | Emails people when something they requested in Seerr is ready to watch, and gives other plugins and scripts one shared way to send email. | 12 | Main |
 | [Enhanced Session Cleaner](https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner) | Signs out devices that haven't been used for a while, with separate limits for browsers, TVs and other apps. Shows active sessions in the Dashboard and can stop videos that stay paused too long. | 12 | Main |
 | [Keep Watch History](https://github.com/kylerobi/jellyfin-plugin-keep-watch-history) | Keeps every user's watch history and the original date added when a movie or episode file is replaced, for example by Radarr or Sonarr, so it doesn't come back as unwatched or as recently added. | 12 | **Beta only** |
@@ -37,7 +37,7 @@ Every plugin needs the Jellyfin version shown in the table above. Beyond that:
 | --- | --- | --- |
 | Account Requests | Nothing else to install. | An SMTP mail server for approval and denial emails, a [Seerr](https://github.com/seerr-team/seerr) server to create accounts there, and a Cloudflare Turnstile key for spam protection. |
 | Custom Menu Links | Nothing else. | |
-| Jellyfin App Guide | Nothing else. | |
+| Jellyfin App Guide | Nothing else to install. | Custom Menu Links, Account Requests or Wizarr Invites, to link to the guide from the sidebar menu, account emails and invites. |
 | Custom Tabs | [File Transformation](#recommended-plugins) (v2.2.1.0 or newer), installed first. | |
 | Email Hub | An SMTP mail server (port 587 with STARTTLS), and a [Seerr](https://github.com/seerr-team/seerr) server for the request emails. | Password Reset or Account Requests, to use the email addresses they hold. |
 | Enhanced Session Cleaner | Nothing else. | |
@@ -45,7 +45,7 @@ Every plugin needs the Jellyfin version shown in the table above. Beyond that:
 | KefinTweaks Local | [JavaScript Injector](#recommended-plugins), which loads KefinTweaks into the web client. | |
 | Missing Primary Images | Nothing else. It uses the image providers already enabled in your libraries. | |
 | Password Reset | An SMTP mail server (port 587 with STARTTLS) to send reset links, and an email address for each user. | A Seerr server, to find users' email addresses. |
-| Wizarr Invites | A running [Wizarr](https://github.com/wizarrrr/wizarr) server that Jellyfin can reach, for example on the same Docker network. | A separate public address for invites. If you use a reverse proxy, it must pass the original `Host` header to Jellyfin. |
+| Wizarr Invites | A running [Wizarr](https://github.com/wizarrrr/wizarr) server that Jellyfin can reach, for example on the same Docker network. | Jellyfin App Guide, to show its guide after someone joins. A separate public address for invites. If you use a reverse proxy, it must pass the original `Host` header to Jellyfin. |
 | Agent Access | Nothing else. | |
 
 The recommended plugins have their own requirements: Media Bar needs File Transformation, and Home Screen Sections needs File Transformation and Plugin Pages. Collection Sections is an extension for Home Screen Sections. See each plugin's page for details.
@@ -79,7 +79,7 @@ New and untested plugins go in a separate beta repository first. To try them, ad
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest-beta.json
 ```
 
-Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Menu Links, Custom Tabs, Email Hub, Password Reset and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
+Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Menu Links, Custom Tabs, Email Hub, Jellyfin App Guide, Password Reset and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
 
 ## How it stays up to date
 

@@ -17,7 +17,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Custom Menu Links](https://github.com/kylerobi/jellyfin-plugin-custom-menu-links) | Adds your own links, with icons, to the sidebar menu of the web client. | 12 | Main |
 | [Custom Tabs](https://github.com/kylerobi/jellyfin-plugin-custom-tabs) | Adds custom tabs to the top bar of the web client, and lets you reorder tabs and change their icons. | 12 (10.x: use the original author's repository) | Main |
 | [Jellyfin App Guide](https://github.com/kylerobi/jellyfin-plugin-app-guide) | A public `/guide` page with the apps you recommend and steps for adding your Jellyfin website to a phone or tablet's home screen. | 12 | **Beta only** |
-| [Email Hub](https://github.com/kylerobi/jellyfin-plugin-email-hub) | Emails people when something they requested in Seerr is ready to watch, and gives other plugins and scripts one shared way to send email. | 12 | **Beta only** |
+| [Email Hub](https://github.com/kylerobi/jellyfin-plugin-email-hub) | Emails people when something they requested in Seerr is ready to watch, and gives other plugins and scripts one shared way to send email. | 12 | Main |
 | [Enhanced Session Cleaner](https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner) | Removes old sessions automatically, shows active sessions in the Dashboard and can stop playback that stays paused too long. | 12 | Main |
 | [Keep Watch History](https://github.com/kylerobi/jellyfin-plugin-keep-watch-history) | Keeps every user's watch history and the original date added when a movie or episode file is replaced, for example by Radarr or Sonarr, so it doesn't come back as unwatched or as recently added. | 12 | **Beta only** |
 | [KefinTweaks Local](https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local) | Downloads KefinTweaks releases and serves them from your own server, updating them from a scheduled task. | 12 | Main |
@@ -79,7 +79,7 @@ New and untested plugins go in a separate beta repository first. To try them, ad
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest-beta.json
 ```
 
-Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Menu Links, Custom Tabs, Password Reset and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
+Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Menu Links, Custom Tabs, Email Hub, Password Reset and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
 
 ## How it stays up to date
 

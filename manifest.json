@@ -2,8 +2,8 @@
   {
     "guid": "e7320961-a331-4df7-83c5-419a2475020b",
     "name": "Account Requests",
-    "description": "Adds a \"Request an account\" link to the sign-in page. People fill in their name, email, username and password; you approve or deny each request in the Dashboard. Approved accounts get your default library access and permissions, an optional Seerr account, an optional email, and a welcome guide (with Wizarr import).",
-    "overview": "Let people request an account, and approve them in the Dashboard.",
+    "description": "Adds a \"Request an account\" link to the sign-in page. People enter their name and email and choose a username and password; nobody gets in until you approve them in the Dashboard. Approved accounts get the libraries and permissions you chose. Optional extras: approval and denial emails with your logo and colours, a Seerr account, a welcome guide (you can import your steps from Wizarr), and a Cloudflare Turnstile check against spam.",
+    "overview": "Let people ask for an account, and approve or deny them in the Dashboard.",
     "owner": "kylerobi",
     "category": "General",
     "versions": [
@@ -120,8 +120,8 @@
   {
     "guid": "54c0f82b-0b23-424e-9a7f-c8430682c172",
     "name": "Custom Menu Links",
-    "description": "Adds your own links to the sidebar menu of the Jellyfin web client, each with a name, a Material icon and an address. Manage them from the dashboard: add, reorder, hide or delete links without editing config.json, and they survive container and web client updates.",
-    "overview": "Add your own links to the Jellyfin sidebar menu.",
+    "description": "Adds your own links to the Jellyfin web client, such as a request site, a status page or a help page. Links appear in the sidebar menu and, if you choose, in the top bar. Each one gets a name, an address and a Material icon or your own uploaded image, which can match your theme's colour. Add, reorder, hide or delete links from the Dashboard, with a preview. There's no config.json to edit, and links stay after Jellyfin updates.",
+    "overview": "Add your own links and icons to Jellyfin's sidebar menu and top bar.",
     "owner": "kylerobi",
     "category": "General",
     "versions": [
@@ -193,8 +193,8 @@
   {
     "guid": "51525091-B789-4243-9A9A-123456789ABC",
     "name": "Enhanced Session Cleaner",
-    "description": "Automatically removes sessions older than a configured limit. New features: View active sessions in the dashboard. Manually disconnect/kill specific sessions. Separate cleanup rules for web, TV and other clients. Optionally stop videos that stay paused too long without signing the client out.",
-    "overview": "Removes old sessions and allows manual session management.",
+    "description": "Signs out devices that haven't been used for a while, so your list of sessions stays short. Set how many days to keep web browsers, TVs and other apps, each with its own limit. A Dashboard page shows every active session, with a button to sign one out straight away. It can also stop videos that stay paused too long: the person stays signed in and keeps their place. That part is off until you turn it on.",
+    "overview": "Clean up old sessions, sign devices out, and stop playback left paused.",
     "owner": "Trewqa",
     "category": "Administration",
     "versions": [
@@ -314,8 +314,8 @@
   {
     "guid": "74fd02ad-e01a-4833-b88b-d85d8cf59157",
     "name": "Password Reset",
-    "description": "Replaces Jellyfin's \"Forgot password\" with email reset. People get a single-use reset link by email (address saved in the plugin, from Account Requests, or from Seerr) that opens a page where they choose a new password that meets your rules. People with no email address are asked for one after they sign in.",
-    "overview": "Email password reset links, with your password rules.",
+    "description": "Replaces Jellyfin's \"Forgot password\" with a reset link sent by email. The link works once and opens a page where the person chooses a new password, with your password rules shown as they type. Email addresses can be saved in the plugin or found through Account Requests or Seerr, and people without one are asked for it after they sign in. From the Dashboard you can manage addresses, send reset links and set the rules. Needs a mail server, or the Email Hub plugin.",
+    "overview": "Let people reset a forgotten password by email, following your rules.",
     "owner": "kylerobi",
     "category": "General",
     "versions": [

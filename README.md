@@ -16,6 +16,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Account Requests](https://github.com/kylerobi/jellyfin-plugin-account-requests) | Adds a "Request an account" link to the sign-in page; an administrator approves or denies each request in the Dashboard. | 12 | Main |
 | [Custom Menu Links](https://github.com/kylerobi/jellyfin-plugin-custom-menu-links) | Adds your own links, with icons, to the sidebar menu of the web client. | 12 | Main |
 | [Custom Tabs](https://github.com/kylerobi/jellyfin-plugin-custom-tabs) | Adds custom tabs to the top bar of the web client, and lets you reorder tabs and change their icons. | 12 (10.x: use the original author's repository) | Main |
+| [Jellyfin App Guide](https://github.com/kylerobi/jellyfin-plugin-app-guide) | A public `/guide` page with the apps you recommend and steps for adding your Jellyfin website to a phone or tablet's home screen. | 12 | **Beta only** |
 | [Email Hub](https://github.com/kylerobi/jellyfin-plugin-email-hub) | Emails people when something they requested in Seerr is ready to watch, and gives other plugins and scripts one shared way to send email. | 12 | **Beta only** |
 | [Enhanced Session Cleaner](https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner) | Removes old sessions automatically, shows active sessions in the Dashboard and can stop playback that stays paused too long. | 12 | Main |
 | [Keep Watch History](https://github.com/kylerobi/jellyfin-plugin-keep-watch-history) | Keeps every user's watch history and the original date added when a movie or episode file is replaced, for example by Radarr or Sonarr, so it doesn't come back as unwatched or as recently added. | 12 | **Beta only** |
@@ -36,6 +37,7 @@ Every plugin needs the Jellyfin version shown in the table above. Beyond that:
 | --- | --- | --- |
 | Account Requests | Nothing else to install. | An SMTP mail server for approval and denial emails, a [Seerr](https://github.com/seerr-team/seerr) server to create accounts there, and a Cloudflare Turnstile key for spam protection. |
 | Custom Menu Links | Nothing else. | |
+| Jellyfin App Guide | Nothing else. | |
 | Custom Tabs | [File Transformation](#recommended-plugins) (v2.2.1.0 or newer), installed first. | |
 | Email Hub | An SMTP mail server (port 587 with STARTTLS), and a [Seerr](https://github.com/seerr-team/seerr) server for the request emails. | Password Reset or Account Requests, to use the email addresses they hold. |
 | Enhanced Session Cleaner | Nothing else. | |

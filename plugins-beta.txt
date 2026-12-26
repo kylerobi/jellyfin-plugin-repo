@@ -10,3 +10,4 @@ https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-account-requests/main
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-agent-access/main/manifest-beta.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-keep-watch-history/main/manifest-beta.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-email-hub/main/manifest-beta.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-app-guide/main/manifest-beta.json

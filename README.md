@@ -13,17 +13,17 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | Plugin | What it does | Jellyfin | Catalog |
 | --- | --- | --- | --- |
 | [Agent Access](https://github.com/kylerobi/jellyfin-plugin-agent-access) | Gives AI assistants and scripts a limited, revocable token: reads are scoped and secrets hidden, and every change waits for an administrator to approve it in the Dashboard. | 12 | Main |
-| [Account Requests](https://github.com/kylerobi/jellyfin-plugin-account-requests) | Adds a "Request an account" link to the sign-in page; an administrator approves or denies each request in the Dashboard. | 12 | Main |
-| [Custom Menu Links](https://github.com/kylerobi/jellyfin-plugin-custom-menu-links) | Adds your own links, with icons, to the sidebar menu of the web client. | 12 | Main |
+| [Account Requests](https://github.com/kylerobi/jellyfin-plugin-account-requests) | Adds a "Request an account" link to the sign-in page. You approve or deny each request in the Dashboard, and new accounts get your chosen libraries and permissions, with optional emails, a Seerr account and a welcome guide. | 12 | Main |
+| [Custom Menu Links](https://github.com/kylerobi/jellyfin-plugin-custom-menu-links) | Adds your own links, such as a request site or a status page, to the web client's sidebar menu and optionally its top bar, with Material icons or your own images. | 12 | Main |
 | [Custom Tabs](https://github.com/kylerobi/jellyfin-plugin-custom-tabs) | Adds custom tabs to the top bar of the web client, and lets you reorder tabs and change their icons. | 12 (10.x: use the original author's repository) | Main |
-| [Jellyfin App Guide](https://github.com/kylerobi/jellyfin-plugin-app-guide) | A public `/guide` page with the apps you recommend and steps for adding your Jellyfin website to a phone or tablet's home screen. | 12 | **Beta only** |
+| [Jellyfin App Guide](https://github.com/kylerobi/jellyfin-plugin-app-guide) | Gives your users a public `/guide` page: they pick their phone, TV or computer and follow short steps to install a recommended app, sign in, or add your server to their home screen. | 12 | **Beta only** |
 | [Email Hub](https://github.com/kylerobi/jellyfin-plugin-email-hub) | Emails people when something they requested in Seerr is ready to watch, and gives other plugins and scripts one shared way to send email. | 12 | Main |
-| [Enhanced Session Cleaner](https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner) | Removes old sessions automatically, shows active sessions in the Dashboard and can stop playback that stays paused too long. | 12 | Main |
+| [Enhanced Session Cleaner](https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner) | Signs out devices that haven't been used for a while, with separate limits for browsers, TVs and other apps. Shows active sessions in the Dashboard and can stop videos that stay paused too long. | 12 | Main |
 | [Keep Watch History](https://github.com/kylerobi/jellyfin-plugin-keep-watch-history) | Keeps every user's watch history and the original date added when a movie or episode file is replaced, for example by Radarr or Sonarr, so it doesn't come back as unwatched or as recently added. | 12 | **Beta only** |
 | [KefinTweaks Local](https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local) | Downloads KefinTweaks releases and serves them from your own server, updating them from a scheduled task. | 12 | Main |
 | [Missing Primary Images](https://github.com/kylerobi/Jellyfin-MissingImageFetcher) | Finds items with no Primary image and asks your image providers to fetch one. | 10.11, 12 | Main |
-| [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with an emailed single-use reset link that follows the administrator's password rules. | 12 | Main |
-| [Wizarr Invites](https://github.com/kylerobi/jellyfin-plugin-wizarr) | Serves Wizarr's invite sign-up at `/invite` on your Jellyfin address and manages invites from the Dashboard. | 12 | Main |
+| [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with a single-use reset link sent by email. The new password has to follow the rules you set. | 12 | Main |
+| [Wizarr Invites](https://github.com/kylerobi/jellyfin-plugin-wizarr) | Lets you invite people with a link from the Dashboard. They create their own account through Wizarr's sign-up pages at `/invite` on your Jellyfin address, while Wizarr itself stays off the internet. | 12 | Main |
 
 Plugins marked **Beta only** are only in the beta repository (see below) for now.
 

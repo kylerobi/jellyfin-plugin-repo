@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "0.1.0.109",
+        "changelog": "- Requests left now also shows on the Search page, on Jellyfin Enhanced's Recommendations and Requests, and on KefinTweaks' Discover.\n- Jellyfin Enhanced's Calendar marks the days you get requests back, and how many.\n- TV limits are now shown in seasons, the way Seerr counts them.\n- Seerr's address and API key can be taken from another plugin that already has them.\n- The next request you get back is shown for both movies and TV, not only when you have none left.\n- Jellyfin Enhanced's Calendar also shows how many requests you have left.\n- Security: the Seerr key is no longer sent on when Seerr's address redirects to a different port on the same server.\n- Security: repeated requests can't flood Seerr or Jellyfin's log, and the log never contains the key or Seerr's error texts.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-seerr-quota/releases/download/beta-0.1.0.109/seerr-quota_0.1.0.109.zip",
+        "checksum": "4d2820b79dcecb332ba529acca20a401",
+        "timestamp": "2026-12-27T10:07:16Z"
+      },
+      {
         "version": "0.1.0.107",
         "changelog": "- Requests left now also shows on the Search page, on Jellyfin Enhanced's Recommendations and Requests, and on KefinTweaks' Discover.\n- Jellyfin Enhanced's Calendar marks the days you get requests back, and how many.\n- TV limits are now shown in seasons, the way Seerr counts them.\n- Seerr's address and API key can be taken from another plugin that already has them.\n- The next request you get back is shown for both movies and TV, not only when you have none left.\n- Jellyfin Enhanced's Calendar also shows how many requests you have left.",
         "targetAbi": "12.0.0.0",

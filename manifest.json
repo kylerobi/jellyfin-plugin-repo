@@ -457,6 +457,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/password-reset.png"
   },
   {
+    "guid": "3c6f1d2e-8a47-4b59-9e0d-5b7a2f1c4d86",
+    "name": "Seerr Quota",
+    "description": "Shows each person how many Seerr requests they have left and when they get more: on their profile page and Search, and in Jellyfin Enhanced (Recommendations, Requests and Calendar) and KefinTweaks (Discover). Each person sees only their own numbers.",
+    "overview": "Show people their Seerr request limits inside Jellyfin.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First production release.\n- Shows how many Seerr movie and TV season requests you have left, and when you get more, on your profile page and on Search.\n- Also shows them in Jellyfin Enhanced (Recommendations, Requests and Calendar) and KefinTweaks (Discover), if you use those.\n- The Seerr address and API key can come from a plugin that already has them.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-seerr-quota/releases/download/v1.0.0/seerr-quota_1.0.0.0.zip",
+        "checksum": "09b616d366f3f66ccc87b9c7e714b614",
+        "timestamp": "2026-12-27T10:45:14Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/seerr-quota.png"
+  },
+  {
     "guid": "0cd6f4b8-dc11-478f-b7e9-0d10cd1aeee9",
     "name": "Wizarr Invites",
     "description": "Create an invite link in the Jellyfin Dashboard and send it. The person opens it on your Jellyfin address, chooses a username and password, and follows Wizarr's setup steps. You choose how long the link and the account last, and which libraries they get. Only the pages invited people need are public; Wizarr's admin pages and API can't be reached through Jellyfin. You can also add an invite link to the sign-in page and restyle the invite pages. Needs a running Wizarr server that Jellyfin can reach.",

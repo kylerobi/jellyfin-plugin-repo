@@ -2,8 +2,8 @@
   {
     "guid": "3c6f1d2e-8a47-4b59-9e0d-5b7a2f1c4d86",
     "name": "Seerr Quota",
-    "description": "Shows each person how many Seerr requests they have left, and when the next one comes back, on their Jellyfin profile page. Each person sees only their own numbers.",
-    "overview": "Show Seerr request limits on each profile page.",
+    "description": "Shows each person how many Seerr requests they have left and when they get more: on their profile page and Search, and in Jellyfin Enhanced (Recommendations, Requests and Calendar) and KefinTweaks (Discover). Each person sees only their own numbers.",
+    "overview": "Show people their Seerr request limits inside Jellyfin.",
     "owner": "kylerobi",
     "category": "General",
     "versions": [

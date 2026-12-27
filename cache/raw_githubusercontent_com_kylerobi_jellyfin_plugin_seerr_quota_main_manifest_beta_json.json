@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "3c6f1d2e-8a47-4b59-9e0d-5b7a2f1c4d86",
+    "name": "Seerr Quota",
+    "description": "Shows each person how many Seerr requests they have left, and when the next one comes back, on their Jellyfin profile page. Each person sees only their own numbers.",
+    "overview": "Show Seerr request limits on each profile page.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "0.1.0.102",
+        "changelog": "- Seerr Quota: show each person their Seerr request limits on their profile page",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-seerr-quota/releases/download/beta-0.1.0.102/seerr-quota_0.1.0.102.zip",
+        "checksum": "fcad99791e45326dea706e3bc81f4077",
+        "timestamp": "2026-12-27T09:18:55Z"
+      }
+    ]
+  }
+]

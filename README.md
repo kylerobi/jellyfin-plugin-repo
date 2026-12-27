@@ -19,13 +19,11 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Jellyfin App Guide](https://github.com/kylerobi/jellyfin-plugin-app-guide) | Gives your users a public `/guide` page: they pick their phone, TV or computer and follow short steps to install a recommended app, sign in, or add your server to their home screen. | 12 | Main |
 | [Email Hub](https://github.com/kylerobi/jellyfin-plugin-email-hub) | Emails people when something they requested in Seerr is ready to watch, and gives other plugins and scripts one shared way to send email. | 12 | Main |
 | [Enhanced Session Cleaner](https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner) | Signs out devices that haven't been used for a while, with separate limits for browsers, TVs and other apps. Shows active sessions in the Dashboard and can stop videos that stay paused too long. | 12 | Main |
-| [Keep Watch History](https://github.com/kylerobi/jellyfin-plugin-keep-watch-history) | Keeps every user's watch history and the original date added when a movie or episode file is replaced, for example by Radarr or Sonarr, so it doesn't come back as unwatched or as recently added. | 12 | **Beta only** |
+| [Keep Watch History](https://github.com/kylerobi/jellyfin-plugin-keep-watch-history) | Keeps every user's watch history and the original date added when a movie or episode file is replaced, for example by Radarr or Sonarr, so it doesn't come back as unwatched or as recently added. | 12 | Main |
 | [KefinTweaks Local](https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local) | Downloads KefinTweaks releases and serves them from your own server, updating them from a scheduled task. | 12 | Main |
 | [Missing Primary Images](https://github.com/kylerobi/Jellyfin-MissingImageFetcher) | Finds items with no Primary image and asks your image providers to fetch one. | 10.11, 12 | Main |
 | [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with a single-use reset link sent by email. The new password has to follow the rules you set. | 12 | Main |
 | [Wizarr Invites](https://github.com/kylerobi/jellyfin-plugin-wizarr) | Lets you invite people with a link from the Dashboard. They create their own account through Wizarr's sign-up pages at `/invite` on your Jellyfin address, while Wizarr itself stays off the internet. | 12 | Main |
-
-Plugins marked **Beta only** are only in the beta repository (see below) for now.
 
 Each plugin's own repository URL still works, so existing installs don't need to change anything. Don't add both this catalog and a plugin's own URL, or Jellyfin lists that plugin twice.
 
@@ -79,7 +77,7 @@ New and untested plugins go in a separate beta repository first. To try them, ad
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest-beta.json
 ```
 
-Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Menu Links, Custom Tabs, Email Hub, Jellyfin App Guide, Password Reset and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
+Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Menu Links, Custom Tabs, Email Hub, Jellyfin App Guide, Keep Watch History, Password Reset and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
 
 ## How it stays up to date
 

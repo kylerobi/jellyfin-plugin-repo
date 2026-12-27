@@ -1072,6 +1072,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/password-reset.png"
   },
   {
+    "guid": "acec5daf-9f9c-442d-a8b0-b2ed75a30a9d",
+    "name": "Restart When Idle",
+    "description": "Keeps a restart from cutting off people who are watching. When you press Restart in the Dashboard, Jellyfin waits until nobody has been streaming for a minute and then restarts. A Dashboard page shows who is still streaming, and lets you set a time to restart anyway (viewers get a message on screen 5 minutes and 1 minute before), restart now or cancel.",
+    "overview": "Makes Jellyfin's Restart button wait until nobody is streaming.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "0.1.0.102",
+        "changelog": "- First beta: Jellyfin's Restart button now waits until nobody is streaming. See who is still watching, set a latest restart time with on-screen warnings, restart now or cancel.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-restart-when-idle/releases/download/beta-0.1.0.102/restart-when-idle_0.1.0.102.zip",
+        "checksum": "954e8bc74a376b6a12a205ab38cfaa1c",
+        "timestamp": "2026-12-27T02:33:15Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/restart-when-idle.png"
+  },
+  {
     "guid": "0cd6f4b8-dc11-478f-b7e9-0d10cd1aeee9",
     "name": "Wizarr Invites",
     "description": "Create an invite link in the Jellyfin Dashboard and send it. The person opens it on your Jellyfin address, chooses a username and password, and follows Wizarr's setup steps. You choose how long the link and the account last, and which libraries they get. Only the pages invited people need are public; Wizarr's admin pages and API can't be reached through Jellyfin. You can also add an invite link to the sign-in page and restyle the invite pages. Needs a running Wizarr server that Jellyfin can reach.",

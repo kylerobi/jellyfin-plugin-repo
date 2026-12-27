@@ -23,6 +23,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [KefinTweaks Local](https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local) | Downloads KefinTweaks releases and serves them from your own server, updating them from a scheduled task. | 12 | Main |
 | [Missing Primary Images](https://github.com/kylerobi/Jellyfin-MissingImageFetcher) | Finds items with no Primary image and asks your image providers to fetch one. | 10.11, 12 | Main |
 | [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with a single-use reset link sent by email. The new password has to follow the rules you set. | 12 | Main |
+| [Restart When Idle](https://github.com/kylerobi/jellyfin-plugin-restart-when-idle) | Makes Jellyfin's Restart button wait until nobody is streaming, with the option to warn viewers and restart at a set time. | 12 | Beta |
 | [Wizarr Invites](https://github.com/kylerobi/jellyfin-plugin-wizarr) | Lets you invite people with a link from the Dashboard. They create their own account through Wizarr's sign-up pages at `/invite` on your Jellyfin address, while Wizarr itself stays off the internet. | 12 | Main |
 
 Each plugin's own repository URL still works, so existing installs don't need to change anything. Don't add both this catalog and a plugin's own URL, or Jellyfin lists that plugin twice.
@@ -43,6 +44,7 @@ Every plugin needs the Jellyfin version shown in the table above. Beyond that:
 | KefinTweaks Local | [JavaScript Injector](#recommended-plugins), which loads KefinTweaks into the web client. | |
 | Missing Primary Images | Nothing else. It uses the image providers already enabled in your libraries. | |
 | Password Reset | An SMTP mail server (port 587 with STARTTLS) to send reset links, and an email address for each user. | A Seerr server, to find users' email addresses. |
+| Restart When Idle | Nothing else. | |
 | Wizarr Invites | A running [Wizarr](https://github.com/wizarrrr/wizarr) server that Jellyfin can reach, for example on the same Docker network. | Jellyfin App Guide, to show its guide after someone joins. A separate public address for invites. If you use a reverse proxy, it must pass the original `Host` header to Jellyfin. |
 | Agent Access | Nothing else. | |
 

@@ -59,6 +59,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.1.0.0",
+        "changelog": "New: tests. An assistant can now ask to run read-only checks on your server. The approval card lists every check and exactly what comes back, the full answers never reach the assistant, and History shows what was sent back. Also: approving a change that keeps text containing a hidden server address keeps the real address.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-agent-access/releases/download/v1.1.0/agent-access_1.1.0.0.zip",
+        "checksum": "a343f8cfe12812188cc8a430b2e84703",
+        "timestamp": "2026-12-27T00:22:58Z"
+      },
+      {
         "version": "1.0.7.0",
         "changelog": "Approving a change that keeps text containing a hidden server address (such as a link in the sign-in text) now keeps the real address instead of saving a blanked-out placeholder.",
         "targetAbi": "12.0.0.0",
@@ -153,6 +161,14 @@
     "category": "General",
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/custom-tabs.png",
     "versions": [
+      {
+        "version": "1.1.0.0",
+        "changelog": "New: edit the whole user menu (sections, order, names, icons, your own links) and hide entries that appear twice. Custom tabs and header icons can be shown in the user menu. New: tabs fill the header before the More menu is used, and phones get a More menu for header icons. The header fades in once it is ready, with no blinking tabs or second reload. Fixed: KefinTweaks tabs disappearing, and Jellyfin Enhanced buttons landing on the breadcrumbs. The settings page is split into sections.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.1.0/custom-tabs_1.1.0.0.zip",
+        "checksum": "2d6fc03ea2ac266f0965f0bfba8d1a2c",
+        "timestamp": "2026-12-27T00:23:20Z"
+      },
       {
         "version": "1.0.2.0",
         "changelog": "- Fixes tabs being saved twice (and shown twice in the header) after the settings page was opened again. Existing duplicates are removed automatically.",
@@ -354,6 +370,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.3.1.0",
+        "changelog": "The sign-in page now keeps Jellyfin's own Forgot password until a test email has been sent successfully from the Email tab. After updating, send one test email from the Email tab; changing the mail settings later means testing again. Opening the reset page directly before then says reset is not available instead of claiming an email was sent.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-password-reset/releases/download/v1.3.1/password-reset_1.3.1.0.zip",
+        "checksum": "a1e9d65dde2d10ccdbb7769257409a82",
+        "timestamp": "2026-12-27T00:22:02Z"
+      },
       {
         "version": "1.3.0.0",
         "changelog": "- New option to send emails through the Email Hub plugin (in beta), so its mail server, logo, colours and banner are used. Off by default.\n- Security: the Seerr key is no longer sent on if Seerr's address redirects to another server.\n- Fixed: a problem saving the plugin's files can no longer stop Jellyfin or keep it from starting.\n- The record of the last working mail test is now readable only by Jellyfin.",

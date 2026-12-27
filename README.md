@@ -24,10 +24,24 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Missing Primary Images](https://github.com/kylerobi/Jellyfin-MissingImageFetcher) | Finds items with no Primary image and asks your image providers to fetch one. | 10.11, 12 | Main |
 | [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with a single-use reset link sent by email. The new password has to follow the rules you set. | 12 | Main |
 | [Restart When Idle](https://github.com/kylerobi/jellyfin-plugin-restart-when-idle) | Makes Jellyfin's Restart button wait until nobody is streaming, with the option to warn viewers and restart at a set time. | 12 | Beta |
-| [Seerr Quota](https://github.com/kylerobi/jellyfin-plugin-seerr-quota) | Shows each person how many Seerr requests they have left and when they get more, on their profile page and Search, and in Jellyfin Enhanced and KefinTweaks. | 12 | Beta |
+| [Seerr Quota](https://github.com/kylerobi/jellyfin-plugin-seerr-quota) | Shows each person how many Seerr requests they have left and when they get more, on their profile page and Search, and in Jellyfin Enhanced and KefinTweaks. | 12 | Main |
 | [Wizarr Invites](https://github.com/kylerobi/jellyfin-plugin-wizarr) | Lets you invite people with a link from the Dashboard. They create their own account through Wizarr's sign-up pages at `/invite` on your Jellyfin address, while Wizarr itself stays off the internet. | 12 | Main |
 
 Each plugin's own repository URL still works, so existing installs don't need to change anything. Don't add both this catalog and a plugin's own URL, or Jellyfin lists that plugin twice.
+
+## Screenshots
+
+### Seerr Quota
+
+On the profile page:
+
+![Seerr requests left on the profile page](https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-seerr-quota/main/docs/screenshots/profile-requests-left.png)
+
+On Jellyfin Enhanced's Calendar, with the days more requests come back:
+
+![Days requests come back on the calendar](https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-seerr-quota/main/docs/screenshots/calendar.png)
+
+More, including Search and KefinTweaks' Discover, are in the [Seerr Quota README](https://github.com/kylerobi/jellyfin-plugin-seerr-quota#readme). The other plugins' screenshots are in their own READMEs, linked in the table above.
 
 ## What each plugin needs
 
@@ -81,7 +95,7 @@ New and untested plugins go in a separate beta repository first. To try them, ad
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest-beta.json
 ```
 
-Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Menu Links, Custom Tabs, Email Hub, Jellyfin App Guide, Keep Watch History, Password Reset and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
+Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Menu Links, Custom Tabs, Email Hub, Jellyfin App Guide, Keep Watch History, Password Reset, Seerr Quota and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
 
 ## How it stays up to date
 

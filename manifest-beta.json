@@ -1241,6 +1241,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/seerr-quota.png"
   },
   {
+    "guid": "b0a5a6c5-7d0e-4c39-9d3b-6a2f4f1b8e57",
+    "name": "Subtitle Timing Fix",
+    "description": "Fixes subtitles that are too early or too late. Someone picks \"Fix the timing\" for an episode or movie, the plugin listens to a small part of the audio, finds the same moment in the subtitles and moves the whole file by the difference. It also works when the subtitles are in another language than the audio. When it isn't sure, it leaves the file alone and an administrator can match a line by hand in the settings. Every change can be undone. Needs Jellyfin on Linux, which includes the Docker image.",
+    "overview": "Moves subtitles that are too early or too late to the right time.",
+    "owner": "kylerobi",
+    "category": "Subtitles",
+    "versions": [
+      {
+        "version": "0.1.0.103",
+        "changelog": "- First version. Fixes subtitles that are too early or too late, from the report window or the ⋮ menu, with matching by hand in the settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-timing-fix/releases/download/beta-0.1.0.103/subtitle-timing-fix_0.1.0.103.zip",
+        "checksum": "c64cee898c33f3545fcdcb1b40014c79",
+        "timestamp": "2026-12-28T18:06:59Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/subtitle-timing-fix.png"
+  },
+  {
     "guid": "0cd6f4b8-dc11-478f-b7e9-0d10cd1aeee9",
     "name": "Wizarr Invites",
     "description": "Create an invite link in the Jellyfin Dashboard and send it. The person opens it on your Jellyfin address, chooses a username and password, and follows Wizarr's setup steps. You choose how long the link and the account last, and which libraries they get. Only the pages invited people need are public; Wizarr's admin pages and API can't be reached through Jellyfin. You can also add an invite link to the sign-in page and restyle the invite pages. Needs a running Wizarr server that Jellyfin can reach.",

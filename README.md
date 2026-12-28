@@ -25,6 +25,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with a single-use reset link sent by email. The new password has to follow the rules you set. | 12 | Main |
 | [Restart When Idle](https://github.com/kylerobi/jellyfin-plugin-restart-when-idle) | Makes Jellyfin's Restart button wait until nobody is streaming, with the option to warn viewers and restart at a set time. | 12 | Beta |
 | [Seerr Quota](https://github.com/kylerobi/jellyfin-plugin-seerr-quota) | Shows each person how many Seerr requests they have left and when they get more, on their profile page and Search, and in Jellyfin Enhanced and KefinTweaks. | 12 | Main |
+| [Subtitle Timing Fix](https://github.com/kylerobi/jellyfin-plugin-subtitle-timing-fix) | Moves subtitles that are too early or too late to the right time: pick an episode or movie, and it listens to a little of the audio and shifts the whole file. Works across languages, with undo and matching by hand. | 12 | Beta |
 | [Wizarr Invites](https://github.com/kylerobi/jellyfin-plugin-wizarr) | Lets you invite people with a link from the Dashboard. They create their own account through Wizarr's sign-up pages at `/invite` on your Jellyfin address, while Wizarr itself stays off the internet. | 12 | Main |
 
 Each plugin's own repository URL still works, so existing installs don't need to change anything. Don't add both this catalog and a plugin's own URL, or Jellyfin lists that plugin twice.
@@ -61,6 +62,7 @@ Every plugin needs the Jellyfin version shown in the table above. Beyond that:
 | Password Reset | An SMTP mail server (port 587 with STARTTLS) to send reset links, and an email address for each user. | A Seerr server, to find users' email addresses. |
 | Restart When Idle | Nothing else. | |
 | Seerr Quota | A [Seerr](https://github.com/seerr-team/seerr) server that Jellyfin can reach, and its API key. | Jellyfin Enhanced (Recommendations, Requests and Calendar), KefinTweaks (Discover), or Account Requests, Password Reset, Email Hub or Jellyfin Enhanced to take the Seerr details from. |
+| Subtitle Timing Fix | Jellyfin on Linux (including Docker), allowed to write in the folder where the subtitles are. | Jellyfin Enhanced with Seerr, to offer the fix in its report window. A graphics card, to recognize words faster. |
 | Wizarr Invites | A running [Wizarr](https://github.com/wizarrrr/wizarr) server that Jellyfin can reach, for example on the same Docker network. | Jellyfin App Guide, to show its guide after someone joins. A separate public address for invites. If you use a reverse proxy, it must pass the original `Host` header to Jellyfin. |
 | Agent Access | Nothing else. | |
 

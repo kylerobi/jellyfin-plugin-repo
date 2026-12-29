@@ -1265,6 +1265,14 @@
     "category": "Subtitles",
     "versions": [
       {
+        "version": "1.0.0.130",
+        "changelog": "- Forced subtitles are now fixed too, also in syncs and new videos. The plugin finds their lines in the video's full subtitles of the same language, matches those to the audio, and puts the forced lines at the same places. Without full subtitles it tries by listening, and leaves the file alone when that isn't clear.\n- Fixed: syncs gave up with \"These subtitles are for a different version of this video\" when the difference changes along the video, for example at ad breaks. They now listen in between and move every part by the right amount.\n- Subtitles that have a few scenes the video doesn't have can now be fixed too.\n- \"Try all again\" on the Sync now tab tries everything in the \"Couldn't be matched\" list once more, in the background.\n- Subtitles that were deleted, or whose video was, disappear from the \"Couldn't be matched\" list by themselves.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-timing-fix/releases/download/beta-1.0.0.130/subtitle-timing-fix_1.0.0.130.zip",
+        "checksum": "25e665b570fa857730a2212c22e5f6e3",
+        "timestamp": "2026-12-29T08:34:01Z"
+      },
+      {
         "version": "1.0.0.127",
         "changelog": "- Forced subtitles are now fixed too, also in syncs and new videos. The plugin finds their lines in the video's full subtitles of the same language, matches those to the audio, and puts the forced lines at the same places. Without full subtitles it tries by listening, and leaves the file alone when that isn't clear.",
         "targetAbi": "12.0.0.0",

@@ -17,4 +17,4 @@ https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-live-subtitles/main/m
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-seerr-quota/main/manifest-beta.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-subtitle-timing-fix/main/manifest-beta.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-website-streams/main/manifest-beta.json
-https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-viewers-over-tasks/main/manifest-beta.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-task-guard/main/manifest-beta.json

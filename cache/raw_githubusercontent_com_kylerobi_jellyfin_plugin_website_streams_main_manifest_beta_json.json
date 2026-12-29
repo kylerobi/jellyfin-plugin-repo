@@ -2,11 +2,19 @@
   {
     "guid": "b7d1f0c4-5a0e-4c39-9d5e-2f6c81a3e7d4",
     "name": "Website Streams",
-    "description": "Adds a channel with videos and live streams from websites that offer them through an official API or feed: the Internet Archive, NASA, and any site with a video RSS or Atom feed. People can browse by category, find the videos in Jellyfin's own search, and play them in their usual app. You choose the websites, the categories and who sees the channel. Copy-protected streams aren't supported.",
+    "description": "Adds a channel with videos and live streams from websites that offer them through an official API or feed: the Internet Archive, NASA, and any site with a video RSS or Atom feed. People can browse by category, find the videos in Jellyfin's own search, and play them in their usual app. You choose the websites, the categories and who sees the channel. An optional page lists live Twitch channels and plays them in Twitch's own player. Copy-protected streams aren't supported.",
     "overview": "Browse, search and play videos from websites you choose.",
     "owner": "kylerobi",
     "category": "Channels",
     "versions": [
+      {
+        "version": "0.1.0.105",
+        "changelog": "- First beta: browse, search and play videos from the Internet Archive, NASA and any website with a video feed.\n- New Twitch page: browse and search live channels and watch them in Twitch's own player. Needs a free Twitch developer key, and works in a browser, not in TV apps.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-website-streams/releases/download/beta-0.1.0.105/website-streams_0.1.0.105.zip",
+        "checksum": "70f1e3c1299b6258b6d4d4b91ad7d21f",
+        "timestamp": "2026-12-29T05:14:55Z"
+      },
       {
         "version": "0.1.0.104",
         "changelog": "- First beta: browse, search and play videos from the Internet Archive, NASA and any website with a video feed.",

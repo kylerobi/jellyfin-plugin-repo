@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "bfe29317-be20-436d-9a17-09434667d7e1",
+    "name": "Live Subtitles",
+    "description": "Makes subtitles from the sound while someone watches Live TV, a movie or a show, for when there are none. People pick \"Live Subtitles\" in the video player's subtitle menu. The speech is turned into text on the server itself, on the graphics card (Intel, NVIDIA or AMD) or the processor. When the server is too busy, people are told that they aren't available at this time. Works in Jellyfin's web client and apps built on it. Needs Jellyfin on Linux, which includes the Docker image.",
+    "overview": "Makes subtitles from the sound while someone watches.",
+    "owner": "kylerobi",
+    "category": "Subtitles",
+    "versions": [
+      {
+        "version": "0.1.0.101",
+        "changelog": "- First version: subtitles made from the sound, for Live TV and for movies and shows without subtitles. Pick \"Live Subtitles\" in the video player's subtitle menu.\n- When the server is too busy for them, people are told that they aren't available at this time.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-live-subtitles/releases/download/beta-0.1.0.101/live-subtitles_0.1.0.101.zip",
+        "checksum": "a99a14dda002d30aecc83e861b68e65b",
+        "timestamp": "2026-12-29T10:17:58Z"
+      }
+    ]
+  }
+]

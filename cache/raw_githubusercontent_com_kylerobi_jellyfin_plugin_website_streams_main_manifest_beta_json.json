@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "b7d1f0c4-5a0e-4c39-9d5e-2f6c81a3e7d4",
+    "name": "Website Streams",
+    "description": "Adds a channel with videos and live streams from websites that offer them through an official API or feed: the Internet Archive, NASA, and any site with a video RSS or Atom feed. People can browse by category, find the videos in Jellyfin's own search, and play them in their usual app. You choose the websites, the categories and who sees the channel. Copy-protected streams aren't supported.",
+    "overview": "Browse, search and play videos from websites you choose.",
+    "owner": "kylerobi",
+    "category": "Channels",
+    "versions": [
+      {
+        "version": "0.1.0.104",
+        "changelog": "- First beta: browse, search and play videos from the Internet Archive, NASA and any website with a video feed.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-website-streams/releases/download/beta-0.1.0.104/website-streams_0.1.0.104.zip",
+        "checksum": "35fa276c313093bee791e89ccf2fc0d0",
+        "timestamp": "2026-12-29T04:49:01Z"
+      }
+    ]
+  }
+]

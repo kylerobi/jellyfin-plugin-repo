@@ -1372,6 +1372,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/subtitle-timing-fix.png"
   },
   {
+    "guid": "d54f3616-b2e7-4bbb-bfb9-05654f477b0c",
+    "name": "Viewers Over Tasks",
+    "description": "Makes heavy background work wait while people are watching. Trickplay images, the media segment scan and Intro Skipper's analysis pause when someone starts a video and carry on where they were once nobody is watching. A Dashboard page shows what is waiting, and can let it run anyway.",
+    "overview": "Pauses trickplay images and media segment scans while people are watching.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "0.1.0.103",
+        "changelog": "- First version. Trickplay images, the media segment scan and Intro Skipper's analysis wait while someone is watching a video, and carry on once nobody is.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-viewers-over-tasks/releases/download/beta-0.1.0.103/viewers-over-tasks_0.1.0.103.zip",
+        "checksum": "5efcf090f39436e2a96c9d08778266ec",
+        "timestamp": "2026-12-29T09:48:13Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/viewers-over-tasks.png"
+  },
+  {
     "guid": "b7d1f0c4-5a0e-4c39-9d5e-2f6c81a3e7d4",
     "name": "Website Streams",
     "description": "Adds a channel with videos and live streams from websites that offer them through an official API or feed: the Internet Archive, NASA, NOAA, Blender, any PeerTube website, and any site with a video RSS or Atom feed. People can browse by category, find the videos in Jellyfin's own search, and play them in their usual app. You choose the websites, the categories and who sees the channel. An optional page lists live Twitch channels and plays them in Twitch's own player. Copy-protected streams aren't supported.",

@@ -1273,6 +1273,14 @@
     "category": "Subtitles",
     "versions": [
       {
+        "version": "1.1.0.148",
+        "changelog": "- Works next to the new Live Subtitles plugin: they take turns on the graphics card.\n- A speech model that Live Subtitles already downloaded is used from there, instead of downloading it twice.\n- Subtitles that belong to another episode or movie are now recognized, with the episode that has the right ones. You can preview them next to what is said, and delete them (with undo).\n- Translated subtitles, such as for anime, can follow the subtitles inside the video when listening isn't enough.\n- Fixed: TV captions that repeat the previous line could end up about 3 seconds off.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-timing-fix/releases/download/beta-1.1.0.148/subtitle-timing-fix_1.1.0.148.zip",
+        "checksum": "d0d2b3d219d1485517a823c3d04f4fba",
+        "timestamp": "2026-12-29T10:16:09Z"
+      },
+      {
         "version": "1.1.0.140",
         "changelog": "- New: subtitles made from the sound, for Live TV and for movies and shows without subtitles. Turn it on under Settings, then pick \"Make subtitles from the sound\" in the video player's subtitle menu.\n- When the server is too busy for them, people are told that they aren't available at this time.\n- The subtitles made from the sound are now called Live Subtitles, in the subtitle menu and in the settings.",
         "targetAbi": "12.0.0.0",

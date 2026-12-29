@@ -1444,11 +1444,19 @@
   {
     "guid": "b7d1f0c4-5a0e-4c39-9d5e-2f6c81a3e7d4",
     "name": "Website Streams",
-    "description": "Adds a channel with videos and live streams from websites that offer them through an official API or feed: the Internet Archive, NASA, NOAA, Blender, any PeerTube website, and any site with a video RSS or Atom feed. People can browse by category, find the videos in Jellyfin's own search, and play them in their usual app. You choose the websites, the categories and who sees the channel. An optional page lists live Twitch channels and plays them in Twitch's own player. Copy-protected streams aren't supported.",
+    "description": "Adds a channel with videos and live streams from websites that offer them through an official API or feed: the Internet Archive, NASA, NOAA, Blender, any PeerTube website, any site with a video RSS or Atom feed, and IPTV playlists (M3U). People can browse by category, find the videos in Jellyfin's own search, and play them in their usual app. You choose the websites, the categories and who sees the channel. An optional page lists live Twitch channels and plays them in Twitch's own player. Copy-protected streams aren't supported.",
     "overview": "Browse, search and play videos from websites you choose.",
     "owner": "kylerobi",
     "category": "Channels",
     "versions": [
+      {
+        "version": "0.1.0.107",
+        "changelog": "- First beta: browse, search and play videos from the Internet Archive, NASA and any website with a video feed.\n- New Twitch page: browse and search live channels and watch them in Twitch's own player. Needs a free Twitch developer key, and works in a browser, not in TV apps.\n- Add a website by typing its address, or pick one from the menu.\n- New websites: NOAA Ocean Today, Blender's films, and any website that runs PeerTube.\n- Add IPTV playlists (M3U). Their own groups become the categories, and playlists with many groups get broad ones like Sports, News and Movies.\n- Live streams that never pause now start quickly instead of failing.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-website-streams/releases/download/beta-0.1.0.107/website-streams_0.1.0.107.zip",
+        "checksum": "18c0c73f5d4fc5cd0a3822368fbf4f41",
+        "timestamp": "2026-12-29T21:00:22Z"
+      },
       {
         "version": "0.1.0.106",
         "changelog": "- First beta: browse, search and play videos from the Internet Archive, NASA and any website with a video feed.\n- New Twitch page: browse and search live channels and watch them in Twitch's own player. Needs a free Twitch developer key, and works in a browser, not in TV apps.\n- Add a website by typing its address, or pick one from the menu.\n- New websites: NOAA Ocean Today, Blender's films, and any website that runs PeerTube.",

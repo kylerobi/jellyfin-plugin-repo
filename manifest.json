@@ -540,6 +540,14 @@
     "category": "Subtitles",
     "versions": [
       {
+        "version": "1.1.0.0",
+        "changelog": "Forced subtitles are fixed too, by following the full subtitles of the same language. Fixed: syncs often gave up with \"different version of this video\" when the difference changes along the video, for example at ad breaks. Subtitles with a few scenes the video does not have can be fixed as well. New: \"Try all again\" for everything that could not be matched, and deleted subtitles leave that list by themselves. Syncs are shown under Jellyfin's running tasks, with progress and a stop button, and can be given a schedule.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-timing-fix/releases/download/v1.1.0/subtitle-timing-fix_1.1.0.0.zip",
+        "checksum": "3d608ac95cc3e0165328981bfb200a53",
+        "timestamp": "2026-12-29T09:09:26Z"
+      },
+      {
         "version": "1.0.0.0",
         "changelog": "First full release.\n- Moves subtitles that are too early or too late to the right time by listening to a little of the audio.\n- Fix one from its menu, from the video player, or from the report window of Jellyfin Enhanced, or sync a season, a show or everything.\n- Checks several subtitles at the same time; Automatic picks a number that suits the server.\n- Can check new movies and episodes by itself (off by default), for the languages you choose.\n- Fixes can be undone for 30 days (you can change that). What can't be matched can be tried again or matched by hand.",
         "targetAbi": "12.0.0.0",

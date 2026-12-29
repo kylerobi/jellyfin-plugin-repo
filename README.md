@@ -31,20 +31,6 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 
 Each plugin's own repository URL still works, so existing installs don't need to change anything. Don't add both this catalog and a plugin's own URL, or Jellyfin lists that plugin twice.
 
-## Screenshots
-
-### Seerr Quota
-
-On the profile page:
-
-![Seerr requests left on the profile page](https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-seerr-quota/main/docs/screenshots/profile-requests-left.png)
-
-On Jellyfin Enhanced's Calendar, with the days more requests come back:
-
-![Days requests come back on the calendar](https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-seerr-quota/main/docs/screenshots/calendar.png)
-
-More, including Search and KefinTweaks' Discover, are in the [Seerr Quota README](https://github.com/kylerobi/jellyfin-plugin-seerr-quota#readme). The other plugins' screenshots are in their own READMEs, linked in the table above.
-
 ## What each plugin needs
 
 Every plugin needs the Jellyfin version shown in the table above. Beyond that:

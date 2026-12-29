@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "b0a5a6c5-7d0e-4c39-9d3b-6a2f4f1b8e57",
+    "name": "Subtitle Timing Fix",
+    "description": "Fixes subtitles that are too early or too late. Someone picks \"Fix the timing\" for an episode or movie, the plugin listens to a small part of the audio, finds the same moment in the subtitles and moves the whole file by the difference. It also works when the subtitles are in another language than the audio. When it isn't sure, it leaves the file alone and an administrator can match a line by hand in the settings. Every change can be undone. Needs Jellyfin on Linux, which includes the Docker image.",
+    "overview": "Moves subtitles that are too early or too late to the right time.",
+    "owner": "kylerobi",
+    "category": "Subtitles",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First full release.\n- Moves subtitles that are too early or too late to the right time by listening to a little of the audio.\n- Fix one from its menu, from the video player, or from the report window of Jellyfin Enhanced, or sync a season, a show or everything.\n- Checks several subtitles at the same time; Automatic picks a number that suits the server.\n- Can check new movies and episodes by itself (off by default), for the languages you choose.\n- Fixes can be undone for 30 days (you can change that). What can't be matched can be tried again or matched by hand.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-timing-fix/releases/download/v1.0.0/subtitle-timing-fix_1.0.0.0.zip",
+        "checksum": "cf8b6ab319513f916e92f323f70a1cb6",
+        "timestamp": "2026-12-29T07:06:07Z"
+      }
+    ]
+  }
+]

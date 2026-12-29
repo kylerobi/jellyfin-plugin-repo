@@ -8,6 +8,22 @@
     "category": "Subtitles",
     "versions": [
       {
+        "version": "1.1.0.140",
+        "changelog": "- New: subtitles made from the sound, for Live TV and for movies and shows without subtitles. Turn it on under Settings, then pick \"Make subtitles from the sound\" in the video player's subtitle menu.\n- When the server is too busy for them, people are told that they aren't available at this time.\n- The subtitles made from the sound are now called Live Subtitles, in the subtitle menu and in the settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-timing-fix/releases/download/beta-1.1.0.140/subtitle-timing-fix_1.1.0.140.zip",
+        "checksum": "c41fbf5663c24047a2fa9df403b35d57",
+        "timestamp": "2026-12-29T09:35:38Z"
+      },
+      {
+        "version": "1.1.0.139",
+        "changelog": "- New: subtitles made from the sound, for Live TV and for movies and shows without subtitles. Turn it on under Settings, then pick \"Make subtitles from the sound\" in the video player's subtitle menu.\n- When the server is too busy for them, people are told that they aren't available at this time.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-timing-fix/releases/download/beta-1.1.0.139/subtitle-timing-fix_1.1.0.139.zip",
+        "checksum": "52fe420b672ec9dbf045d2d2d64e26c2",
+        "timestamp": "2026-12-29T09:34:14Z"
+      },
+      {
         "version": "1.0.0.130",
         "changelog": "- Forced subtitles are now fixed too, also in syncs and new videos. The plugin finds their lines in the video's full subtitles of the same language, matches those to the audio, and puts the forced lines at the same places. Without full subtitles it tries by listening, and leaves the file alone when that isn't clear.\n- Fixed: syncs gave up with \"These subtitles are for a different version of this video\" when the difference changes along the video, for example at ad breaks. They now listen in between and move every part by the right amount.\n- Subtitles that have a few scenes the video doesn't have can now be fixed too.\n- \"Try all again\" on the Sync now tab tries everything in the \"Couldn't be matched\" list once more, in the background.\n- Subtitles that were deleted, or whose video was, disappear from the \"Couldn't be matched\" list by themselves.",
         "targetAbi": "12.0.0.0",

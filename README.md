@@ -25,7 +25,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with a single-use reset link sent by email. The new password has to follow the rules you set. | 12 | Main |
 | [Restart When Idle](https://github.com/kylerobi/jellyfin-plugin-restart-when-idle) | Makes Jellyfin's Restart button wait until nobody is streaming, with the option to warn viewers and restart at a set time. | 12 | Beta |
 | [Seerr Quota](https://github.com/kylerobi/jellyfin-plugin-seerr-quota) | Shows each person how many Seerr requests they have left and when they get more, on their profile page and Search, and in Jellyfin Enhanced and KefinTweaks. | 12 | Main |
-| [Subtitle Timing Fix](https://github.com/kylerobi/jellyfin-plugin-subtitle-timing-fix) | Moves subtitles that are too early or too late to the right time: pick an episode, season, show or everything, and it listens to a little of the audio and shifts each file. Can check new videos by itself. Works across languages, with undo and matching by hand. | 12 | Beta |
+| [Subtitle Timing Fix](https://github.com/kylerobi/jellyfin-plugin-subtitle-timing-fix) | Moves subtitles that are too early or too late to the right time: pick an episode, season, show or everything, and it listens to a little of the audio and shifts each file. Can check new videos by itself. Works across languages, with undo and matching by hand. | 12 | Main |
 | [Website Streams](https://github.com/kylerobi/jellyfin-plugin-website-streams) | Adds a channel with videos and live streams from websites that offer them through an official API or feed: the Internet Archive, NASA, and any site with a video RSS or Atom feed. People can browse, search and play them in their usual app. An optional page lists live Twitch channels and plays them in Twitch's own player. | 12 | Beta |
 | [Wizarr Invites](https://github.com/kylerobi/jellyfin-plugin-wizarr) | Lets you invite people with a link from the Dashboard. They create their own account through Wizarr's sign-up pages at `/invite` on your Jellyfin address, while Wizarr itself stays off the internet. | 12 | Main |
 
@@ -99,7 +99,7 @@ New and untested plugins go in a separate beta repository first. To try them, ad
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest-beta.json
 ```
 
-Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Menu Links, Custom Tabs, Email Hub, Jellyfin App Guide, KefinTweaks Local, Keep Watch History, Password Reset, Seerr Quota and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
+Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Custom Menu Links, Custom Tabs, Email Hub, Jellyfin App Guide, KefinTweaks Local, Keep Watch History, Password Reset, Seerr Quota, Subtitle Timing Fix and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
 
 ## How it stays up to date
 

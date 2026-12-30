@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "0.1.0.105",
+        "changelog": "- Can email people when a later season is declined: which season to watch first, how much of it, and how far they are. Off by default. It's sent through Email Hub, and the settings page offers to install that plugin when it's missing.\n- People whose request for a later season is declined now also get a popup in Jellyfin, right after they request it, for example with Jellyfin Enhanced or Network Pages. It says how much of the earlier season they have to watch first, and whether the next one will be requested on their behalf. Requests made in Seerr itself show it the next time they open Jellyfin. You can turn it off on the Season rules tab.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-seerr-request-rules/releases/download/beta-0.1.0.105/seerr-request-rules_0.1.0.105.zip",
+        "checksum": "62f5037a1f78160e658524acfec0d03d",
+        "timestamp": "2026-12-30T08:57:35Z"
+      },
+      {
         "version": "0.1.0.101",
         "changelog": "- First version. Cuts requests for several seasons down to the first, declines a later season until enough of the earlier one is watched, can request the next season by itself, sends failed requests again and sets Seerr's default request limits. Starts in Preview, so nothing changes until you turn it on.",
         "targetAbi": "12.0.0.0",

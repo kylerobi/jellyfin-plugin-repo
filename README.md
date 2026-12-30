@@ -19,7 +19,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Email Hub](https://github.com/kylerobi/jellyfin-plugin-email-hub) | Emails people when something they requested in Seerr is ready to watch, and gives other plugins and scripts one shared way to send email. | 12 | Main |
 | [Keep Watch History](https://github.com/kylerobi/jellyfin-plugin-keep-watch-history) | Keeps every user's watch history and the original date added when a movie or episode file is replaced, for example by Radarr or Sonarr, so it doesn't come back as unwatched or as recently added. | 12 | Main |
 | [KefinTweaks Local](https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local) | Downloads KefinTweaks releases and serves them from your own server, updating them from a scheduled task. | 12 | Main |
-| [Live Subtitles](https://github.com/kylerobi/jellyfin-plugin-live-subtitles) | Makes subtitles from the sound while someone watches Live TV, a movie or a show, for when there are none. People turn them on in the video player's subtitle menu, in the web client and in TV apps. Those of movies and shows are kept for the next time. Runs on your own server, on the graphics card or the processor. | 12 | Beta |
+| [Live Subtitles](https://github.com/kylerobi/jellyfin-plugin-live-subtitles) | Makes subtitles from the sound while someone watches Live TV, a movie or a show, for when there are none. People turn them on in the video player's subtitle menu, in the web client and in TV apps. They are translated when someone prefers another language. Those of movies and shows are kept for the next time. Runs on your own server, on the graphics card or the processor. | 12 | Beta |
 | [Missing Primary Images](https://github.com/kylerobi/Jellyfin-MissingImageFetcher) | Finds items with no Primary image and asks your image providers to fetch one. | 10.11, 12 | Main |
 | [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with a single-use reset link sent by email. The new password has to follow the rules you set. | 12 | Main |
 | [Restart When Idle](https://github.com/kylerobi/jellyfin-plugin-restart-when-idle) | Makes Jellyfin's Restart button wait until nobody is streaming, with the option to warn viewers and restart at a set time. | 12 | Beta |
@@ -45,7 +45,7 @@ Every plugin needs the Jellyfin version shown in the table above. Beyond that:
 | Email Hub | An SMTP mail server (port 587 with STARTTLS), and a [Seerr](https://github.com/seerr-team/seerr) server for the request emails. | Password Reset or Account Requests, to use the email addresses they hold. |
 | Keep Watch History | Nothing else. | |
 | KefinTweaks Local | [JavaScript Injector](#recommended-plugins), which loads KefinTweaks into the web client. | |
-| Live Subtitles | Jellyfin on Linux (including Docker). | A graphics card, to serve more people at once. Subtitle Timing Fix, to share its speech model. Tabs and Menus. |
+| Live Subtitles | Jellyfin on Linux (including Docker). Translating needs a processor with AVX2 (or ARM64) and about 2 GB of free memory. | A graphics card, to serve more people at once. Subtitle Timing Fix, to share its speech model. Tabs and Menus. |
 | Missing Primary Images | Nothing else. It uses the image providers already enabled in your libraries. | |
 | Password Reset | An SMTP mail server (port 587 with STARTTLS) to send reset links, and an email address for each user. | A Seerr server, to find users' email addresses. |
 | Restart When Idle | Nothing else. | |

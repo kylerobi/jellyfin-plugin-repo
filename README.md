@@ -46,7 +46,7 @@ Every plugin needs the Jellyfin version shown in the table above. Most of them a
 | Jellyfin App Guide | Nothing else to install. | Tabs and Menus, Account Requests or Wizarr Invites, to link to the guide from the sidebar menu, account emails and invites. |
 | Email Hub | An SMTP mail server (port 587 with STARTTLS), and a [Seerr](https://github.com/seerr-team/seerr) server for the request emails. | Password Reset or Account Requests, to use the email addresses they hold. |
 | Keep Watch History | Nothing else. | |
-| KefinTweaks Local | [JavaScript Injector](#recommended-plugins), which loads KefinTweaks into the web client. | |
+| KefinTweaks Local | [KefinTweaks](https://github.com/ranaldsgift/KefinTweaks), which this plugin downloads and sets up for you, so there's nothing to install by hand. [JavaScript Injector](#recommended-plugins), which loads KefinTweaks into the web client. | |
 | Live Subtitles | Jellyfin on Linux (including Docker). Translating needs a processor with AVX2 (or ARM64) and about 2 GB of free memory. | A graphics card, to serve more people at once. Subtitle Fixer, to share its speech model and to tell which subtitles are synced. Tabs and Menus. |
 | Missing Primary Images | Nothing else. It uses the image providers already enabled in your libraries. | |
 | Network Pages | Nothing else to install. Without the optional services, the pages show your library only. | A [Seerr](https://github.com/seerr-team/seerr) server, for requests, logos and lists of titles. A free [Streaming Availability](https://developers.movieofthenight.com/) key, for what each platform added. Tabs and Menus 2.2.0 or newer, to arrange the left menu. KefinTweaks or Jellyfin Enhanced, for the row on the home screen. |

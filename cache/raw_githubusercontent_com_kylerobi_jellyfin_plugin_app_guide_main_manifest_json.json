@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.1.0.0",
+        "changelog": "The link to the guide in the sidebar is now added through the Tabs and Menus plugin; the older Custom Menu Links still works. The settings page offers to install the Tabs and Menus plugin when it is missing, or to replace Custom Tabs with it and keep your tabs and settings. This plugin works without it too.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-app-guide/releases/download/v1.1.0/app-guide_1.1.0.0.zip",
+        "checksum": "99a1be41f8f04f4f416cf9d3a26c01cd",
+        "timestamp": "2026-12-30T07:14:27Z"
+      },
+      {
         "version": "1.0.0.0",
         "changelog": "- First full release: a public page at /guide that shows people how to watch on their phone, TV or computer.\n- Steps for iPhone, Android, Apple TV, Android TV, Fire TV, Roku, Samsung, LG, Xbox and computers, with recommended apps you can change.\n- Help with adding your server to a phone's home screen, with pictures of where to tap.\n- Sign in with a Quick Connect code when it's turned on in Jellyfin.\n- Link to the guide from the sign-in page, the sidebar menu (Custom Menu Links), and approval emails and the welcome guide (Account Requests).",
         "targetAbi": "12.0.0.0",

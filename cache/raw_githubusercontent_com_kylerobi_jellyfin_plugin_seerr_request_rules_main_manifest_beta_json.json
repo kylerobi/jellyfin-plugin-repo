@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "33090544-56ef-4e97-a06f-ade6e0970494",
+    "name": "Seerr Request Rules",
+    "description": "Rules for show requests in Seerr. A request for a whole show becomes one for its first season, a later season is declined until the person has watched enough of the one before, and the next season can be requested for them by itself. Also sends failed requests again and sets Seerr's default request limits. A preview shows what it would do before it changes anything.",
+    "overview": "Keep show requests in Seerr to one season at a time.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "0.1.0.101",
+        "changelog": "- First version. Cuts requests for several seasons down to the first, declines a later season until enough of the earlier one is watched, can request the next season by itself, sends failed requests again and sets Seerr's default request limits. Starts in Preview, so nothing changes until you turn it on.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-seerr-request-rules/releases/download/beta-0.1.0.101/seerr-request-rules_0.1.0.101.zip",
+        "checksum": "9eba112027a43afbedccce502d4a5b3b",
+        "timestamp": "2026-12-30T08:06:37Z"
+      }
+    ]
+  }
+]

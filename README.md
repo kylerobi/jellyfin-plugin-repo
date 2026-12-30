@@ -27,7 +27,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Seerr Quota](https://github.com/kylerobi/jellyfin-plugin-seerr-quota) | Shows each person how many Seerr requests they have left and when they get more, on their profile page and Search, and in Jellyfin Enhanced and KefinTweaks. | 12 | Main |
 | [Session Manager](https://github.com/kylerobi/jellyfin-plugin-session-manager) | Signs out devices that haven't been used for a while, with separate limits for browsers, TVs and other apps. Shows active sessions in the Dashboard and can stop videos that stay paused too long. | 12 | Main |
 | [Subtitle Fixer](https://github.com/kylerobi/jellyfin-plugin-subtitle-fixer) | Moves subtitles that are too early or too late to the right time: pick an episode, season, show or everything, and it listens to a little of the audio and shifts each file. Can check new videos by itself. Finds subtitles that belong to another episode and can move them there. Works across languages, with undo and matching by hand. Previously called Subtitle Timing Fix. | 12 | Main |
-| [Tabs and Menus](https://github.com/kylerobi/jellyfin-plugin-tabs-and-menus) | Adds your own tabs and menu links to the web client, and lets you arrange its tabs, header icons, left menu and user menu: order, foldable sections, names and icons. Previously called Custom Tabs. | 12 (10.x: use the original author's repository) | Main |
+| [Tabs and Menus](https://github.com/kylerobi/jellyfin-plugin-tabs-and-menus) | Adds your own tabs and menu links to the web client, and lets you arrange its tabs, header icons, left menu and user menu: order, names, icons, and sections that fold or sit inside other sections. Also gathers this catalog's plugins under one item in the Dashboard's menu. Previously called Custom Tabs. | 12 (10.x: use the original author's repository) | Main |
 | [Task Guard](https://github.com/kylerobi/jellyfin-plugin-task-guard) | Makes heavy background work wait while someone is watching a video: trickplay and chapter images, media segment scans, Intro Skipper's analysis, Live TV refreshes and, if you like, library scans. Also stops a task that keeps crashing Jellyfin, and can start tasks again that a restart interrupted. | 12 | Main |
 | [Website Streams](https://github.com/kylerobi/jellyfin-plugin-website-streams) | Adds a channel with videos and live streams from websites that offer them through an official API or feed: the Internet Archive, NASA, NOAA, Blender, any PeerTube website, any site with a video RSS or Atom feed, and IPTV playlists (M3U). People can browse, search and play them in their usual app. An optional page lists live Twitch channels and plays them in Twitch's own player. | 12 | Beta |
 | [Wizarr Invites](https://github.com/kylerobi/jellyfin-plugin-wizarr) | Lets you invite people with a link from the Dashboard. They create their own account through Wizarr's sign-up pages at `/invite` on your Jellyfin address, while Wizarr itself stays off the internet. | 12 | Main |
@@ -36,13 +36,13 @@ Each plugin's own repository URL still works, so existing installs don't need to
 
 ## What each plugin needs
 
-Every plugin needs the Jellyfin version shown in the table above. Beyond that:
+Every plugin needs the Jellyfin version shown in the table above. Most of them are meant to run together with **Tabs and Menus** and offer to install it, but work without it too. Beyond that:
 
 | Plugin | Also needed | Optional |
 | --- | --- | --- |
 | Account Requests | Nothing else to install. | An SMTP mail server for approval and denial emails, a [Seerr](https://github.com/seerr-team/seerr) server to create accounts there, and a Cloudflare Turnstile key for spam protection. |
 | Custom Menu Links | Nothing else. | |
-| Jellyfin App Guide | Nothing else to install. | Custom Menu Links, Account Requests or Wizarr Invites, to link to the guide from the sidebar menu, account emails and invites. |
+| Jellyfin App Guide | Nothing else to install. | Tabs and Menus, Account Requests or Wizarr Invites, to link to the guide from the sidebar menu, account emails and invites. |
 | Email Hub | An SMTP mail server (port 587 with STARTTLS), and a [Seerr](https://github.com/seerr-team/seerr) server for the request emails. | Password Reset or Account Requests, to use the email addresses they hold. |
 | Keep Watch History | Nothing else. | |
 | KefinTweaks Local | [JavaScript Injector](#recommended-plugins), which loads KefinTweaks into the web client. | |

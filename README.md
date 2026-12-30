@@ -23,7 +23,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [Missing Primary Images](https://github.com/kylerobi/Jellyfin-MissingImageFetcher) | Finds items with no Primary image and asks your image providers to fetch one. | 10.11, 12 | Main |
 | [Network Pages](https://github.com/kylerobi/jellyfin-plugin-network-pages) | Gives each TV network and streaming platform its own page, opened from the left menu: what's featured, new and popular there, categories, and your own titles from it. Missing titles can be requested through Seerr on the page. | 12 | Beta |
 | [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with a single-use reset link sent by email. The new password has to follow the rules you set. | 12 | Main |
-| [Restart When Idle](https://github.com/kylerobi/jellyfin-plugin-restart-when-idle) | Makes Jellyfin's Restart button wait until nobody is streaming, with the option to warn viewers and restart at a set time. | 12 | Beta |
+| [Restart When Idle](https://github.com/kylerobi/jellyfin-plugin-restart-when-idle) | Makes Jellyfin's Restart button wait until nobody is streaming, with the option to restart anyway or at a set time. During a restart the website says so and refreshes once it's back, and converted videos in a browser carry on by themselves. | 12 | Main |
 | [Seerr Quota](https://github.com/kylerobi/jellyfin-plugin-seerr-quota) | Shows each person how many Seerr requests they have left and when they get more, on their profile page and Search, and in Jellyfin Enhanced and KefinTweaks. | 12 | Main |
 | [Session Manager](https://github.com/kylerobi/jellyfin-plugin-session-manager) | Signs out devices that haven't been used for a while, with separate limits for browsers, TVs and other apps. Shows active sessions in the Dashboard and can stop videos that stay paused too long. | 12 | Main |
 | [Subtitle Fixer](https://github.com/kylerobi/jellyfin-plugin-subtitle-fixer) | Moves subtitles that are too early or too late to the right time: pick an episode, season, show or everything, and it listens to a little of the audio and shifts each file. Can check new videos by itself. Finds subtitles that belong to another episode and can move them there. Works across languages, with undo and matching by hand. Previously called Subtitle Timing Fix. | 12 | Main |
@@ -50,7 +50,7 @@ Every plugin needs the Jellyfin version shown in the table above. Beyond that:
 | Missing Primary Images | Nothing else. It uses the image providers already enabled in your libraries. | |
 | Network Pages | Nothing else to install. Without the optional services, the pages show your library only. | A [Seerr](https://github.com/seerr-team/seerr) server, for requests, logos and lists of titles. A free [Streaming Availability](https://developers.movieofthenight.com/) key, for what each platform added. Tabs and Menus, to edit the left menu. |
 | Password Reset | An SMTP mail server (port 587 with STARTTLS) to send reset links, and an email address for each user. | A Seerr server, to find users' email addresses. |
-| Restart When Idle | Nothing else. | |
+| Restart When Idle | Nothing else. | Tabs and Menus. HTTPS, for the page people see when they open the site during a restart. |
 | Seerr Quota | A [Seerr](https://github.com/seerr-team/seerr) server that Jellyfin can reach, and its API key. | Jellyfin Enhanced (Recommendations, Requests and Calendar), KefinTweaks (Discover), or Account Requests, Password Reset, Email Hub or Jellyfin Enhanced to take the Seerr details from. |
 | Session Manager | Nothing else. | |
 | Subtitle Fixer | Jellyfin on Linux (including Docker), allowed to write in the folder where the subtitles are. | Jellyfin Enhanced with Seerr, to offer the fix in its report window. A graphics card, to recognize words faster. |
@@ -91,7 +91,7 @@ New and untested plugins go in a separate beta repository first. To try them, ad
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/manifest-beta.json
 ```
 
-Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Email Hub, Jellyfin App Guide, KefinTweaks Local, Keep Watch History, Live Subtitles, Password Reset, Seerr Quota, Session Manager, Subtitle Fixer, Tabs and Menus, Task Guard and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
+Name it `KyleRobi Beta`. A beta plugin can change or break between versions. It also offers beta versions of some production plugins (currently Account Requests, Agent Access, Email Hub, Jellyfin App Guide, KefinTweaks Local, Keep Watch History, Live Subtitles, Password Reset, Restart When Idle, Seerr Quota, Session Manager, Subtitle Fixer, Tabs and Menus, Task Guard and Wizarr Invites); with both repositories added, Jellyfin offers whichever version is newer. Once it's ready, it moves to the main repository above and drops out of the beta one, so keep both added and it carries on updating with no change on your side.
 
 ## How it stays up to date
 

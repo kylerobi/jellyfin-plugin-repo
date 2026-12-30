@@ -185,65 +185,6 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/custom-menu-links.png"
   },
   {
-    "guid": "fbacd0b6-fd46-4a05-b0a4-2045d6a135b0",
-    "name": "Custom Tabs",
-    "description": "Add custom tabs, reorder all tabs, and change tab icons in the top bar of the Jellyfin web client. Requires the File Transformation plugin.",
-    "overview": "Add, reorder and restyle tabs in the Jellyfin web client.",
-    "owner": "kylerobi",
-    "category": "General",
-    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/custom-tabs.png",
-    "versions": [
-      {
-        "version": "2.0.0.0",
-        "changelog": "- New Left menu section in the settings: arrange the left menu into your own sections, reorder, rename and hide entries, change their icons, remove duplicates and add links. It is off until you turn it on.\n- Tabs that do not fit in the header now move into its More menu, so Search and the profile picture are no longer cut off or pushed to a second row.\n- The More button in the header no longer goes missing after signing in, and header icons no longer keep shuffling at some window sizes.\n- Links marked \"Only show to administrators\" are no longer sent to other users.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v2.0.0/custom-tabs_2.0.0.0.zip",
-        "checksum": "f20a2fe1f8820f0177a0d332ff630495",
-        "timestamp": "2026-12-29T06:34:45Z"
-      },
-      {
-        "version": "1.1.1.0",
-        "changelog": "- Header icons that do not fit go into one More menu, the same at every window width and on every page. Hidden icons no longer come back.\n- Fixes the page going blank when the window is resized while another script moves header elements.\n- Fixes all custom tabs showing at once on the home page in the TV and older layouts.\n- Privacy: tab names, links and menu entries are cleared from the browser when you sign out, and people who are not signed in can no longer see how many custom tabs there are.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.1.1/custom-tabs_1.1.1.0.zip",
-        "checksum": "32c70cc2098b482e791572095b027cdd",
-        "timestamp": "2026-12-27T15:58:54Z"
-      },
-      {
-        "version": "1.1.0.0",
-        "changelog": "New: edit the whole user menu (sections, order, names, icons, your own links) and hide entries that appear twice. Custom tabs and header icons can be shown in the user menu. New: tabs fill the header before the More menu is used, and phones get a More menu for header icons. The header fades in once it is ready, with no blinking tabs or second reload. Fixed: KefinTweaks tabs disappearing, and Jellyfin Enhanced buttons landing on the breadcrumbs. The settings page is split into sections.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.1.0/custom-tabs_1.1.0.0.zip",
-        "checksum": "2d6fc03ea2ac266f0965f0bfba8d1a2c",
-        "timestamp": "2026-12-27T00:23:20Z"
-      },
-      {
-        "version": "1.0.2.0",
-        "changelog": "- Fixes tabs being saved twice (and shown twice in the header) after the settings page was opened again. Existing duplicates are removed automatically.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.0.2/custom-tabs_1.0.2.0.zip",
-        "checksum": "a829ad6a7bb04be50e2583ba266e6436",
-        "timestamp": "2026-12-12T02:44:38Z"
-      },
-      {
-        "version": "1.0.1.0",
-        "changelog": "- Fixes the startup task failing with \"JObject cannot be converted to JObject\", which stopped custom tabs from appearing",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.0.1/custom-tabs_1.0.1.0.zip",
-        "checksum": "deaa20ab80b843e4b54c58ff68830340",
-        "timestamp": "2026-12-09T15:58:06Z"
-      },
-      {
-        "version": "1.0.0.0",
-        "changelog": "First Jellyfin 12 release:\n- Tab icons or images (Material icon, image URL or upload), optionally drawn in the theme colour\n- Show a tab in the tab bar, as a header button, or only in the side menu\n- Set the order of tabs and header icons, and rename or change the icon of Jellyfin's own tabs\n- An Enabled switch turns a tab off without losing its settings",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.0.0/custom-tabs_1.0.0.0.zip",
-        "checksum": "f7cee7a654c04b2d2292b769a5a2c813",
-        "timestamp": "2026-12-09T06:05:16Z"
-      }
-    ]
-  },
-  {
     "guid": "e78845b2-a6c7-4435-8fee-010c030069be",
     "name": "Email Hub",
     "description": "One place for the server's email: SMTP settings, the email look and address lookup (Password Reset, Account Requests, Seerr). First feature: emails people when media they requested in Seerr becomes available, with a Watch now button. Other plugins can send through it.",
@@ -573,6 +514,73 @@
       }
     ],
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/subtitle-timing-fix.png"
+  },
+  {
+    "guid": "fbacd0b6-fd46-4a05-b0a4-2045d6a135b0",
+    "name": "Tabs and Menus",
+    "description": "Add your own tabs and menu links to the Jellyfin web client, and arrange its tabs, header icons, left menu and user menu. Previously called Custom Tabs, and includes Custom Menu Links.",
+    "overview": "Add tabs and menu links, and arrange the menus of the Jellyfin web client.",
+    "owner": "kylerobi",
+    "category": "General",
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/tabs-and-menus.png",
+    "versions": [
+      {
+        "version": "2.1.0.0",
+        "changelog": "- Custom Tabs is now called Tabs and Menus. Your tabs, images and settings are kept.\n- Custom Menu Links is built in. Its links are brought over and that plugin is uninstalled. Links from other menu link plugins can be brought over in the settings.\n- Sections in the left menu and the user menu can be folded.\n- Header icons can be renamed and given another icon or image.\n- The settings pages of this catalog's plugins are kept under one folding item in the Dashboard's menu. You can rename it or turn it off.\n- The File Transformation plugin is no longer needed. If you have it, it's still used.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-tabs-and-menus/releases/download/v2.1.0/custom-tabs_2.1.0.0.zip",
+        "checksum": "291e316f85638c947d58aaf776c8d5c7",
+        "timestamp": "2026-12-30T01:57:58Z"
+      },
+      {
+        "version": "2.0.0.0",
+        "changelog": "- New Left menu section in the settings: arrange the left menu into your own sections, reorder, rename and hide entries, change their icons, remove duplicates and add links. It is off until you turn it on.\n- Tabs that do not fit in the header now move into its More menu, so Search and the profile picture are no longer cut off or pushed to a second row.\n- The More button in the header no longer goes missing after signing in, and header icons no longer keep shuffling at some window sizes.\n- Links marked \"Only show to administrators\" are no longer sent to other users.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v2.0.0/custom-tabs_2.0.0.0.zip",
+        "checksum": "f20a2fe1f8820f0177a0d332ff630495",
+        "timestamp": "2026-12-29T06:34:45Z"
+      },
+      {
+        "version": "1.1.1.0",
+        "changelog": "- Header icons that do not fit go into one More menu, the same at every window width and on every page. Hidden icons no longer come back.\n- Fixes the page going blank when the window is resized while another script moves header elements.\n- Fixes all custom tabs showing at once on the home page in the TV and older layouts.\n- Privacy: tab names, links and menu entries are cleared from the browser when you sign out, and people who are not signed in can no longer see how many custom tabs there are.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.1.1/custom-tabs_1.1.1.0.zip",
+        "checksum": "32c70cc2098b482e791572095b027cdd",
+        "timestamp": "2026-12-27T15:58:54Z"
+      },
+      {
+        "version": "1.1.0.0",
+        "changelog": "New: edit the whole user menu (sections, order, names, icons, your own links) and hide entries that appear twice. Custom tabs and header icons can be shown in the user menu. New: tabs fill the header before the More menu is used, and phones get a More menu for header icons. The header fades in once it is ready, with no blinking tabs or second reload. Fixed: KefinTweaks tabs disappearing, and Jellyfin Enhanced buttons landing on the breadcrumbs. The settings page is split into sections.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.1.0/custom-tabs_1.1.0.0.zip",
+        "checksum": "2d6fc03ea2ac266f0965f0bfba8d1a2c",
+        "timestamp": "2026-12-27T00:23:20Z"
+      },
+      {
+        "version": "1.0.2.0",
+        "changelog": "- Fixes tabs being saved twice (and shown twice in the header) after the settings page was opened again. Existing duplicates are removed automatically.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.0.2/custom-tabs_1.0.2.0.zip",
+        "checksum": "a829ad6a7bb04be50e2583ba266e6436",
+        "timestamp": "2026-12-12T02:44:38Z"
+      },
+      {
+        "version": "1.0.1.0",
+        "changelog": "- Fixes the startup task failing with \"JObject cannot be converted to JObject\", which stopped custom tabs from appearing",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.0.1/custom-tabs_1.0.1.0.zip",
+        "checksum": "deaa20ab80b843e4b54c58ff68830340",
+        "timestamp": "2026-12-09T15:58:06Z"
+      },
+      {
+        "version": "1.0.0.0",
+        "changelog": "First Jellyfin 12 release:\n- Tab icons or images (Material icon, image URL or upload), optionally drawn in the theme colour\n- Show a tab in the tab bar, as a header button, or only in the side menu\n- Set the order of tabs and header icons, and rename or change the icon of Jellyfin's own tabs\n- An Enabled switch turns a tab off without losing its settings",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-custom-tabs/releases/download/v1.0.0/custom-tabs_1.0.0.0.zip",
+        "checksum": "f7cee7a654c04b2d2292b769a5a2c813",
+        "timestamp": "2026-12-09T06:05:16Z"
+      }
+    ]
   },
   {
     "guid": "d54f3616-b2e7-4bbb-bfb9-05654f477b0c",

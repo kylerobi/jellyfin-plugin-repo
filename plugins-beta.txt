@@ -18,4 +18,4 @@ https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-seerr-quota/main/mani
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-subtitle-timing-fix/main/manifest-beta.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-website-streams/main/manifest-beta.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-task-guard/main/manifest-beta.json
-https://raw.githubusercontent.com/kylerobi/Jellyfin-EnhancedSessionCleaner/main/manifest-beta.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-session-manager/main/manifest-beta.json

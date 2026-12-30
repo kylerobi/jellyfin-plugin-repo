@@ -306,6 +306,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.3.0.0",
+        "changelog": "- KefinTweaks needs the JavaScript Injector plugin. If it's missing, the settings page now installs it with one button, or turns it on if it was turned off. After a restart, KefinTweaks is added by itself.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local/releases/download/v1.3.0/kefintweaks-local_1.3.0.0.zip",
+        "checksum": "12dda2bc4eb8f8a8422b41709af40849",
+        "timestamp": "2026-12-30T11:36:42Z"
+      },
+      {
         "version": "1.2.1.0",
         "changelog": "The settings page offers to install the Tabs and Menus plugin when it is missing, or to replace Custom Tabs with it and keep your tabs and settings. This plugin works without it too.",
         "targetAbi": "12.0.0.0",
@@ -402,6 +410,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.2.0.0",
+        "changelog": "New setting: show all networks in a tab of the header, through Tabs and Menus or Custom Tabs (off until you turn it on). With the Home Screen Sections plugin, Networks is one of the sections you can add to the home screen. With Tabs and Menus, the networks now start inside the Libraries section of the left menu; a menu you already saved with them stays as it is.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/v1.2.0/network-pages_1.2.0.0.zip",
+        "checksum": "b1330d827afb5d802d69c2211fd88661",
+        "timestamp": "2026-12-30T11:41:15Z"
+      },
       {
         "version": "1.1.1.0",
         "changelog": "Searches more places for network logos, so fewer networks show only their name. A streaming service without a logo on TMDB gets the icon of its app. Networks that still have none are named in the Jellyfin log.",
@@ -712,6 +728,14 @@
     "category": "General",
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/tabs-and-menus.png",
     "versions": [
+      {
+        "version": "2.3.0.0",
+        "changelog": "With the Network Pages plugin, its networks now start inside the Libraries section of the left menu. If you already saved your left menu with them, they stay where they are.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-tabs-and-menus/releases/download/v2.3.0/custom-tabs_2.3.0.0.zip",
+        "checksum": "740941650756fdd94985a0e1ae90c68e",
+        "timestamp": "2026-12-30T11:41:02Z"
+      },
       {
         "version": "2.2.0.0",
         "changelog": "- Fixed: settings could be lost, or hidden tabs could come back and links appear twice, when an update left the old and the new version running together. When you update to this version, Jellyfin may restart once more by itself to finish.\n- Fixed: the Update Plugins task could fail after such an update.\n- Sections of the left and user menu can be one entry that opens to show its entries, with a name and icon of its own.\n- Sections can go inside other sections, with the left and right arrows. Each opens and closes by itself, and you choose whether it starts open or closed.\n- Networks from the Network Pages plugin are a section of the left menu that you can place and arrange.\n- Tabs and Menus is now in the Dashboard's menu too, under KyleRobi Catalog, which has its own logo.",

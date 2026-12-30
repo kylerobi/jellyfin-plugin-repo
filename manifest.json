@@ -551,6 +551,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/seerr-quota.png"
   },
   {
+    "guid": "33090544-56ef-4e97-a06f-ade6e0970494",
+    "name": "Seerr Request Rules",
+    "description": "Rules for show requests in Seerr. A request for a whole show becomes one for its first season, a later season is declined until the person has watched enough of the one before, and the next season can be requested for them by itself. Also sends failed requests again and sets Seerr's default request limits. A preview shows what it would do before it changes anything.",
+    "overview": "Keep show requests in Seerr to one season at a time.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First production release. Keeps show requests in Seerr to one season at a time: cuts a request for a whole show down to its first season, declines a later season until enough of the earlier one is watched, and can request the next season by itself. People whose request is declined get a popup in Jellyfin, and an email if you turn that on, saying what to watch first. It starts in Preview, which changes nothing until you turn the rules on.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-seerr-request-rules/releases/download/v1.0.0/seerr-request-rules_1.0.0.0.zip",
+        "checksum": "8b23f526aeb1dc9bf7c67c176b4b9a98",
+        "timestamp": "2026-12-30T09:50:00Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/seerr-request-rules.png"
+  },
+  {
     "guid": "51525091-B789-4243-9A9A-123456789ABC",
     "name": "Session Manager",
     "description": "Signs out devices that haven't been used for a while, so your list of sessions stays short. Set how many days to keep web browsers, TVs and other apps, each with its own limit. A Dashboard page shows every active session, with a button to sign one out straight away. It can also stop videos that stay paused too long: the person stays signed in and keeps their place. That part is off until you turn it on.",

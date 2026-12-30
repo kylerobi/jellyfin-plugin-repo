@@ -16,4 +16,5 @@ https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-seerr-quota/main/mani
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-subtitle-fixer/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-task-guard/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-live-subtitles/main/manifest.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-network-pages/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-restart-when-idle/main/manifest.json

@@ -279,73 +279,6 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/email-hub.png"
   },
   {
-    "guid": "51525091-B789-4243-9A9A-123456789ABC",
-    "name": "Enhanced Session Cleaner",
-    "description": "Signs out devices that haven't been used for a while, so your list of sessions stays short. Set how many days to keep web browsers, TVs and other apps, each with its own limit. A Dashboard page shows every active session, with a button to sign one out straight away. It can also stop videos that stay paused too long: the person stays signed in and keeps their place. That part is off until you turn it on.",
-    "overview": "Clean up old sessions, sign devices out, and stop playback left paused.",
-    "owner": "Trewqa",
-    "category": "Administration",
-    "versions": [
-      {
-        "version": "2.1.4.0",
-        "changelog": "Security fix for the Kill button in the active sessions list. Updating is recommended.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner/releases/download/v2.1.4/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.4.zip",
-        "checksum": "06B7AE35102B6D8D9FA36289CE6B49D8",
-        "timestamp": "2026-12-25T04:24:39Z"
-      },
-      {
-        "version": "2.1.3.0",
-        "changelog": "Stops paused playback in browsers that report no media control",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner/releases/download/v2.1.3/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.3.zip",
-        "checksum": "65C91A672BE55D577B15EE37B57BBF9F",
-        "timestamp": "2026-12-12T02:44:26Z"
-      },
-      {
-        "version": "2.1.2.0",
-        "changelog": "Fix Stop Paused Playback skipping browsers (Jellyfin Web) that report no media control: any client with a live connection is now stopped, like Jellyfin's own check does. If a client ignores the stop, it is sent again after 2 minutes.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.1.2/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.2.zip",
-        "checksum": "EAAFD6D5FED0FCAC887FDB538A34AFB3",
-        "timestamp": "2026-11-17T00:00:00Z"
-      },
-      {
-        "version": "2.1.1.0",
-        "changelog": "Fix Stop Paused Playback: now checks automatically every 30 seconds, uses Jellyfin's own pause time (one check is enough to stop a video already past its limit), and sends the stop the same way Jellyfin does so clients act on it.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.1.1/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.1.zip",
-        "checksum": "4847E2546BFA25577289591F78E996D0",
-        "timestamp": "2026-11-17T00:00:00Z"
-      },
-      {
-        "version": "2.1.0.0",
-        "changelog": "Stop paused playback: optionally stop videos paused longer than a set time (separate web / TV / other limits) without signing the client out. Off by default.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.1.0/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.0.0.zip",
-        "checksum": "AA8A3873EA55718708239027A6EEBED5",
-        "timestamp": "2026-11-17T00:00:00Z"
-      },
-      {
-        "version": "2.0.0.0",
-        "changelog": "Jellyfin 12.0 - 12.4 support (requires Jellyfin 12; use 1.x for Jellyfin 10.11). Separate cleanup rules for web, TV and other clients.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.0.0/Jellyfin.Plugin.EnhancedSessionCleaner_2.0.0.0.zip",
-        "checksum": "E193D22CF03A14043947228FF24E8E94",
-        "timestamp": "2026-11-17T00:00:00Z"
-      },
-      {
-        "version": "1.0.0.0",
-        "changelog": "Initial Release of Enhanced Session Cleaner.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Trewqa/jellyfin-plugin-enhancedsessioncleaner/releases/download/v1.0.0/Jellyfin.Plugin.EnhancedSessionCleaner.zip",
-        "checksum": "BBC2782F7C98ADB63F0CB28D2691FADA",
-        "timestamp": "2026-01-26T00:00:00Z"
-      }
-    ],
-    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/session-manager.png"
-  },
-  {
     "guid": "4436b420-d0ed-41e4-8c63-80342fafaeaa",
     "name": "Jellyfin App Guide",
     "description": "Adds a public page at /guide where people pick their device and follow short steps to start watching. Covers iPhone, Android, Apple TV, Android TV, Fire TV, Roku, Samsung, LG, Xbox and computers, each with recommended apps you can change. Includes adding your server to a phone's home screen like an app, and signing in with Quick Connect when it's turned on. You can link to the guide from the sign-in page, the sidebar menu (Custom Menu Links), and account emails and the welcome guide (Account Requests).",
@@ -532,6 +465,81 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/seerr-quota.png"
   },
   {
+    "guid": "51525091-B789-4243-9A9A-123456789ABC",
+    "name": "Session Manager",
+    "description": "Signs out devices that haven't been used for a while, so your list of sessions stays short. Set how many days to keep web browsers, TVs and other apps, each with its own limit. A Dashboard page shows every active session, with a button to sign one out straight away. It can also stop videos that stay paused too long: the person stays signed in and keeps their place. That part is off until you turn it on.",
+    "overview": "Clean up old sessions, sign devices out, and stop playback left paused.",
+    "owner": "Trewqa",
+    "category": "Administration",
+    "versions": [
+      {
+        "version": "2.2.0.0",
+        "changelog": "Enhanced Session Cleaner is now called Session Manager. Your settings are kept, and the version with the old name is removed after the update.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-session-manager/releases/download/v2.2.0/session-manager_2.2.0.zip",
+        "checksum": "41560117F6EE15770AF49E46704E6214",
+        "timestamp": "2026-12-30T00:45:15Z"
+      },
+      {
+        "version": "2.1.4.0",
+        "changelog": "Security fix for the Kill button in the active sessions list. Updating is recommended.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner/releases/download/v2.1.4/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.4.zip",
+        "checksum": "06B7AE35102B6D8D9FA36289CE6B49D8",
+        "timestamp": "2026-12-25T04:24:39Z"
+      },
+      {
+        "version": "2.1.3.0",
+        "changelog": "Stops paused playback in browsers that report no media control",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/Jellyfin-EnhancedSessionCleaner/releases/download/v2.1.3/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.3.zip",
+        "checksum": "65C91A672BE55D577B15EE37B57BBF9F",
+        "timestamp": "2026-12-12T02:44:26Z"
+      },
+      {
+        "version": "2.1.2.0",
+        "changelog": "Fix Stop Paused Playback skipping browsers (Jellyfin Web) that report no media control: any client with a live connection is now stopped, like Jellyfin's own check does. If a client ignores the stop, it is sent again after 2 minutes.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.1.2/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.2.zip",
+        "checksum": "EAAFD6D5FED0FCAC887FDB538A34AFB3",
+        "timestamp": "2026-11-17T00:00:00Z"
+      },
+      {
+        "version": "2.1.1.0",
+        "changelog": "Fix Stop Paused Playback: now checks automatically every 30 seconds, uses Jellyfin's own pause time (one check is enough to stop a video already past its limit), and sends the stop the same way Jellyfin does so clients act on it.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.1.1/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.1.zip",
+        "checksum": "4847E2546BFA25577289591F78E996D0",
+        "timestamp": "2026-11-17T00:00:00Z"
+      },
+      {
+        "version": "2.1.0.0",
+        "changelog": "Stop paused playback: optionally stop videos paused longer than a set time (separate web / TV / other limits) without signing the client out. Off by default.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.1.0/Jellyfin.Plugin.EnhancedSessionCleaner_2.1.0.0.zip",
+        "checksum": "AA8A3873EA55718708239027A6EEBED5",
+        "timestamp": "2026-11-17T00:00:00Z"
+      },
+      {
+        "version": "2.0.0.0",
+        "changelog": "Jellyfin 12.0 - 12.4 support (requires Jellyfin 12; use 1.x for Jellyfin 10.11). Separate cleanup rules for web, TV and other clients.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-enhancedsessioncleaner/releases/download/v2.0.0/Jellyfin.Plugin.EnhancedSessionCleaner_2.0.0.0.zip",
+        "checksum": "E193D22CF03A14043947228FF24E8E94",
+        "timestamp": "2026-11-17T00:00:00Z"
+      },
+      {
+        "version": "1.0.0.0",
+        "changelog": "Initial Release of Enhanced Session Cleaner.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Trewqa/jellyfin-plugin-enhancedsessioncleaner/releases/download/v1.0.0/Jellyfin.Plugin.EnhancedSessionCleaner.zip",
+        "checksum": "BBC2782F7C98ADB63F0CB28D2691FADA",
+        "timestamp": "2026-01-26T00:00:00Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/session-manager.png"
+  },
+  {
     "guid": "b0a5a6c5-7d0e-4c39-9d3b-6a2f4f1b8e57",
     "name": "Subtitle Timing Fix",
     "description": "Fixes subtitles that are too early or too late. Someone picks \"Fix the timing\" for an episode or movie, the plugin listens to a small part of the audio, finds the same moment in the subtitles and moves the whole file by the difference. It also works when the subtitles are in another language than the audio. When it isn't sure, it leaves the file alone and an administrator can match a line by hand in the settings. Every change can be undone. Needs Jellyfin on Linux, which includes the Docker image.",
@@ -557,6 +565,25 @@
       }
     ],
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/subtitle-timing-fix.png"
+  },
+  {
+    "guid": "d54f3616-b2e7-4bbb-bfb9-05654f477b0c",
+    "name": "Task Guard",
+    "description": "Keeps background tasks from getting in the way. Trickplay and chapter images, media segment scans and Intro Skipper's analysis pause while someone is watching a video, and Live TV refreshes and library scans can wait to start. A task that keeps crashing Jellyfin is kept from running, and tasks that a restart interrupted can start again. A Dashboard page shows what is waiting, and can let it run anyway.",
+    "overview": "Makes heavy tasks wait while people are watching, and stops tasks that keep crashing Jellyfin.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First production release. Heavy background work waits while someone is watching a video: trickplay and chapter images, media segment scans, Intro Skipper's analysis and Live TV refreshes, plus library scans if you turn that on. A task that crashes Jellyfin twice in a row is kept from running until you allow it again. Optional: tasks that a restart interrupted start again. Replaces the Viewers Over Tasks beta and keeps its settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-task-guard/releases/download/v1.0.0/task-guard_1.0.0.0.zip",
+        "checksum": "e16c25cb385c6411b0059bda3de080b1",
+        "timestamp": "2026-12-30T00:46:30Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/task-guard.png"
   },
   {
     "guid": "0cd6f4b8-dc11-478f-b7e9-0d10cd1aeee9",

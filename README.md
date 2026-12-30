@@ -21,6 +21,7 @@ In Jellyfin: **Dashboard → Plugins → Repositories → +**, name it `KyleRobi
 | [KefinTweaks Local](https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local) | Downloads KefinTweaks releases and serves them from your own server, updating them from a scheduled task. | 12 | Main |
 | [Live Subtitles](https://github.com/kylerobi/jellyfin-plugin-live-subtitles) | Makes subtitles from the sound while someone watches Live TV, a movie or a show, for when there are none. People turn them on in the video player's subtitle menu. Runs on your own server, on the graphics card or the processor. | 12 | Beta |
 | [Missing Primary Images](https://github.com/kylerobi/Jellyfin-MissingImageFetcher) | Finds items with no Primary image and asks your image providers to fetch one. | 10.11, 12 | Main |
+| [Network Pages](https://github.com/kylerobi/jellyfin-plugin-network-pages) | Gives each TV network and streaming platform its own page, opened from the left menu: what's featured, new and popular there, categories, and your own titles from it. Missing titles can be requested through Seerr on the page. | 12 | Beta |
 | [Password Reset](https://github.com/kylerobi/jellyfin-plugin-password-reset) | Replaces "Forgot password" with a single-use reset link sent by email. The new password has to follow the rules you set. | 12 | Main |
 | [Restart When Idle](https://github.com/kylerobi/jellyfin-plugin-restart-when-idle) | Makes Jellyfin's Restart button wait until nobody is streaming, with the option to warn viewers and restart at a set time. | 12 | Beta |
 | [Seerr Quota](https://github.com/kylerobi/jellyfin-plugin-seerr-quota) | Shows each person how many Seerr requests they have left and when they get more, on their profile page and Search, and in Jellyfin Enhanced and KefinTweaks. | 12 | Main |
@@ -47,6 +48,7 @@ Every plugin needs the Jellyfin version shown in the table above. Beyond that:
 | KefinTweaks Local | [JavaScript Injector](#recommended-plugins), which loads KefinTweaks into the web client. | |
 | Live Subtitles | Jellyfin on Linux (including Docker). | A graphics card, to serve more people at once. Subtitle Timing Fix, to share its speech model. |
 | Missing Primary Images | Nothing else. It uses the image providers already enabled in your libraries. | |
+| Network Pages | Nothing else to install. Without the optional services, the pages show your library only. | A [Seerr](https://github.com/seerr-team/seerr) server, for requests, logos and lists of titles. A free [Streaming Availability](https://developers.movieofthenight.com/) key, for what each platform added. Tabs and Menus, to edit the left menu. |
 | Password Reset | An SMTP mail server (port 587 with STARTTLS) to send reset links, and an email address for each user. | A Seerr server, to find users' email addresses. |
 | Restart When Idle | Nothing else. | |
 | Seerr Quota | A [Seerr](https://github.com/seerr-team/seerr) server that Jellyfin can reach, and its API key. | Jellyfin Enhanced (Recommendations, Requests and Calendar), KefinTweaks (Discover), or Account Requests, Password Reset, Email Hub or Jellyfin Enhanced to take the Seerr details from. |

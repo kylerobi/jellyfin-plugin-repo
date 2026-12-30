@@ -1,0 +1,36 @@
+[
+  {
+    "guid": "c22e8b9d-6165-4acf-9e3e-a814915ccba3",
+    "name": "Network Pages",
+    "description": "Adds TV networks and streaming platforms to the left menu, each with its own page: what's featured, new and popular there, and your own titles from it. Titles you don't have can be requested through Seerr on the page.",
+    "overview": "A page for each TV network and streaming platform.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "0.1.0.118",
+        "changelog": "- A page for each TV network and streaming platform, with what's featured, new and popular there, and your own titles from it.\n- Browse each network by category, and request missing titles through Seerr without leaving the page.\n- Networks in the left menu: All Networks and the five most popular under one item that opens.\n- The left menu's settings are always on this plugin's own page. Where the networks are in the menu, and their order there, is set in Tabs and Menus.\n- Featured, New, Popular and your library each open a page of their own, on every network, with more titles and filters: shows or movies, category, period, in your library or not, and sorting.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/beta-0.1.0.118/network-pages_0.1.0.118.zip",
+        "checksum": "b2ac8eadcd1c8803ddcd4f53cc88f881",
+        "timestamp": "2026-12-30T06:37:03Z"
+      },
+      {
+        "version": "0.1.0.117",
+        "changelog": "- A page for each TV network and streaming platform, with what's featured, new and popular there, and your own titles from it.\n- Browse each network by category, and request missing titles through Seerr without leaving the page.\n- Networks in the left menu: All Networks and the five most popular under one item that opens.\n- The left menu's settings are always on this plugin's own page. Where the networks are in the menu, and their order there, is set in Tabs and Menus.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/beta-0.1.0.117/network-pages_0.1.0.117.zip",
+        "checksum": "2f71b36fead16340852225e7aab65385",
+        "timestamp": "2026-12-30T05:49:05Z"
+      },
+      {
+        "version": "0.1.0.114",
+        "changelog": "- A page for each TV network and streaming platform, with what's featured, new and popular there, and your own titles from it.\n- Browse each network by category, and request missing titles through Seerr without leaving the page.\n- Networks in the left menu: All Networks and the five most popular under one item that opens.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/beta-0.1.0.114/network-pages_0.1.0.114.zip",
+        "checksum": "a652a2c9c5d95c6bfca468faf583fa8a",
+        "timestamp": "2026-12-30T04:43:47Z"
+      }
+    ]
+  }
+]

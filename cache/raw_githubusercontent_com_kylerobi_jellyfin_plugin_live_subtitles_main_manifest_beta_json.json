@@ -2,11 +2,43 @@
   {
     "guid": "bfe29317-be20-436d-9a17-09434667d7e1",
     "name": "Live Subtitles",
-    "description": "Makes subtitles from the sound while someone watches Live TV, a movie or a show, for when there are none. People pick \"Live Subtitles\" in the video player's subtitle menu. The speech is turned into text on the server itself, on the graphics card (Intel, NVIDIA or AMD) or the processor. When the server is too busy, people are told that they aren't available at this time. Works in Jellyfin's web client and apps built on it. Needs Jellyfin on Linux, which includes the Docker image.",
+    "description": "Makes subtitles from the sound while someone watches Live TV, a movie or a show, for when there are none. People pick \"Live Subtitles\" in the video player's subtitle menu. The speech is turned into text on the server itself, on the graphics card (Intel, NVIDIA or AMD) or the processor. When the server is too busy, people are told that they aren't available at this time. Works in Jellyfin's web client, the apps built on it, and TV apps that can play a video the server converts. Needs Jellyfin on Linux, which includes the Docker image.",
     "overview": "Makes subtitles from the sound while someone watches.",
     "owner": "kylerobi",
     "category": "Subtitles",
     "versions": [
+      {
+        "version": "0.1.0.108",
+        "changelog": "- Live Subtitles now also work in TV apps and other apps with a player of their own: pick \"Live Subtitles (may be inaccurate)\" from the subtitle tracks. Jellyfin for Android TV gets them as text and the video stays as it is. For other apps, the server draws the words into the picture while it converts the video.\n- New setting to turn that off: \"Offer them in TV apps and other apps too\".\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.\n- What was heard in a movie or episode is kept, so the next person gets those subtitles at once. After all of it was heard, most apps show them without having the video converted. You can turn this off or delete them on the settings page.\n- Fixes \"Live Subtitles aren't available at this time\" after switching from subtitles that Jellyfin burns into the video: the old conversion is ended first, so the graphics card is free.\n- New setting to use the processor when the graphics card is too busy. It's off by default.\n- Neptune, SenPlayer and similar apps: pick \"Make subtitles from the sound\" and the server makes the whole subtitle file, once per movie or episode. The video isn't converted.\n- New setting, off by default: use the processor and the graphics card together, so those files are ready sooner.\n- New setting, on by default: movies and shows only offer Live Subtitles when they have no subtitles in the person's language.\n- Subtitles are translated into each person's preferred subtitle language when another language is spoken. This runs on your own server's processor. The first time it downloads a translation model of 1.3 GB, and it needs about 2 GB of memory while someone uses it. You can turn it off in the settings.\n- People without a preferred subtitle language get them in the server's own metadata language.\n- When something goes wrong, the player now always says why.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-live-subtitles/releases/download/beta-0.1.0.108/live-subtitles_0.1.0.108.zip",
+        "checksum": "b778d150139db8a9bde5e827347648fe",
+        "timestamp": "2026-12-30T06:39:54Z"
+      },
+      {
+        "version": "0.1.0.107",
+        "changelog": "- Live Subtitles now also work in TV apps and other apps with a player of their own: pick \"Live Subtitles (may be inaccurate)\" from the subtitle tracks. Jellyfin for Android TV gets them as text and the video stays as it is. For other apps, the server draws the words into the picture while it converts the video.\n- New setting to turn that off: \"Offer them in TV apps and other apps too\".\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.\n- What was heard in a movie or episode is kept, so the next person gets those subtitles at once. After all of it was heard, most apps show them without having the video converted. You can turn this off or delete them on the settings page.\n- Fixes \"Live Subtitles aren't available at this time\" after switching from subtitles that Jellyfin burns into the video: the old conversion is ended first, so the graphics card is free.\n- New setting to use the processor when the graphics card is too busy. It's off by default.\n- Neptune, SenPlayer and similar apps: pick \"Make subtitles from the sound\" and the server makes the whole subtitle file, once per movie or episode. The video isn't converted.\n- New setting, off by default: use the processor and the graphics card together, so those files are ready sooner.\n- New setting, on by default: movies and shows only offer Live Subtitles when they have no subtitles in the person's language.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-live-subtitles/releases/download/beta-0.1.0.107/live-subtitles_0.1.0.107.zip",
+        "checksum": "e6888292bced1d644e580e9e9b20801a",
+        "timestamp": "2026-12-30T05:48:02Z"
+      },
+      {
+        "version": "0.1.0.105",
+        "changelog": "- Live Subtitles now also work in TV apps and other apps with a player of their own: pick \"Live Subtitles (may be inaccurate)\" from the subtitle tracks. Jellyfin for Android TV gets them as text and the video stays as it is. For other apps, the server draws the words into the picture while it converts the video.\n- New setting to turn that off: \"Offer them in TV apps and other apps too\".\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.\n- What was heard in a movie or episode is kept, so the next person gets those subtitles at once. After all of it was heard, most apps show them without having the video converted. You can turn this off or delete them on the settings page.\n- Fixes \"Live Subtitles aren't available at this time\" after switching from subtitles that Jellyfin burns into the video: the old conversion is ended first, so the graphics card is free.\n- New setting to use the processor when the graphics card is too busy. It's off by default.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-live-subtitles/releases/download/beta-0.1.0.105/live-subtitles_0.1.0.105.zip",
+        "checksum": "bec58958753e667ed73d8ef9ee4d6f6c",
+        "timestamp": "2026-12-30T05:00:08Z"
+      },
+      {
+        "version": "0.1.0.104",
+        "changelog": "- Live Subtitles now also work in TV apps and other apps with a player of their own: pick \"Live Subtitles (may be inaccurate)\" from the subtitle tracks. Jellyfin for Android TV gets them as text and the video stays as it is. For other apps, the server draws the words into the picture while it converts the video.\n- New setting to turn that off: \"Offer them in TV apps and other apps too\".\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.\n- What was heard in a movie or episode is kept, so the next person gets those subtitles at once. After all of it was heard, most apps show them without having the video converted. You can turn this off or delete them on the settings page.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-live-subtitles/releases/download/beta-0.1.0.104/live-subtitles_0.1.0.104.zip",
+        "checksum": "875f89ff79c54ac3f42aba668124c2d8",
+        "timestamp": "2026-12-30T02:50:53Z"
+      },
       {
         "version": "0.1.0.101",
         "changelog": "- First version: subtitles made from the sound, for Live TV and for movies and shows without subtitles. Pick \"Live Subtitles\" in the video player's subtitle menu.\n- When the server is too busy for them, people are told that they aren't available at this time.",

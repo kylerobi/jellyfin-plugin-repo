@@ -1,12 +1,20 @@
 [
   {
     "guid": "b0a5a6c5-7d0e-4c39-9d3b-6a2f4f1b8e57",
-    "name": "Subtitle Timing Fix",
+    "name": "Subtitle Fixer",
     "description": "Fixes subtitles that are too early or too late. Someone picks \"Fix the timing\" for an episode or movie, the plugin listens to a small part of the audio, finds the same moment in the subtitles and moves the whole file by the difference. It also works when the subtitles are in another language than the audio. When it isn't sure, it leaves the file alone and an administrator can match a line by hand in the settings. Every change can be undone. Needs Jellyfin on Linux, which includes the Docker image.",
     "overview": "Moves subtitles that are too early or too late to the right time.",
     "owner": "kylerobi",
     "category": "Subtitles",
     "versions": [
+      {
+        "version": "1.2.0.0",
+        "changelog": "The plugin is now called Subtitle Fixer. Your settings, history and kept originals stay as they are.\n- Subtitles that belong to another episode or movie are recognized. You can preview them, delete them (with undo) or move them to the right episode, with a button or by themselves (off by default).\n- Fixes many \"couldn't match\" errors for subtitles in another language than the audio, such as anime. They can also follow the subtitles inside the video.\n- Subtitles that are hard to match are checked faster.\n- After a problem with the graphics card, the processor takes over for a while and then the card is tried again by itself. Restarting Jellyfin normally no longer counts as a crash. When only the processor is chosen, the card is never tried.\n- Fixed: TV captions that repeat the previous line could end up about 3 seconds off.\n- Works next to the Live Subtitles plugin: they share the speech model and take turns on the graphics card.\n- The settings page tells you when the Tabs and Menus plugin is missing and can install it.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-fixer/releases/download/v1.2.0/subtitle-timing-fix_1.2.0.0.zip",
+        "checksum": "903d195128ec253e7c4414760cd40fb0",
+        "timestamp": "2026-12-30T07:02:29Z"
+      },
       {
         "version": "1.1.0.0",
         "changelog": "Forced subtitles are fixed too, by following the full subtitles of the same language. Fixed: syncs often gave up with \"different version of this video\" when the difference changes along the video, for example at ad breaks. Subtitles with a few scenes the video does not have can be fixed as well. New: \"Try all again\" for everything that could not be matched, and deleted subtitles leave that list by themselves. Syncs are shown under Jellyfin's running tasks, with progress and a stop button, and can be given a schedule.",

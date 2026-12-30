@@ -767,11 +767,43 @@
   {
     "guid": "bfe29317-be20-436d-9a17-09434667d7e1",
     "name": "Live Subtitles",
-    "description": "Makes subtitles from the sound while someone watches Live TV, a movie or a show, for when there are none. People pick \"Live Subtitles\" in the video player's subtitle menu. The speech is turned into text on the server itself, on the graphics card (Intel, NVIDIA or AMD) or the processor. When the server is too busy, people are told that they aren't available at this time. Works in Jellyfin's web client and apps built on it. Needs Jellyfin on Linux, which includes the Docker image.",
+    "description": "Makes subtitles from the sound while someone watches Live TV, a movie or a show, for when there are none. People pick \"Live Subtitles\" in the video player's subtitle menu. The speech is turned into text on the server itself, on the graphics card (Intel, NVIDIA or AMD) or the processor. When the server is too busy, people are told that they aren't available at this time. Works in Jellyfin's web client, the apps built on it, and TV apps that can play a video the server converts. Needs Jellyfin on Linux, which includes the Docker image.",
     "overview": "Makes subtitles from the sound while someone watches.",
     "owner": "kylerobi",
     "category": "Subtitles",
     "versions": [
+      {
+        "version": "0.1.0.108",
+        "changelog": "- Live Subtitles now also work in TV apps and other apps with a player of their own: pick \"Live Subtitles (may be inaccurate)\" from the subtitle tracks. Jellyfin for Android TV gets them as text and the video stays as it is. For other apps, the server draws the words into the picture while it converts the video.\n- New setting to turn that off: \"Offer them in TV apps and other apps too\".\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.\n- What was heard in a movie or episode is kept, so the next person gets those subtitles at once. After all of it was heard, most apps show them without having the video converted. You can turn this off or delete them on the settings page.\n- Fixes \"Live Subtitles aren't available at this time\" after switching from subtitles that Jellyfin burns into the video: the old conversion is ended first, so the graphics card is free.\n- New setting to use the processor when the graphics card is too busy. It's off by default.\n- Neptune, SenPlayer and similar apps: pick \"Make subtitles from the sound\" and the server makes the whole subtitle file, once per movie or episode. The video isn't converted.\n- New setting, off by default: use the processor and the graphics card together, so those files are ready sooner.\n- New setting, on by default: movies and shows only offer Live Subtitles when they have no subtitles in the person's language.\n- Subtitles are translated into each person's preferred subtitle language when another language is spoken. This runs on your own server's processor. The first time it downloads a translation model of 1.3 GB, and it needs about 2 GB of memory while someone uses it. You can turn it off in the settings.\n- People without a preferred subtitle language get them in the server's own metadata language.\n- When something goes wrong, the player now always says why.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-live-subtitles/releases/download/beta-0.1.0.108/live-subtitles_0.1.0.108.zip",
+        "checksum": "b778d150139db8a9bde5e827347648fe",
+        "timestamp": "2026-12-30T06:39:54Z"
+      },
+      {
+        "version": "0.1.0.107",
+        "changelog": "- Live Subtitles now also work in TV apps and other apps with a player of their own: pick \"Live Subtitles (may be inaccurate)\" from the subtitle tracks. Jellyfin for Android TV gets them as text and the video stays as it is. For other apps, the server draws the words into the picture while it converts the video.\n- New setting to turn that off: \"Offer them in TV apps and other apps too\".\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.\n- What was heard in a movie or episode is kept, so the next person gets those subtitles at once. After all of it was heard, most apps show them without having the video converted. You can turn this off or delete them on the settings page.\n- Fixes \"Live Subtitles aren't available at this time\" after switching from subtitles that Jellyfin burns into the video: the old conversion is ended first, so the graphics card is free.\n- New setting to use the processor when the graphics card is too busy. It's off by default.\n- Neptune, SenPlayer and similar apps: pick \"Make subtitles from the sound\" and the server makes the whole subtitle file, once per movie or episode. The video isn't converted.\n- New setting, off by default: use the processor and the graphics card together, so those files are ready sooner.\n- New setting, on by default: movies and shows only offer Live Subtitles when they have no subtitles in the person's language.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-live-subtitles/releases/download/beta-0.1.0.107/live-subtitles_0.1.0.107.zip",
+        "checksum": "e6888292bced1d644e580e9e9b20801a",
+        "timestamp": "2026-12-30T05:48:02Z"
+      },
+      {
+        "version": "0.1.0.105",
+        "changelog": "- Live Subtitles now also work in TV apps and other apps with a player of their own: pick \"Live Subtitles (may be inaccurate)\" from the subtitle tracks. Jellyfin for Android TV gets them as text and the video stays as it is. For other apps, the server draws the words into the picture while it converts the video.\n- New setting to turn that off: \"Offer them in TV apps and other apps too\".\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.\n- What was heard in a movie or episode is kept, so the next person gets those subtitles at once. After all of it was heard, most apps show them without having the video converted. You can turn this off or delete them on the settings page.\n- Fixes \"Live Subtitles aren't available at this time\" after switching from subtitles that Jellyfin burns into the video: the old conversion is ended first, so the graphics card is free.\n- New setting to use the processor when the graphics card is too busy. It's off by default.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-live-subtitles/releases/download/beta-0.1.0.105/live-subtitles_0.1.0.105.zip",
+        "checksum": "bec58958753e667ed73d8ef9ee4d6f6c",
+        "timestamp": "2026-12-30T05:00:08Z"
+      },
+      {
+        "version": "0.1.0.104",
+        "changelog": "- Live Subtitles now also work in TV apps and other apps with a player of their own: pick \"Live Subtitles (may be inaccurate)\" from the subtitle tracks. Jellyfin for Android TV gets them as text and the video stays as it is. For other apps, the server draws the words into the picture while it converts the video.\n- New setting to turn that off: \"Offer them in TV apps and other apps too\".\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.\n- What was heard in a movie or episode is kept, so the next person gets those subtitles at once. After all of it was heard, most apps show them without having the video converted. You can turn this off or delete them on the settings page.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-live-subtitles/releases/download/beta-0.1.0.104/live-subtitles_0.1.0.104.zip",
+        "checksum": "875f89ff79c54ac3f42aba668124c2d8",
+        "timestamp": "2026-12-30T02:50:53Z"
+      },
       {
         "version": "0.1.0.101",
         "changelog": "- First version: subtitles made from the sound, for Live TV and for movies and shows without subtitles. Pick \"Live Subtitles\" in the video player's subtitle menu.\n- When the server is too busy for them, people are told that they aren't available at this time.",
@@ -782,6 +814,41 @@
       }
     ],
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/live-subtitles.png"
+  },
+  {
+    "guid": "c22e8b9d-6165-4acf-9e3e-a814915ccba3",
+    "name": "Network Pages",
+    "description": "Adds TV networks and streaming platforms to the left menu, each with its own page: what's featured, new and popular there, and your own titles from it. Titles you don't have can be requested through Seerr on the page.",
+    "overview": "A page for each TV network and streaming platform.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "0.1.0.118",
+        "changelog": "- A page for each TV network and streaming platform, with what's featured, new and popular there, and your own titles from it.\n- Browse each network by category, and request missing titles through Seerr without leaving the page.\n- Networks in the left menu: All Networks and the five most popular under one item that opens.\n- The left menu's settings are always on this plugin's own page. Where the networks are in the menu, and their order there, is set in Tabs and Menus.\n- Featured, New, Popular and your library each open a page of their own, on every network, with more titles and filters: shows or movies, category, period, in your library or not, and sorting.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/beta-0.1.0.118/network-pages_0.1.0.118.zip",
+        "checksum": "b2ac8eadcd1c8803ddcd4f53cc88f881",
+        "timestamp": "2026-12-30T06:37:03Z"
+      },
+      {
+        "version": "0.1.0.117",
+        "changelog": "- A page for each TV network and streaming platform, with what's featured, new and popular there, and your own titles from it.\n- Browse each network by category, and request missing titles through Seerr without leaving the page.\n- Networks in the left menu: All Networks and the five most popular under one item that opens.\n- The left menu's settings are always on this plugin's own page. Where the networks are in the menu, and their order there, is set in Tabs and Menus.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/beta-0.1.0.117/network-pages_0.1.0.117.zip",
+        "checksum": "2f71b36fead16340852225e7aab65385",
+        "timestamp": "2026-12-30T05:49:05Z"
+      },
+      {
+        "version": "0.1.0.114",
+        "changelog": "- A page for each TV network and streaming platform, with what's featured, new and popular there, and your own titles from it.\n- Browse each network by category, and request missing titles through Seerr without leaving the page.\n- Networks in the left menu: All Networks and the five most popular under one item that opens.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/beta-0.1.0.114/network-pages_0.1.0.114.zip",
+        "checksum": "a652a2c9c5d95c6bfca468faf583fa8a",
+        "timestamp": "2026-12-30T04:43:47Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/network-pages.png"
   },
   {
     "guid": "74fd02ad-e01a-4833-b88b-d85d8cf59157",
@@ -1076,6 +1143,22 @@
     "category": "Subtitles",
     "versions": [
       {
+        "version": "1.1.0.161",
+        "changelog": "- Works next to the new Live Subtitles plugin: they take turns on the graphics card.\n- A speech model that Live Subtitles already downloaded is used from there, instead of downloading it twice.\n- Subtitles that belong to another episode or movie are now recognized, with the episode that has the right ones. You can preview them next to what is said, and delete them (with undo).\n- Translated subtitles, such as for anime, can follow the subtitles inside the video when listening isn't enough.\n- Fixed: TV captions that repeat the previous line could end up about 3 seconds off.\n- Subtitles that belong to another episode of the season can be moved there, with a button or by themselves (Settings: off, only new episodes, or everything). Files can swap places, their timing is corrected there, and History can undo it.\n- Fixes many \"couldn't match\" errors for subtitles in another language than the audio, such as anime with hearing impaired subtitles, when one part of the file is off by a different amount than the rest.\n- Subtitles that are hard to match are checked faster: the plugin no longer reads the same parts of a video twice.\n- When a video doesn't say which language is spoken, the plugin notices that it's another one than the subtitles' and stops comparing words sooner.\n- The plugin is now called Subtitle Fixer. Your settings, history and kept originals stay as they are.\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.\n- After a problem with the graphics card, the plugin uses the processor for a while and then tries the card again by itself. If it fails again, it waits longer.\n- Restarting Jellyfin normally while the card is in use no longer counts as a crash.\n- When only the processor is chosen, the graphics card is never tried, and the settings page says so.\n- After switching from the processor to the graphics card, the settings page now says when Jellyfin has to be restarted first.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-fixer/releases/download/beta-1.1.0.161/subtitle-timing-fix_1.1.0.161.zip",
+        "checksum": "06d40441ed6cffdbe3f92f7f4a6f1a64",
+        "timestamp": "2026-12-30T06:29:30Z"
+      },
+      {
+        "version": "1.1.0.159",
+        "changelog": "- Works next to the new Live Subtitles plugin: they take turns on the graphics card.\n- A speech model that Live Subtitles already downloaded is used from there, instead of downloading it twice.\n- Subtitles that belong to another episode or movie are now recognized, with the episode that has the right ones. You can preview them next to what is said, and delete them (with undo).\n- Translated subtitles, such as for anime, can follow the subtitles inside the video when listening isn't enough.\n- Fixed: TV captions that repeat the previous line could end up about 3 seconds off.\n- Subtitles that belong to another episode of the season can be moved there, with a button or by themselves (Settings: off, only new episodes, or everything). Files can swap places, their timing is corrected there, and History can undo it.\n- Fixes many \"couldn't match\" errors for subtitles in another language than the audio, such as anime with hearing impaired subtitles, when one part of the file is off by a different amount than the rest.\n- Subtitles that are hard to match are checked faster: the plugin no longer reads the same parts of a video twice.\n- When a video doesn't say which language is spoken, the plugin notices that it's another one than the subtitles' and stops comparing words sooner.\n- The plugin is now called Subtitle Fixer. Your settings, history and kept originals stay as they are.\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.\n- After a problem with the graphics card, the plugin uses the processor for a while and then tries the card again by itself. If it fails again, it waits longer.\n- Restarting Jellyfin normally while the card is in use no longer counts as a crash.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-fixer/releases/download/beta-1.1.0.159/subtitle-timing-fix_1.1.0.159.zip",
+        "checksum": "7353de1a596e50e2f8a248f7d7dfa30b",
+        "timestamp": "2026-12-30T05:39:29Z"
+      },
+      {
         "version": "1.1.0.156",
         "changelog": "- Works next to the new Live Subtitles plugin: they take turns on the graphics card.\n- A speech model that Live Subtitles already downloaded is used from there, instead of downloading it twice.\n- Subtitles that belong to another episode or movie are now recognized, with the episode that has the right ones. You can preview them next to what is said, and delete them (with undo).\n- Translated subtitles, such as for anime, can follow the subtitles inside the video when listening isn't enough.\n- Fixed: TV captions that repeat the previous line could end up about 3 seconds off.\n- Subtitles that belong to another episode of the season can be moved there, with a button or by themselves (Settings: off, only new episodes, or everything). Files can swap places, their timing is corrected there, and History can undo it.\n- Fixes many \"couldn't match\" errors for subtitles in another language than the audio, such as anime with hearing impaired subtitles, when one part of the file is off by a different amount than the rest.\n- Subtitles that are hard to match are checked faster: the plugin no longer reads the same parts of a video twice.\n- When a video doesn't say which language is spoken, the plugin notices that it's another one than the subtitles' and stops comparing words sooner.\n- The plugin is now called Subtitle Fixer. Your settings, history and kept originals stay as they are.\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.",
         "targetAbi": "12.0.0.0",
@@ -1204,17 +1287,57 @@
         "timestamp": "2026-12-28T18:06:59Z"
       }
     ],
-    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/subtitle-timing-fix.png"
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/subtitle-fixer.png"
   },
   {
     "guid": "fbacd0b6-fd46-4a05-b0a4-2045d6a135b0",
     "name": "Tabs and Menus",
-    "description": "Add your own tabs and menu links to the Jellyfin web client, and arrange its tabs, header icons, left menu and user menu. Previously called Custom Tabs, and includes Custom Menu Links. Tabs require the File Transformation plugin.",
+    "description": "Add your own tabs and menu links to the Jellyfin web client, and arrange its tabs, header icons, left menu and user menu. Previously called Custom Tabs, and includes Custom Menu Links.",
     "overview": "Add tabs and menu links, and arrange the menus of the Jellyfin web client.",
     "owner": "kylerobi",
     "category": "General",
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/tabs-and-menus.png",
     "versions": [
+      {
+        "version": "2.1.0.306",
+        "changelog": "- With the Network Pages plugin installed, its networks in the left menu are set on the Left menu tab: on or off, the heading, and how many to list.\n- On phones, the lists on the settings page show full names, and their buttons no longer run off the screen.\n- A section of the left menu or the user menu can be shown as one entry, with a name and icon of its own, that opens to show its entries nested below it.\n- With the Network Pages plugin, the networks are nested under one entry. You can turn that off on the Left menu tab.\n- Changed icons in the classic layout's left menu line up with the others.\n- Fixed: tabs and menu settings could be lost during an update when two versions of the plugin were installed at the same time.\n- The settings are saved more safely, and a copy from an earlier start is used if the file gets damaged.\n- The KyleRobi Catalog item in the Dashboard menu has the catalog's logo, in the menu's own colour.\n- The KyleRobi Catalog item in the Dashboard menu only holds the catalog's own plugins now; the option to include every plugin is gone.\n- Networks (from Network Pages) is now an ordinary section on the Left menu tab: move it and order its entries there. Its other settings are in Network Pages again.\n- Networks added later show up in their own section by themselves, below the ones you ordered.\n- A section of the left menu or the user menu can be put inside another section with the arrows on the settings page. It shows below that section's entries and folds with it.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-tabs-and-menus/releases/download/beta-2.1.0.306/custom-tabs_2.1.0.306.zip",
+        "checksum": "fc864ced6491889c2308dc2ef4cb4fea",
+        "timestamp": "2026-12-30T06:27:38Z"
+      },
+      {
+        "version": "2.1.0.305",
+        "changelog": "- With the Network Pages plugin installed, its networks in the left menu are set on the Left menu tab: on or off, the heading, and how many to list.\n- On phones, the lists on the settings page show full names, and their buttons no longer run off the screen.\n- A section of the left menu or the user menu can be shown as one entry, with a name and icon of its own, that opens to show its entries nested below it.\n- With the Network Pages plugin, the networks are nested under one entry. You can turn that off on the Left menu tab.\n- Changed icons in the classic layout's left menu line up with the others.\n- Fixed: tabs and menu settings could be lost during an update when two versions of the plugin were installed at the same time.\n- The settings are saved more safely, and a copy from an earlier start is used if the file gets damaged.\n- The KyleRobi Catalog item in the Dashboard menu has the catalog's logo, in the menu's own colour.\n- The KyleRobi Catalog item in the Dashboard menu only holds the catalog's own plugins now; the option to include every plugin is gone.\n- Networks (from Network Pages) is now an ordinary section on the Left menu tab: move it and order its entries there. Its other settings are in Network Pages again.\n- Networks added later show up in their own section by themselves, below the ones you ordered.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-tabs-and-menus/releases/download/beta-2.1.0.305/custom-tabs_2.1.0.305.zip",
+        "checksum": "412397b297e9a157a069f09e0f5bc5bc",
+        "timestamp": "2026-12-30T05:44:55Z"
+      },
+      {
+        "version": "2.1.0.303",
+        "changelog": "- With the Network Pages plugin installed, its networks in the left menu are set on the Left menu tab: on or off, the heading, and how many to list.\n- On phones, the lists on the settings page show full names, and their buttons no longer run off the screen.\n- A section of the left menu or the user menu can be shown as one entry, with a name and icon of its own, that opens to show its entries nested below it.\n- With the Network Pages plugin, the networks are nested under one entry. You can turn that off on the Left menu tab.\n- Changed icons in the classic layout's left menu line up with the others.\n- Fixed: tabs and menu settings could be lost during an update when two versions of the plugin were installed at the same time.\n- The settings are saved more safely, and a copy from an earlier start is used if the file gets damaged.\n- The KyleRobi Catalog item in the Dashboard menu has the catalog's logo, in the menu's own colour.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-tabs-and-menus/releases/download/beta-2.1.0.303/custom-tabs_2.1.0.303.zip",
+        "checksum": "56cdb47d7c25aac325401b8e4c4c4a25",
+        "timestamp": "2026-12-30T05:00:27Z"
+      },
+      {
+        "version": "2.1.0.302",
+        "changelog": "- With the Network Pages plugin installed, its networks in the left menu are set on the Left menu tab: on or off, the heading, and how many to list.\n- On phones, the lists on the settings page show full names, and their buttons no longer run off the screen.\n- A section of the left menu or the user menu can be shown as one entry, with a name and icon of its own, that opens to show its entries nested below it.\n- With the Network Pages plugin, the networks are nested under one entry. You can turn that off on the Left menu tab.\n- Changed icons in the classic layout's left menu line up with the others.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-tabs-and-menus/releases/download/beta-2.1.0.302/custom-tabs_2.1.0.302.zip",
+        "checksum": "32646c4c5b1bfb7851c0d96648bba99d",
+        "timestamp": "2026-12-30T04:39:39Z"
+      },
+      {
+        "version": "2.1.0.300",
+        "changelog": "- With the Network Pages plugin installed, its networks in the left menu are set on the Left menu tab: on or off, the heading, and how many to list.\n- On phones, the lists on the settings page show full names, and their buttons no longer run off the screen.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-tabs-and-menus/releases/download/beta-2.1.0.300/custom-tabs_2.1.0.300.zip",
+        "checksum": "c9127947de9d94d25a7c400c62291a0f",
+        "timestamp": "2026-12-30T03:30:14Z"
+      },
       {
         "version": "2.0.0.303",
         "changelog": "- Custom Tabs is now called Tabs and Menus. Your tabs, images and menu settings stay as they are.\n- New Menu links settings: add your own links to the sidebar menu, and to the top bar if you want, with an icon or your own image.\n- If you use Custom Menu Links, your links and images move over and that plugin is uninstalled. Restart Jellyfin once more after the update to finish.\n- Links from other menu link plugins move over too, and the settings offer to uninstall those plugins.\n- Sections of the left menu and the user menu can now be folded. Choose it for each section in the settings, and whether it starts open or closed. Everyone's own choice is remembered in their browser.\n- Other plugins can now put their links in a section of their own in the edited left menu.\n- Header icons can be edited: give Jellyfin's and other plugins' icons a new name, another icon or your own image (Header icons, the arrow at the end of a row).\n- Header icons and Jellyfin's own tabs can now be changed without having any custom tabs.\n- Fixed a custom header icon disappearing after a visit to the Dashboard.\n- The Dashboard's menu is shorter: the pages of the KyleRobi catalog's plugins are under one \"KyleRobi Catalog\" item that opens and closes. Rename it, include other plugins or turn it off under General.\n- Tabs and Menus no longer needs the File Transformation plugin. If you have it, it's still used.\n- Installing over the original Custom Tabs keeps your tabs and settings.",
@@ -1644,6 +1767,14 @@
     "owner": "kylerobi",
     "category": "Channels",
     "versions": [
+      {
+        "version": "0.1.0.109",
+        "changelog": "- First beta: browse, search and play videos from the Internet Archive, NASA and any website with a video feed.\n- New Twitch page: browse and search live channels and watch them in Twitch's own player. Needs a free Twitch developer key, and works in a browser, not in TV apps.\n- Add a website by typing its address, or pick one from the menu.\n- New websites: NOAA Ocean Today, Blender's films, and any website that runs PeerTube.\n- Add IPTV playlists (M3U). Their own groups become the categories, and playlists with many groups get broad ones like Sports, News and Movies.\n- Live streams that never pause now start quickly instead of failing.\n- IPTV playlists can use a proxy (HTTP or SOCKS): one of their own, or one for all of them. A Test proxy button shows whether it works.\n- The sign-in inside IPTV addresses no longer shows up in Jellyfin's playback logs or in what viewers' apps receive.\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-website-streams/releases/download/beta-0.1.0.109/website-streams_0.1.0.109.zip",
+        "checksum": "f171be9153870c81cd5671523fd2e9ae",
+        "timestamp": "2026-12-30T07:00:53Z"
+      },
       {
         "version": "0.1.0.108",
         "changelog": "- First beta: browse, search and play videos from the Internet Archive, NASA and any website with a video feed.\n- New Twitch page: browse and search live channels and watch them in Twitch's own player. Needs a free Twitch developer key, and works in a browser, not in TV apps.\n- Add a website by typing its address, or pick one from the menu.\n- New websites: NOAA Ocean Today, Blender's films, and any website that runs PeerTube.\n- Add IPTV playlists (M3U). Their own groups become the categories, and playlists with many groups get broad ones like Sports, News and Movies.\n- Live streams that never pause now start quickly instead of failing.\n- IPTV playlists can use a proxy (HTTP or SOCKS): one of their own, or one for all of them. A Test proxy button shows whether it works.\n- The sign-in inside IPTV addresses no longer shows up in Jellyfin's playback logs or in what viewers' apps receive.",

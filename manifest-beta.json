@@ -824,6 +824,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.0.0.109",
+        "changelog": "- On the home screen, a row that opens the network pages takes the place of KefinTweaks' network row and the one in Jellyfin Enhanced's Recommendations. Each can be turned off on the settings page.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/beta-1.0.0.109/network-pages_1.0.0.109.zip",
+        "checksum": "044056094457866d0f27a0bf6f5efcc4",
+        "timestamp": "2026-12-30T08:04:01Z"
+      },
+      {
         "version": "0.1.0.118",
         "changelog": "- A page for each TV network and streaming platform, with what's featured, new and popular there, and your own titles from it.\n- Browse each network by category, and request missing titles through Seerr without leaving the page.\n- Networks in the left menu: All Networks and the five most popular under one item that opens.\n- The left menu's settings are always on this plugin's own page. Where the networks are in the menu, and their order there, is set in Tabs and Menus.\n- Featured, New, Popular and your library each open a page of their own, on every network, with more titles and filters: shows or movies, category, period, in your library or not, and sorting.",
         "targetAbi": "12.0.0.0",

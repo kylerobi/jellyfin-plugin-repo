@@ -997,12 +997,20 @@
   },
   {
     "guid": "b0a5a6c5-7d0e-4c39-9d3b-6a2f4f1b8e57",
-    "name": "Subtitle Timing Fix",
+    "name": "Subtitle Fixer",
     "description": "Fixes subtitles that are too early or too late. Someone picks \"Fix the timing\" for an episode or movie, the plugin listens to a small part of the audio, finds the same moment in the subtitles and moves the whole file by the difference. It also works when the subtitles are in another language than the audio. When it isn't sure, it leaves the file alone and an administrator can match a line by hand in the settings. Every change can be undone. Needs Jellyfin on Linux, which includes the Docker image.",
     "overview": "Moves subtitles that are too early or too late to the right time.",
     "owner": "kylerobi",
     "category": "Subtitles",
     "versions": [
+      {
+        "version": "1.1.0.156",
+        "changelog": "- Works next to the new Live Subtitles plugin: they take turns on the graphics card.\n- A speech model that Live Subtitles already downloaded is used from there, instead of downloading it twice.\n- Subtitles that belong to another episode or movie are now recognized, with the episode that has the right ones. You can preview them next to what is said, and delete them (with undo).\n- Translated subtitles, such as for anime, can follow the subtitles inside the video when listening isn't enough.\n- Fixed: TV captions that repeat the previous line could end up about 3 seconds off.\n- Subtitles that belong to another episode of the season can be moved there, with a button or by themselves (Settings: off, only new episodes, or everything). Files can swap places, their timing is corrected there, and History can undo it.\n- Fixes many \"couldn't match\" errors for subtitles in another language than the audio, such as anime with hearing impaired subtitles, when one part of the file is off by a different amount than the rest.\n- Subtitles that are hard to match are checked faster: the plugin no longer reads the same parts of a video twice.\n- When a video doesn't say which language is spoken, the plugin notices that it's another one than the subtitles' and stops comparing words sooner.\n- The plugin is now called Subtitle Fixer. Your settings, history and kept originals stay as they are.\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-subtitle-fixer/releases/download/beta-1.1.0.156/subtitle-timing-fix_1.1.0.156.zip",
+        "checksum": "5d5bcc7c1bd1475b88890b0b742572fc",
+        "timestamp": "2026-12-30T01:46:04Z"
+      },
       {
         "version": "1.1.0.152",
         "changelog": "- Works next to the new Live Subtitles plugin: they take turns on the graphics card.\n- A speech model that Live Subtitles already downloaded is used from there, instead of downloading it twice.\n- Subtitles that belong to another episode or movie are now recognized, with the episode that has the right ones. You can preview them next to what is said, and delete them (with undo).\n- Translated subtitles, such as for anime, can follow the subtitles inside the video when listening isn't enough.\n- Fixed: TV captions that repeat the previous line could end up about 3 seconds off.\n- Subtitles that belong to another episode of the season can be moved there, with a button or by themselves (Settings: off, only new episodes, or everything). Files can swap places, their timing is corrected there, and History can undo it.\n- Fixes many \"couldn't match\" errors for subtitles in another language than the audio, such as anime with hearing impaired subtitles, when one part of the file is off by a different amount than the rest.\n- Subtitles that are hard to match are checked faster: the plugin no longer reads the same parts of a video twice.\n- When a video doesn't say which language is spoken, the plugin notices that it's another one than the subtitles' and stops comparing words sooner.",

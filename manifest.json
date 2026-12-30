@@ -395,6 +395,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/missing-primary-images.png"
   },
   {
+    "guid": "c22e8b9d-6165-4acf-9e3e-a814915ccba3",
+    "name": "Network Pages",
+    "description": "Adds TV networks and streaming platforms to the left menu, each with its own page: what's featured, new and popular there, and your own titles from it. Titles you don't have can be requested through Seerr on the page.",
+    "overview": "A page for each TV network and streaming platform.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First production release.\n- A page for each TV network and streaming platform, with what's featured, new and popular there, and your own titles from it.\n- Every section opens a page of its own with more titles and filters: shows or movies, category, period, in your library or not, and sorting.\n- Browse each network by category, and request missing titles through Seerr without leaving the page.\n- Networks in the left menu: All Networks and the most popular ones under one entry. Tabs and Menus can move and reorder them.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/v1.0.0/network-pages_1.0.0.0.zip",
+        "checksum": "0c20e5d00be378a5073d2e2e02c05bc3",
+        "timestamp": "2026-12-30T07:16:02Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/network-pages.png"
+  },
+  {
     "guid": "74fd02ad-e01a-4833-b88b-d85d8cf59157",
     "name": "Password Reset",
     "description": "Replaces Jellyfin's \"Forgot password\" with a reset link sent by email. The link works once and opens a page where the person chooses a new password, with your password rules shown as they type. Email addresses can be saved in the plugin or found through Account Requests or Seerr, and people without one are asked for it after they sign in. From the Dashboard you can manage addresses, send reset links and set the rules. Needs a mail server, or the Email Hub plugin.",

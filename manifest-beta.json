@@ -907,6 +907,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "0.1.0.105",
+        "changelog": "- First beta: Jellyfin's Restart button now waits until nobody is streaming. See who is still watching, set a latest restart time with on-screen warnings, restart now or cancel.\n- Pressing Restart now opens a popup that shows who is still watching, with Wait for them, Restart anyway and Don't restart. The plugin's page has a Restart anyway button at all times.\n- If nobody has been streaming, Restart happens straight away.\n- The website now says when Jellyfin is restarting and refreshes by itself once it's fully back. A playing video isn't covered or refreshed. Works for container restarts too.\n- Opening the site during a restart shows a waiting page instead of an error, in browsers that have visited before.\n- Converted (transcoded) videos in a browser now wait during a restart and carry on by themselves, instead of stopping.\n- If a video does stop, the page goes back to that title instead of the home page.\n- Updates to the restart notice reach people straight away on sites behind Cloudflare.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-restart-when-idle/releases/download/beta-0.1.0.105/restart-when-idle_0.1.0.105.zip",
+        "checksum": "e90acf5a3a999e218ef59b8510e59186",
+        "timestamp": "2026-12-30T01:40:16Z"
+      },
+      {
         "version": "0.1.0.104",
         "changelog": "- First beta: Jellyfin's Restart button now waits until nobody is streaming. See who is still watching, set a latest restart time with on-screen warnings, restart now or cancel.\n- Pressing Restart now opens a popup that shows who is still watching, with Wait for them, Restart anyway and Don't restart. The plugin's page has a Restart anyway button at all times.\n- If nobody has been streaming, Restart happens straight away.\n- The website now says when Jellyfin is restarting and refreshes by itself once it's fully back. A playing video isn't covered or refreshed. Works for container restarts too.\n- Opening the site during a restart shows a waiting page instead of an error, in browsers that have visited before.",
         "targetAbi": "12.0.0.0",

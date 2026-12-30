@@ -8,6 +8,14 @@
     "category": "Channels",
     "versions": [
       {
+        "version": "0.1.0.109",
+        "changelog": "- First beta: browse, search and play videos from the Internet Archive, NASA and any website with a video feed.\n- New Twitch page: browse and search live channels and watch them in Twitch's own player. Needs a free Twitch developer key, and works in a browser, not in TV apps.\n- Add a website by typing its address, or pick one from the menu.\n- New websites: NOAA Ocean Today, Blender's films, and any website that runs PeerTube.\n- Add IPTV playlists (M3U). Their own groups become the categories, and playlists with many groups get broad ones like Sports, News and Movies.\n- Live streams that never pause now start quickly instead of failing.\n- IPTV playlists can use a proxy (HTTP or SOCKS): one of their own, or one for all of them. A Test proxy button shows whether it works.\n- The sign-in inside IPTV addresses no longer shows up in Jellyfin's playback logs or in what viewers' apps receive.\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-website-streams/releases/download/beta-0.1.0.109/website-streams_0.1.0.109.zip",
+        "checksum": "f171be9153870c81cd5671523fd2e9ae",
+        "timestamp": "2026-12-30T07:00:53Z"
+      },
+      {
         "version": "0.1.0.108",
         "changelog": "- First beta: browse, search and play videos from the Internet Archive, NASA and any website with a video feed.\n- New Twitch page: browse and search live channels and watch them in Twitch's own player. Needs a free Twitch developer key, and works in a browser, not in TV apps.\n- Add a website by typing its address, or pick one from the menu.\n- New websites: NOAA Ocean Today, Blender's films, and any website that runs PeerTube.\n- Add IPTV playlists (M3U). Their own groups become the categories, and playlists with many groups get broad ones like Sports, News and Movies.\n- Live streams that never pause now start quickly instead of failing.\n- IPTV playlists can use a proxy (HTTP or SOCKS): one of their own, or one for all of them. A Test proxy button shows whether it works.\n- The sign-in inside IPTV addresses no longer shows up in Jellyfin's playback logs or in what viewers' apps receive.",
         "targetAbi": "12.0.0.0",

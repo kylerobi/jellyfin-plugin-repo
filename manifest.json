@@ -403,6 +403,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.1.1.0",
+        "changelog": "Searches more places for network logos, so fewer networks show only their name. A streaming service without a logo on TMDB gets the icon of its app. Networks that still have none are named in the Jellyfin log.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/v1.1.1/network-pages_1.1.1.0.zip",
+        "checksum": "4cf986baa3eeca6c878177d74d14e258",
+        "timestamp": "2026-12-30T10:59:53Z"
+      },
+      {
         "version": "1.1.0.0",
         "changelog": "On the home screen, a row that opens the network pages takes the place of KefinTweaks' network row and the one in Jellyfin Enhanced's Recommendations. Each can be turned off on the settings page.",
         "targetAbi": "12.0.0.0",
@@ -531,6 +539,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.0.2.0",
+        "changelog": "Shows how many requests you have left on the pages of the Network Pages plugin too.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-seerr-quota/releases/download/v1.0.2/seerr-quota_1.0.2.0.zip",
+        "checksum": "28193388a4bc99e0838f654ad1d5563b",
+        "timestamp": "2026-12-30T10:59:53Z"
+      },
       {
         "version": "1.0.1.0",
         "changelog": "The settings page offers to install the Tabs and Menus plugin when it is missing, or to replace Custom Tabs with it and keep your tabs and settings. This plugin works without it too.",

@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.1.1.0",
+        "changelog": "Searches more places for network logos, so fewer networks show only their name. A streaming service without a logo on TMDB gets the icon of its app. Networks that still have none are named in the Jellyfin log.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/v1.1.1/network-pages_1.1.1.0.zip",
+        "checksum": "4cf986baa3eeca6c878177d74d14e258",
+        "timestamp": "2026-12-30T10:59:53Z"
+      },
+      {
         "version": "1.1.0.0",
         "changelog": "On the home screen, a row that opens the network pages takes the place of KefinTweaks' network row and the one in Jellyfin Enhanced's Recommendations. Each can be turned off on the settings page.",
         "targetAbi": "12.0.0.0",

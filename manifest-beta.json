@@ -1874,7 +1874,8 @@
         "checksum": "35fa276c313093bee791e89ccf2fc0d0",
         "timestamp": "2026-12-29T04:49:01Z"
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/website-streams.png"
   },
   {
     "guid": "0cd6f4b8-dc11-478f-b7e9-0d10cd1aeee9",

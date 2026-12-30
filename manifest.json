@@ -301,6 +301,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/kefintweaks-local.png"
   },
   {
+    "guid": "bfe29317-be20-436d-9a17-09434667d7e1",
+    "name": "Live Subtitles",
+    "description": "Makes subtitles from the sound while someone watches Live TV, a movie or a show, for when there are none. People pick \"Live Subtitles\" in the video player's subtitle menu. The speech is turned into text on the server itself, on the graphics card (Intel, NVIDIA or AMD) or the processor. When another language is spoken, they're translated into the person's own language, also on the server. When the server is too busy, people are told that they aren't available at this time. Works in Jellyfin's web client, the apps built on it, and TV apps that can play a video the server converts. Needs Jellyfin on Linux, which includes the Docker image.",
+    "overview": "Makes subtitles from the sound while someone watches.",
+    "owner": "kylerobi",
+    "category": "Subtitles",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First production release. Makes subtitles from the sound for Live TV, movies and shows, in the web client and in TV apps, and translates them into each person's language. New since the last beta: a tidier settings page with tabs, and a choice for movies and shows that already have subtitles: show Live Subtitles if there are none in the person's language, if there are none that Subtitle Fixer has synced, or always.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-live-subtitles/releases/download/v1.0.0/live-subtitles_1.0.0.0.zip",
+        "checksum": "9843ed00ead3c36a9c590338ce862962",
+        "timestamp": "2026-12-30T07:05:26Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/live-subtitles.png"
+  },
+  {
     "guid": "8f3c2a71-5d4e-4b9a-9c61-2e7f0a4d6b15",
     "name": "Missing Primary Images",
     "description": "Scans your libraries for items that have no Primary image (poster, cover, thumbnail) and asks your enabled image providers to fetch one. Never replaces existing images or metadata.",

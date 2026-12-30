@@ -465,6 +465,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.1.1.126",
+        "changelog": "- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-email-hub/releases/download/beta-1.1.1.126/email-hub_1.1.1.126.zip",
+        "checksum": "65fbc202e3c2cd4ac41b0141576810bc",
+        "timestamp": "2026-12-30T01:47:55Z"
+      },
+      {
         "version": "1.1.0.123",
         "changelog": "- Security: the Seerr key is no longer sent on when Seerr's address redirects to a different port on the same server.",
         "targetAbi": "12.0.0.0",
@@ -579,6 +587,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.0.0.119",
+        "changelog": "- The sidebar link to the guide now works with Tabs and Menus (the new name of Custom Tabs), which takes over from Custom Menu Links. Custom Menu Links still works too.\n- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-app-guide/releases/download/beta-1.0.0.119/app-guide_1.0.0.119.zip",
+        "checksum": "27a59780b9114397394d364a91d4f861",
+        "timestamp": "2026-12-30T01:47:42Z"
+      },
       {
         "version": "1.0.0.116",
         "changelog": "- The sidebar link to the guide now works with Tabs and Menus (the new name of Custom Tabs), which takes over from Custom Menu Links. Custom Menu Links still works too.",
@@ -697,6 +713,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.2.0.125",
+        "changelog": "- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-kefintweaks-local/releases/download/beta-1.2.0.125/kefintweaks-local_1.2.0.125.zip",
+        "checksum": "6d151719bc1e56b02bad3fbc70357e00",
+        "timestamp": "2026-12-30T01:48:02Z"
+      },
       {
         "version": "1.1.0.121",
         "changelog": "- KefinTweaks is now switched from jsDelivr to your server automatically. Nothing to copy into JavaScript Injector anymore. If KefinTweaks isn't there yet, one button adds it.\n- Uninstalling this plugin points KefinTweaks back to where it loaded from before, so it keeps working.\n- The settings page is organized into tabs.\n- Installing this plugin now adds KefinTweaks too, so a new server needs no setup. You can turn that off in the settings, and if you remove KefinTweaks it stays removed.",
@@ -950,6 +974,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.0.0.111",
+        "changelog": "- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-seerr-quota/releases/download/beta-1.0.0.111/seerr-quota_1.0.0.111.zip",
+        "checksum": "2025f7884e10f3e26ce1eee8c033a058",
+        "timestamp": "2026-12-30T01:47:44Z"
+      },
+      {
         "version": "0.1.0.109",
         "changelog": "- Requests left now also shows on the Search page, on Jellyfin Enhanced's Recommendations and Requests, and on KefinTweaks' Discover.\n- Jellyfin Enhanced's Calendar marks the days you get requests back, and how many.\n- TV limits are now shown in seasons, the way Seerr counts them.\n- Seerr's address and API key can be taken from another plugin that already has them.\n- The next request you get back is shown for both movies and TV, not only when you have none left.\n- Jellyfin Enhanced's Calendar also shows how many requests you have left.\n- Security: the Seerr key is no longer sent on when Seerr's address redirects to a different port on the same server.\n- Security: repeated requests can't flood Seerr or Jellyfin's log, and the log never contains the key or Seerr's error texts.",
         "targetAbi": "12.0.0.0",
@@ -984,6 +1016,14 @@
     "owner": "Trewqa",
     "category": "Administration",
     "versions": [
+      {
+        "version": "2.2.0.131",
+        "changelog": "- The settings page now tells you when the Tabs and Menus plugin is missing and can install it. If you still have Custom Tabs, it can replace it and keeps your tabs and settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-session-manager/releases/download/beta-2.2.0.131/session-manager_2.2.0.131.zip",
+        "checksum": "15AB9D73EB7DA84902A792611DD62771",
+        "timestamp": "2026-12-30T01:47:31Z"
+      },
       {
         "version": "2.1.4.129",
         "changelog": "- Enhanced Session Cleaner is now called Session Manager. Your settings are kept, and the version with the old name is removed after the update.",
@@ -1143,6 +1183,14 @@
     "category": "General",
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/custom-tabs.png",
     "versions": [
+      {
+        "version": "2.0.0.303",
+        "changelog": "- Custom Tabs is now called Tabs and Menus. Your tabs, images and menu settings stay as they are.\n- New Menu links settings: add your own links to the sidebar menu, and to the top bar if you want, with an icon or your own image.\n- If you use Custom Menu Links, your links and images move over and that plugin is uninstalled. Restart Jellyfin once more after the update to finish.\n- Links from other menu link plugins move over too, and the settings offer to uninstall those plugins.\n- Sections of the left menu and the user menu can now be folded. Choose it for each section in the settings, and whether it starts open or closed. Everyone's own choice is remembered in their browser.\n- Other plugins can now put their links in a section of their own in the edited left menu.\n- Header icons can be edited: give Jellyfin's and other plugins' icons a new name, another icon or your own image (Header icons, the arrow at the end of a row).\n- Header icons and Jellyfin's own tabs can now be changed without having any custom tabs.\n- Fixed a custom header icon disappearing after a visit to the Dashboard.\n- The Dashboard's menu is shorter: the pages of the KyleRobi catalog's plugins are under one \"KyleRobi Catalog\" item that opens and closes. Rename it, include other plugins or turn it off under General.\n- Tabs and Menus no longer needs the File Transformation plugin. If you have it, it's still used.\n- Installing over the original Custom Tabs keeps your tabs and settings.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-tabs-and-menus/releases/download/beta-2.0.0.303/custom-tabs_2.0.0.303.zip",
+        "checksum": "4c529be67901113c3fc2e177f7cb0acb",
+        "timestamp": "2026-12-30T01:47:48Z"
+      },
       {
         "version": "2.0.0.301",
         "changelog": "- Custom Tabs is now called Tabs and Menus. Your tabs, images and menu settings stay as they are.\n- New Menu links settings: add your own links to the sidebar menu, and to the top bar if you want, with an icon or your own image.\n- If you use Custom Menu Links, your links and images move over and that plugin is uninstalled. Restart Jellyfin once more after the update to finish.\n- Links from other menu link plugins move over too, and the settings offer to uninstall those plugins.\n- Sections of the left menu and the user menu can now be folded. Choose it for each section in the settings, and whether it starts open or closed. Everyone's own choice is remembered in their browser.\n- Other plugins can now put their links in a section of their own in the edited left menu.\n- Header icons can be edited: give Jellyfin's and other plugins' icons a new name, another icon or your own image (Header icons, the arrow at the end of a row).\n- Header icons and Jellyfin's own tabs can now be changed without having any custom tabs.\n- Fixed a custom header icon disappearing after a visit to the Dashboard.\n- The Dashboard's menu is shorter: the pages of the KyleRobi catalog's plugins are under one \"KyleRobi Catalog\" item that opens and closes. Rename it, include other plugins or turn it off under General.",

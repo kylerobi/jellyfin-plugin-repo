@@ -403,6 +403,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.1.0.0",
+        "changelog": "On the home screen, a row that opens the network pages takes the place of KefinTweaks' network row and the one in Jellyfin Enhanced's Recommendations. Each can be turned off on the settings page.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/v1.1.0/network-pages_1.1.0.0.zip",
+        "checksum": "d97c72156a5c7ff4497039e45ccb80a9",
+        "timestamp": "2026-12-30T09:50:36Z"
+      },
+      {
         "version": "1.0.0.0",
         "changelog": "First production release.\n- A page for each TV network and streaming platform, with what's featured, new and popular there, and your own titles from it.\n- Every section opens a page of its own with more titles and filters: shows or movies, category, period, in your library or not, and sorting.\n- Browse each network by category, and request missing titles through Seerr without leaving the page.\n- Networks in the left menu: All Networks and the most popular ones under one entry. Tabs and Menus can move and reorder them.",
         "targetAbi": "12.0.0.0",
@@ -496,6 +504,14 @@
     "owner": "kylerobi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.1.0.0",
+        "changelog": "- Installs available plugin updates right before a restart, so one restart covers them. It is on by default; untick \"Install plugin updates before restarting\" on the plugin page to turn it off.\n- New setting: choose how long nobody must have been streaming before Jellyfin restarts (1 minute to 24 hours; 1 minute unless you change it).\n- Tidier settings page, which now says when a change is saved.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-restart-when-idle/releases/download/v1.1.0/restart-when-idle_1.1.0.0.zip",
+        "checksum": "00632fb8bb42a565d208b1309351af39",
+        "timestamp": "2026-12-30T09:50:29Z"
+      },
       {
         "version": "1.0.0.0",
         "changelog": "First production release.\n- Jellyfin's Restart button now waits until nobody is streaming. See who is still watching, set a latest restart time with on-screen warnings, restart anyway or cancel.\n- The website says when Jellyfin is restarting and refreshes by itself once it's back. Works for container restarts too.\n- Converted (transcoded) videos in a browser wait during a restart and carry on by themselves.\n- The settings page offers to install the Tabs and Menus plugin when it's missing.",

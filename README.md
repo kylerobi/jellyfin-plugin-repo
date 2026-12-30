@@ -44,7 +44,7 @@ Every plugin needs the Jellyfin version shown in the table above. Most of them a
 | Account Requests | Nothing else to install. | An SMTP mail server for approval and denial emails, a [Seerr](https://github.com/seerr-team/seerr) server to create accounts there, and a Cloudflare Turnstile key for spam protection. |
 | Custom Menu Links | Nothing else. | |
 | Jellyfin App Guide | Nothing else to install. | Tabs and Menus, Account Requests or Wizarr Invites, to link to the guide from the sidebar menu, account emails and invites. |
-| Email Hub | An SMTP mail server (port 587 with STARTTLS), and a [Seerr](https://github.com/seerr-team/seerr) server for the request emails. | Password Reset or Account Requests, to use the email addresses they hold. |
+| Email Hub | An SMTP mail server (port 587 with STARTTLS), and a [Seerr](https://github.com/seerr-team/seerr) server for the request emails. | Password Reset, Account Requests or Seerr, to use the email addresses they hold. |
 | Keep Watch History | Nothing else. | |
 | KefinTweaks Local | [JavaScript Injector](#recommended-plugins), which loads KefinTweaks into the web client. | |
 | Live Subtitles | Jellyfin on Linux (including Docker). Translating needs a processor with AVX2 (or ARM64) and about 2 GB of free memory. | A graphics card, to serve more people at once. Subtitle Fixer, to share its speech model and to tell which subtitles are synced. Tabs and Menus. |

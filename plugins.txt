@@ -14,3 +14,4 @@ https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-app-guide/main/manife
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-keep-watch-history/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-seerr-quota/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-subtitle-timing-fix/main/manifest.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-task-guard/main/manifest.json

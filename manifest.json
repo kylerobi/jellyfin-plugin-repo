@@ -470,6 +470,25 @@
     "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/password-reset.png"
   },
   {
+    "guid": "acec5daf-9f9c-442d-a8b0-b2ed75a30a9d",
+    "name": "Restart When Idle",
+    "description": "Keeps a restart from cutting off people who are watching. When you press Restart in the Dashboard, Jellyfin waits until nobody has been streaming for a minute and then restarts. A Dashboard page shows who is still streaming, and lets you set a time to restart anyway (viewers get a message on screen 5 minutes and 1 minute before), restart now or cancel.",
+    "overview": "Makes Jellyfin's Restart button wait until nobody is streaming.",
+    "owner": "kylerobi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "First production release.\n- Jellyfin's Restart button now waits until nobody is streaming. See who is still watching, set a latest restart time with on-screen warnings, restart anyway or cancel.\n- The website says when Jellyfin is restarting and refreshes by itself once it's back. Works for container restarts too.\n- Converted (transcoded) videos in a browser wait during a restart and carry on by themselves.\n- The settings page offers to install the Tabs and Menus plugin when it's missing.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-restart-when-idle/releases/download/v1.0.0/restart-when-idle_1.0.0.0.zip",
+        "checksum": "4c6ed1ae8a1758bf203e02e83ec54fa6",
+        "timestamp": "2026-12-30T07:16:05Z"
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-repo/main/images/restart-when-idle.png"
+  },
+  {
     "guid": "3c6f1d2e-8a47-4b59-9e0d-5b7a2f1c4d86",
     "name": "Seerr Quota",
     "description": "Shows each person how many Seerr requests they have left and when they get more: on their profile page and Search, and in Jellyfin Enhanced (Recommendations, Requests and Calendar) and KefinTweaks (Discover). Each person sees only their own numbers.",

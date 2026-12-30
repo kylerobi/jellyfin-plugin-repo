@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.0.0.117",
+        "changelog": "- Plugin updates are now installed right before a restart, so one restart covers them. It's on by default; untick \"Install plugin updates before restarting\" on the plugin's page to turn it off.\n- Tidier settings page: the restart controls sit together at the top, with the settings and shorter explanations below.\n- New setting: choose how long nobody must have been streaming before Jellyfin restarts (1 minute to 24 hours; 1 minute unless you change it).\n- The settings page now says when a change is saved, and a number you type is saved even if you don't click elsewhere first.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-restart-when-idle/releases/download/beta-1.0.0.117/restart-when-idle_1.0.0.117.zip",
+        "checksum": "71ed63ad226fad998c0a591db850371f",
+        "timestamp": "2026-12-30T09:41:24Z"
+      },
+      {
         "version": "1.0.0.116",
         "changelog": "- Plugin updates are now installed right before a restart, so one restart covers them. It's on by default; untick \"Install plugin updates before restarting\" on the plugin's page to turn it off.\n- Tidier settings page: the restart controls sit together at the top, with the settings and shorter explanations below.\n- New setting: choose how long nobody must have been streaming before Jellyfin restarts (1 minute to 24 hours; 1 minute unless you change it).",
         "targetAbi": "12.0.0.0",

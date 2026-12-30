@@ -20,3 +20,4 @@ https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-website-streams/main/
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-task-guard/main/manifest-beta.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-session-manager/main/manifest-beta.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-network-pages/main/manifest-beta.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-seerr-request-rules/main/manifest-beta.json

@@ -15,3 +15,4 @@ https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-keep-watch-history/ma
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-seerr-quota/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-subtitle-fixer/main/manifest.json
 https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-task-guard/main/manifest.json
+https://raw.githubusercontent.com/kylerobi/jellyfin-plugin-live-subtitles/main/manifest.json

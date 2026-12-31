@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.3.0.0",
+        "changelog": "The All Networks page (and its header tab) now starts with featured titles from up to ten networks, one of each. Other networks and titles get their turn every day. You can turn it off in the settings under Pages.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/v1.3.0/network-pages_1.3.0.0.zip",
+        "checksum": "35f6f3693c427e5f01c46ec662123082",
+        "timestamp": "2026-12-31T23:24:58Z"
+      },
+      {
         "version": "1.2.0.0",
         "changelog": "New setting: show all networks in a tab of the header, through Tabs and Menus or Custom Tabs (off until you turn it on). With the Home Screen Sections plugin, Networks is one of the sections you can add to the home screen. With Tabs and Menus, the networks now start inside the Libraries section of the left menu; a menu you already saved with them stays as it is.",
         "targetAbi": "12.0.0.0",

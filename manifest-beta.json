@@ -832,6 +832,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.2.0.117",
+        "changelog": "- The All Networks page (and its header tab) now starts with featured titles from up to ten networks, one of each. Other networks and titles get their turn every day. You can turn it off in the settings under Pages.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/kylerobi/jellyfin-plugin-network-pages/releases/download/beta-1.2.0.117/network-pages_1.2.0.117.zip",
+        "checksum": "1d21c1c0ba23545eefc9729b83467565",
+        "timestamp": "2026-12-31T16:59:42Z"
+      },
+      {
         "version": "1.1.0.112",
         "changelog": "- Searches more places for network logos, so fewer networks show only their name. A streaming service without a logo on TMDB gets the icon of its app. Networks that still have none are named in the Jellyfin log.",
         "targetAbi": "12.0.0.0",
